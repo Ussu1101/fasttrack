@@ -17,14 +17,14 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Intermittent Fasting for Beginners: A Simple Guide",
+  title: "Intermittent Fasting for Beginners: Schedule, Tips & How to Start | FastTrack",
   description:
     "Learn how intermittent fasting works, understand fasting and eating windows, compare common fasting schedules, and calculate a schedule that fits your routine.",
   alternates: {
     canonical: "/guides/intermittent-fasting-for-beginners",
   },
   openGraph: {
-    title: "Intermittent Fasting for Beginners: A Simple Guide | FastTrack",
+    title: "Intermittent Fasting for Beginners: Schedule, Tips & How to Start | FastTrack",
     description:
       "Learn how intermittent fasting works, understand fasting and eating windows, compare common fasting schedules, and calculate a schedule that fits your routine.",
     url: `${getSiteUrl()}/guides/intermittent-fasting-for-beginners`,
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Intermittent Fasting for Beginners: A Simple Guide",
+    title: "Intermittent Fasting for Beginners: Schedule, Tips & How to Start | FastTrack",
     description:
       "Learn how intermittent fasting works, understand fasting and eating windows, compare common fasting schedules, and calculate a schedule that fits your routine.",
   },
@@ -246,7 +246,14 @@ export default function IntermittentFastingForBeginnersPage() {
               <span>time-restricted eating</span>
               <ExternalLink className="w-3.5 h-3.5 inline flex-shrink-0" />
             </a>
-            , where food is consumed within a set number of hours each day and the remaining hours make up the fasting period. Other approaches use different schedules, such as alternate-day fasting or the 5:2 pattern.
+            , where food is consumed within a set number of hours each day and the remaining hours make up the fasting period. Other approaches use different schedules, such as alternate-day fasting or the{" "}
+            <Link
+              href="/fasting-methods/5-2"
+              className="text-primary font-semibold hover:underline"
+            >
+              5:2 method
+            </Link>
+            .
           </p>
           <div className="p-4 rounded-xl bg-surface-container border border-surface-container-high text-center">
             <span className="font-headline text-base sm:text-lg font-bold text-primary tracking-tight">
@@ -254,7 +261,14 @@ export default function IntermittentFastingForBeginnersPage() {
             </span>
           </div>
           <p className="text-on-surface-variant leading-relaxed">
-            For example, someone following a 16:8 schedule might have:
+            For example, someone following a{" "}
+            <Link
+              href="/fasting-methods/16-8"
+              className="text-primary font-semibold hover:underline"
+            >
+              16:8 schedule
+            </Link>{" "}
+            might have:
           </p>
           <ul className="list-disc pl-6 space-y-1 text-on-surface-variant">
             <li>
@@ -265,7 +279,21 @@ export default function IntermittentFastingForBeginnersPage() {
             </li>
           </ul>
           <p className="text-on-surface-variant leading-relaxed">
-            The exact clock times depend on when the person&apos;s eating window begins and ends.
+            The exact clock times depend on when the person&apos;s eating window begins and ends. Beginners often start with gentle routines like the{" "}
+            <Link
+              href="/fasting-methods/12-12"
+              className="text-primary font-semibold hover:underline"
+            >
+              12:12 method
+            </Link>
+            , while advanced fasters may consolidate eating into one meal a day using{" "}
+            <Link
+              href="/fasting-methods/omad"
+              className="text-primary font-semibold hover:underline"
+            >
+              OMAD
+            </Link>
+            .
           </p>
         </section>
 

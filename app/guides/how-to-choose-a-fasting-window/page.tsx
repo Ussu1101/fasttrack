@@ -18,7 +18,7 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "How to Choose a Fasting Window",
+  title: "How to Choose a Fasting Window: Best Eating Window for Intermittent Fasting | FastTrack",
   description:
     "Learn how to choose a fasting window around your meals, work, sleep, exercise, and social schedule. Compare common fasting schedules and build a practical routine with FastTrack.",
   keywords: [
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
     canonical: "/guides/how-to-choose-a-fasting-window",
   },
   openGraph: {
-    title: "How to Choose a Fasting Window | FastTrack",
+    title: "How to Choose a Fasting Window: Best Eating Window for Intermittent Fasting | FastTrack",
     description:
       "Learn how to choose a fasting window around your meals, work, sleep, exercise, and social schedule. Compare common fasting schedules and build a practical routine with FastTrack.",
     url: `${getSiteUrl()}/guides/how-to-choose-a-fasting-window`,
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "How to Choose a Fasting Window | FastTrack",
+    title: "How to Choose a Fasting Window: Best Eating Window for Intermittent Fasting | FastTrack",
     description:
       "Learn how to choose a fasting window around your meals, work, sleep, exercise, and social schedule. Compare common fasting schedules and build a practical routine with FastTrack.",
   },
@@ -101,6 +101,11 @@ const FAQS = [
     question: "What if my work or family schedule prevents me from eating dinner before 8:00 PM?",
     answer:
       "You do not need to abandon intermittent fasting. You can simply set a later eating window—such as 12:30 PM to 8:30 PM or 1:00 PM to 9:00 PM—or adopt a slightly wider window like 14:10 (e.g., 10:00 AM to 8:00 PM). If you must eat late, keep your evening meal lighter, moderate in dietary fat, and lower in heavy spices to prevent sleep disruptions and indigestion.",
+  },
+  {
+    question: "Can I use a 2-hour eating window?",
+    answer:
+      "Yes — some experienced fasters use very short windows of around 2 hours. Shorter windows make it harder to eat enough across the day, so they are not a starting point: build up from 16:8 or 18:6 first, and make sure the window still covers your daily nutritional needs. Anyone with a medical condition should consult a healthcare provider first.",
   },
 ];
 
@@ -270,7 +275,7 @@ export default function HowToChooseAFastingWindowPage() {
               <strong><Link href="/fasting-methods/12-12" className="text-primary hover:underline">12:12</Link></strong> = 12 hours fasting + 12 hours eating
             </li>
             <li>
-              <strong><Link href="/fasting-methods/14-10" className="text-primary hover:underline">14:10</Link></strong> = 14 hours fasting + 10 hours eating (see our <Link href="/guides/14-10-intermittent-fasting-guide" className="text-primary hover:underline">14:10 practical guide</Link>)
+              <strong><Link href="/fasting-methods/14-10" className="text-primary hover:underline">14:10 fasting</Link></strong> = 14 hours fasting + 10 hours eating (see our <Link href="/guides/14-10-intermittent-fasting-guide" className="text-primary hover:underline">14:10 practical guide</Link>)
             </li>
             <li>
               <strong><Link href="/fasting-methods/16-8" className="text-primary hover:underline">16:8</Link></strong> = 16 hours fasting + 8 hours eating (see our <Link href="/guides/16-8-intermittent-fasting-guide" className="text-primary hover:underline">16:8 practical guide</Link>)
@@ -279,7 +284,7 @@ export default function HowToChooseAFastingWindowPage() {
               <strong><Link href="/fasting-methods/18-6" className="text-primary hover:underline">18:6</Link></strong> = 18 hours fasting + 6 hours eating (see our <Link href="/guides/18-6-intermittent-fasting-guide" className="text-primary hover:underline">18:6 practical guide</Link>)
             </li>
             <li>
-              <strong><Link href="/fasting-methods/20-4" className="text-primary hover:underline">20:4</Link></strong> = 20 hours fasting + 4 hours eating
+              <strong><Link href="/fasting-methods/20-4" className="text-primary hover:underline">20:4 fasting</Link></strong> = 20 hours fasting + 4 hours eating
             </li>
             <li>
               <strong><Link href="/fasting-methods/omad" className="text-primary hover:underline">OMAD / 23:1</Link></strong> = approximately 23 hours fasting + 1-hour eating window
@@ -1293,6 +1298,16 @@ export default function HowToChooseAFastingWindowPage() {
               </h3>
               <p className="text-on-surface-variant text-sm sm:text-base leading-relaxed pl-7">
                 You do not need to abandon intermittent fasting. You can simply set a later eating window—such as 12:30 PM to 8:30 PM or 1:00 PM to 9:00 PM—or adopt a slightly wider window like 14:10 (e.g., 10:00 AM to 8:00 PM). If you must eat late, keep your evening meal lighter, moderate in dietary fat, and lower in heavy spices to prevent sleep disruptions and indigestion.
+              </p>
+            </div>
+
+            <div className="p-4 sm:p-5 rounded-xl bg-surface-container border border-surface-container-high space-y-2">
+              <h3 className="font-headline text-lg font-bold text-on-surface tracking-tight flex items-start gap-2">
+                <HelpCircle className="w-5 h-5 text-secondary flex-shrink-0 mt-0.5" />
+                <span>Can I use a 2-hour eating window?</span>
+              </h3>
+              <p className="text-on-surface-variant text-sm sm:text-base leading-relaxed pl-7">
+                Yes — some experienced fasters use very short windows of around 2 hours. Shorter windows make it harder to eat enough across the day, so they are not a starting point: build up from 16:8 or 18:6 first, and make sure the window still covers your daily nutritional needs. Anyone with a medical condition should consult a healthcare provider first.
               </p>
             </div>
           </div>

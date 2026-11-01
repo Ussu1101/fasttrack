@@ -17,7 +17,7 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Dirty Fasting vs Clean Fasting: What the Terms Actually Mean",
+  title: "Dirty Fasting vs Clean Fasting: What's the Difference? | FastTrack",
   description:
     "An objective examination of dirty fasting vs clean fasting. Explore community definitions, common items, evidence around autophagy and insulin, and how to choose an approach.",
   keywords: [
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     canonical: "/guides/dirty-fasting-vs-clean-fasting",
   },
   openGraph: {
-    title: "Dirty Fasting vs Clean Fasting: What the Terms Actually Mean | FastTrack",
+    title: "Dirty Fasting vs Clean Fasting: What's the Difference? | FastTrack",
     description:
       "An objective examination of dirty fasting vs clean fasting. Explore community definitions, common items, evidence around autophagy and insulin, and how to choose an approach.",
     url: `${getSiteUrl()}/guides/dirty-fasting-vs-clean-fasting`,

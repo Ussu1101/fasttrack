@@ -119,12 +119,37 @@ const FAQS = [
   {
     question: "Can I drink zero-sugar energy drinks like Celsius while fasting?",
     answer:
-      "It depends on your fasting goal. For weight loss and maintaining a caloric deficit, zero-sugar energy drinks (like Celsius, Monster Zero Ultra, or Red Bull Total Zero) contain negligible calories (0–10 kcal) and will not halt fat burning. However, if your goal is digestive rest or clean fasting, their high caffeine content, non-nutritive sweeteners (sucralose, erythritol), and herbal blends require active metabolic processing and can cause stomach irritation or jitters on an empty stomach.",
+      "It depends on your fasting goal. For weight loss and maintaining a caloric deficit, zero-sugar energy drinks (like Celsius, Monster Zero Ultra, or Red Bull Total Zero) contain negligible calories (0–10 kcal) and will not halt fat burning. However, if your goal is digestive rest or clean fasting, their high caffeine content, non-nutritive sweeteners (sucralose, erythritol), and herbal blends require active metabolic processing and can cause stomach irritation or jitters on an empty stomach. Fasters seeking hydration without stimulants should review electrolytes while fasting instead.",
   },
   {
     question: "Does carbonated water cause acid reflux or harm teeth during a fast?",
     answer:
       "Unflavored carbonated water has a mildly acidic pH (5.0–6.0) due to carbonic acid, which research shows has minimal erosive effect on tooth enamel compared to sodas or fruit juices. However, the carbon dioxide gas causes temporary stomach distension, which can aggravate heartburn or acid reflux in sensitive individuals when consumed on an empty stomach. If you experience reflux while fasting, switch to still water.",
+  },
+  {
+    question: "Does Crystal Light break a fast?",
+    answer:
+      "Crystal Light is sugar-free and calorie-free, so it does not break a fast in calorie terms. The debate is about sweeteners: strict clean fasters avoid all sweetened drinks because sweeteners may trigger cravings or insulin responses, while others accept zero-calorie sweetened drinks. If you follow a clean fast, skip it; if you follow a flexible fast, it is generally accepted.",
+  },
+  {
+    question: "Can I drink Sprite while fasting?",
+    answer:
+      "Regular Sprite contains sugar and calories, so it breaks a fast. Sprite Zero is sugar-free, which puts it in the same category as other zero-calorie sweetened drinks: acceptable in a flexible fast, avoided in a strict clean fast.",
+  },
+  {
+    question: "Can you drink soft drinks while fasting?",
+    answer:
+      "Sugary soft drinks break a fast — sugar means calories. Sugar-free soft drinks are zero-calorie but contain sweeteners, so the same clean-vs-flexible distinction applies as with diet soda: strict fasters avoid them, flexible fasters usually accept them.",
+  },
+  {
+    question: "Can I drink bubbly water while fasting?",
+    answer:
+      "Plain sparkling water — including brands like Bubbly that are unsweetened and calorie-free — does not break a fast. Check the label: flavoured versions with added sugar do, and sweetened versions fall under the clean-vs-flexible debate.",
+  },
+  {
+    question: "Can I drink flavored sparkling water while fasting?",
+    answer:
+      "Unsweetened flavored sparkling water is generally fine during a fast — it contains no calories. If the flavouring comes with sugar, it breaks the fast; if it comes with zero-calorie sweeteners, it depends on whether you follow a clean or flexible fast.",
   },
 ];
 
@@ -1456,7 +1481,14 @@ export default function WhatCanYouDrinkWhileFastingPage() {
                 <span>Can I drink zero-sugar energy drinks like Celsius while fasting?</span>
               </h3>
               <p className="text-on-surface-variant text-sm sm:text-base leading-relaxed pl-7">
-                It depends on your fasting goal. For weight loss and maintaining a caloric deficit, zero-sugar energy drinks (like Celsius, Monster Zero Ultra, or Red Bull Total Zero) contain negligible calories (0–10 kcal) and will not halt fat burning. However, if your goal is digestive rest or clean fasting, their high caffeine content, non-nutritive sweeteners (sucralose, erythritol), and herbal blends require active metabolic processing and can cause stomach irritation or jitters on an empty stomach.
+                It depends on your fasting goal. For weight loss and maintaining a caloric deficit, zero-sugar energy drinks (like Celsius, Monster Zero Ultra, or Red Bull Total Zero) contain negligible calories (0–10 kcal) and will not halt fat burning. However, if your goal is digestive rest or clean fasting, their high caffeine content, non-nutritive sweeteners (sucralose, erythritol), and herbal blends require active metabolic processing and can cause stomach irritation or jitters on an empty stomach. Fasters seeking hydration without stimulants should review{" "}
+                <Link
+                  href="/electrolytes-while-fasting"
+                  className="text-primary font-semibold hover:underline"
+                >
+                  electrolytes while fasting
+                </Link>{" "}
+                instead.
               </p>
             </div>
 
@@ -1467,6 +1499,56 @@ export default function WhatCanYouDrinkWhileFastingPage() {
               </h3>
               <p className="text-on-surface-variant text-sm sm:text-base leading-relaxed pl-7">
                 Unflavored carbonated water has a mildly acidic pH (5.0–6.0) due to carbonic acid, which research shows has minimal erosive effect on tooth enamel compared to sodas or fruit juices. However, the carbon dioxide gas causes temporary stomach distension, which can aggravate heartburn or acid reflux in sensitive individuals when consumed on an empty stomach. If you experience reflux while fasting, switch to still water.
+              </p>
+            </div>
+
+            <div className="p-4 sm:p-5 rounded-xl bg-surface-container border border-surface-container-high space-y-2">
+              <h3 className="font-headline text-lg font-bold text-on-surface tracking-tight flex items-start gap-2">
+                <HelpCircle className="w-5 h-5 text-secondary flex-shrink-0 mt-0.5" />
+                <span>Does Crystal Light break a fast?</span>
+              </h3>
+              <p className="text-on-surface-variant text-sm sm:text-base leading-relaxed pl-7">
+                Crystal Light is sugar-free and calorie-free, so it does not break a fast in calorie terms. The debate is about sweeteners: strict clean fasters avoid all sweetened drinks because sweeteners may trigger cravings or insulin responses, while others accept zero-calorie sweetened drinks. If you follow a clean fast, skip it; if you follow a flexible fast, it is generally accepted.
+              </p>
+            </div>
+
+            <div className="p-4 sm:p-5 rounded-xl bg-surface-container border border-surface-container-high space-y-2">
+              <h3 className="font-headline text-lg font-bold text-on-surface tracking-tight flex items-start gap-2">
+                <HelpCircle className="w-5 h-5 text-secondary flex-shrink-0 mt-0.5" />
+                <span>Can I drink Sprite while fasting?</span>
+              </h3>
+              <p className="text-on-surface-variant text-sm sm:text-base leading-relaxed pl-7">
+                Regular Sprite contains sugar and calories, so it breaks a fast. Sprite Zero is sugar-free, which puts it in the same category as other zero-calorie sweetened drinks: acceptable in a flexible fast, avoided in a strict clean fast.
+              </p>
+            </div>
+
+            <div className="p-4 sm:p-5 rounded-xl bg-surface-container border border-surface-container-high space-y-2">
+              <h3 className="font-headline text-lg font-bold text-on-surface tracking-tight flex items-start gap-2">
+                <HelpCircle className="w-5 h-5 text-secondary flex-shrink-0 mt-0.5" />
+                <span>Can you drink soft drinks while fasting?</span>
+              </h3>
+              <p className="text-on-surface-variant text-sm sm:text-base leading-relaxed pl-7">
+                Sugary soft drinks break a fast — sugar means calories. Sugar-free soft drinks are zero-calorie but contain sweeteners, so the same clean-vs-flexible distinction applies as with diet soda: strict fasters avoid them, flexible fasters usually accept them.
+              </p>
+            </div>
+
+            <div className="p-4 sm:p-5 rounded-xl bg-surface-container border border-surface-container-high space-y-2">
+              <h3 className="font-headline text-lg font-bold text-on-surface tracking-tight flex items-start gap-2">
+                <HelpCircle className="w-5 h-5 text-secondary flex-shrink-0 mt-0.5" />
+                <span>Can I drink bubbly water while fasting?</span>
+              </h3>
+              <p className="text-on-surface-variant text-sm sm:text-base leading-relaxed pl-7">
+                Plain sparkling water — including brands like Bubbly that are unsweetened and calorie-free — does not break a fast. Check the label: flavoured versions with added sugar do, and sweetened versions fall under the clean-vs-flexible debate.
+              </p>
+            </div>
+
+            <div className="p-4 sm:p-5 rounded-xl bg-surface-container border border-surface-container-high space-y-2">
+              <h3 className="font-headline text-lg font-bold text-on-surface tracking-tight flex items-start gap-2">
+                <HelpCircle className="w-5 h-5 text-secondary flex-shrink-0 mt-0.5" />
+                <span>Can I drink flavored sparkling water while fasting?</span>
+              </h3>
+              <p className="text-on-surface-variant text-sm sm:text-base leading-relaxed pl-7">
+                Unsweetened flavored sparkling water is generally fine during a fast — it contains no calories. If the flavouring comes with sugar, it breaks the fast; if it comes with zero-calorie sweeteners, it depends on whether you follow a clean or flexible fast.
               </p>
             </div>
           </div>

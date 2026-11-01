@@ -56,6 +56,11 @@ const FAQS = [
       "OMAD 23:1 describes a daily pattern where you fast for approximately 23 hours and consume your daily food in a 1-hour window. The ratio is an informal convention rather than a strict biological requirement; what matters practically is consuming all daily calories in a single, unhurried meal without grazing.",
   },
   {
+    question: "What is OMAD 23/1?",
+    answer:
+      "OMAD 23/1 — also written as OMAD 23:1 or OMAD (23:1) — means eating one meal a day: fasting for 23 hours and eating within a single 1-hour window. It is the strictest form of daily time-restricted eating and is generally suited to experienced fasters. Anyone considering it should make sure the single meal covers their daily nutritional needs and consult a healthcare provider if they have any medical condition.",
+  },
+  {
     question: "Can beginners start with OMAD?",
     answer:
       "It is generally not advisable. Jumping directly into a 23-hour fast frequently triggers headaches, intense hunger spikes, mood irritability, and digestive distress. Most people find it significantly safer and more sustainable to begin with gentler schedules like 12:12 or 14:10, adapting gradually over several weeks.",
@@ -252,7 +257,7 @@ export default function OmadPage() {
             In fasting discussions, OMAD is often referred to as the <strong>23:1 fasting pattern</strong>—signifying an approximate 23-hour fasting period followed by a 1-hour eating window. In daily practice, however, this ratio serves as a descriptive convention rather than a rigid rule. Some individuals finish their meal in 45 minutes; others take 60 to 75 minutes for an unhurried, multi-course meal. What defines OMAD is not watching a timer to the exact minute, but the decision to consume all daily caloric energy in one discrete sitting rather than distributing food across breakfast, lunch, dinner, or daytime snacks.
           </p>
           <p className="text-on-surface-variant leading-relaxed">
-            Because OMAD concentrates 24 hours of nutritional needs into a single window, it represents one of the most demanding forms of time-restricted eating. It requires thoughtful planning around nutrient density, digestive comfort, and hydration. It is not an entry-level protocol, nor is it a universal requirement for achieving healthy metabolic habits or sustainable weight management.
+            Because OMAD concentrates 24 hours of nutritional needs into a single window, it represents one of the most demanding forms of time-restricted eating. It requires thoughtful planning around nutrient density, digestive comfort, and hydration. It is not an entry-level protocol, nor is it a universal requirement for achieving healthy metabolic habits or sustainable weight management. Beginners usually find structured routines like <Link href="/fasting-methods/16-8" className="text-primary font-semibold hover:underline">16:8 fasting</Link> far more manageable, and can use our free <Link href="/" className="text-primary font-semibold hover:underline">fasting calculator</Link> to compare different eating windows.
           </p>
         </section>
 
@@ -611,6 +616,16 @@ export default function OmadPage() {
               </h3>
               <p className="text-on-surface-variant text-sm sm:text-base leading-relaxed pl-7">
                 OMAD 23:1 describes a daily pattern where you fast for approximately 23 hours and consume your daily food in a 1-hour window. The ratio is an informal convention rather than a strict biological requirement; what matters practically is consuming all daily calories in a single, unhurried meal without grazing.
+              </p>
+            </div>
+
+            <div className="p-4 sm:p-5 rounded-xl bg-surface-container border border-surface-container-high space-y-2">
+              <h3 className="font-headline text-lg font-bold text-on-surface tracking-tight flex items-start gap-2">
+                <HelpCircle className="w-5 h-5 text-secondary flex-shrink-0 mt-0.5" />
+                <span>What is OMAD 23/1?</span>
+              </h3>
+              <p className="text-on-surface-variant text-sm sm:text-base leading-relaxed pl-7">
+                OMAD 23/1 — also written as OMAD 23:1 or OMAD (23:1) — means eating one meal a day: fasting for 23 hours and eating within a single 1-hour window. It is the strictest form of daily time-restricted eating and is generally suited to experienced fasters. Anyone considering it should make sure the single meal covers their daily nutritional needs and consult a healthcare provider if they have any medical condition.
               </p>
             </div>
 

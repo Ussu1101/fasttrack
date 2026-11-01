@@ -25,6 +25,10 @@ export const PROTOCOLS: Record<ProtocolId, ProtocolDefinition> = {
       {
         question: "What breaks the fast during the 16 hours?",
         answer: "Any food or beverage containing meaningful calories breaks a metabolic fast. Stick to plain water, sparkling water, black coffee, and unsweetened teas."
+      },
+      {
+        question: "What is a 16:8 intermittent fasting plan?",
+        answer: "A 16:8 intermittent fasting plan means fasting for 16 hours and eating within an 8-hour window each day — for example, eating between 12:00 PM and 8:00 PM and fasting the rest of the time. It is the most widely used daily fasting schedule because the window fits normal meal patterns. Use the calculator on this page to generate a 16:8 schedule around your own routine."
       }
     ],
     relatedGuides: [
@@ -41,7 +45,7 @@ export const PROTOCOLS: Record<ProtocolId, ProtocolDefinition> = {
       {
         title: "How to Choose a Fasting Window",
         href: "/guides/how-to-choose-a-fasting-window",
-        description: "Practical strategies for scheduling your 8-hour window around work and family life."
+        description: "Pick the eating window that fits your day before locking in a 16:8 schedule."
       },
       {
         title: "Fasting Stages Hour-by-Hour Explorer",
@@ -87,6 +91,10 @@ export const PROTOCOLS: Record<ProtocolId, ProtocolDefinition> = {
       {
         question: "Is 14 hours of fasting enough to see metabolic benefits?",
         answer: "Yes. Clinical research shows that eliminating late-night eating and allowing 14 hours of gut rest improves nocturnal blood pressure, resting insulin levels, and sleep quality."
+      },
+      {
+        question: "What is 14 + 10 fasting?",
+        answer: "14 + 10 fasting — written as 14:10 — means fasting for 14 hours and eating within a 10-hour window each day. It is one of the gentlest daily protocols and a common starting point before moving to 16:8. A typical pattern is finishing dinner by 8:00 PM and eating again from 10:00 AM."
       }
     ],
     relatedGuides: [
@@ -247,6 +255,10 @@ export const PROTOCOLS: Record<ProtocolId, ProtocolDefinition> = {
       {
         question: "How do I manage headaches or fatigue during the 20 hours?",
         answer: "Headaches or fatigue during extended fasting hours can stem from several factors, including dehydration, electrolyte shifts as insulin drops, caffeine withdrawal, or temporary blood sugar adjustments. Sipping water consistently and considering mineral-rich fluids or unsweetened electrolytes can often help. If severe fatigue or dizziness develops, discontinue the fast and consult a healthcare provider."
+      },
+      {
+        question: "What is 20/4 fasting?",
+        answer: "20/4 fasting — also written as 20-4 or 20 4 — means fasting for 20 hours and eating all daily food within a 4-hour window, for example 4:00 PM to 8:00 PM. It is an advanced daily protocol suited to experienced fasters who can meet their nutritional needs in a short window. Beginners usually start with 16:8 or 14:10 instead."
       }
     ],
     relatedGuides: [

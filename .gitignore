@@ -36,3 +36,7 @@ Thumbs.db
 .vscode/
 *.swp
 *.swo
+
+tsconfig.tsbuildinfo
+fasttrack_*.md
+phase_b_*.md

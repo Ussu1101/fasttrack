@@ -86,6 +86,21 @@ const FAQS = [
     answer:
       "Never. Intermittent fasting should not cause severe lightheadedness, confusion, persistent nausea, extreme weakness, or heart palpitations. If you experience these red-flag symptoms, terminate your fast immediately by drinking water with balanced nutrients or a modest meal, sit or lie down to prevent falls, and seek medical attention if symptoms persist.",
   },
+  {
+    question: "Do I need electrolytes for fasting?",
+    answer:
+      "For shorter daily fasts such as 16:8, most people get enough electrolytes from food during their eating window and do not need supplements. Needs rise with longer fasts, heavy sweating, or hot weather — the situations where headaches or lightheadedness are most often reported. If symptoms are severe, stop fasting and consult a healthcare provider.",
+  },
+  {
+    question: "What are the best electrolyte supplements for fasting?",
+    answer:
+      "There is no single best product. Look for a supplement with a clear label showing sodium, potassium, and magnesium, with no added sugar. Avoid products that hide sweeteners or flavourings behind vague terms — the label guide on this page shows what to check. Price and branding do not indicate quality.",
+  },
+  {
+    question: "How do I replenish electrolytes while fasting?",
+    answer:
+      "During the fast, mineral-containing fluids such as plain water with a pinch of salt or an unsweetened electrolyte mix are the usual options. During the eating window, regular food — especially vegetables, dairy or alternatives, and salted meals — restores most minerals. Anyone with a medical condition affected by sodium or potassium should consult a healthcare provider rather than self-supplementing.",
+  },
 ];
 
 export default function ElectrolytesWhileFastingPage() {
@@ -472,7 +487,7 @@ export default function ElectrolytesWhileFastingPage() {
               <p className="text-sm text-on-surface-variant leading-relaxed">
                 Individuals practicing condensed 20:4 or 23:1 (OMAD) routines, people who sweat heavily during warm workouts (see our guide on{" "}
                 <Link href="/guides/exercise-while-fasting" className="text-primary font-semibold underline">
-                  exercise while fasting
+                  exercising while fasting
                 </Link>
                 ), or those following ketogenic protocols may require deliberate attention to fluid and mineral balance. However, salted water is not a cure-all for severe lightheadedness or fatigue. If you experience dizziness, weakness, or orthostatic symptoms that do not resolve with modest fluid intake, break your fast promptly with a balanced meal and seek medical guidance.
               </p>
@@ -520,6 +535,33 @@ export default function ElectrolytesWhileFastingPage() {
               whether electrolytes break a fast
             </Link>
             .
+          </p>
+        </section>
+
+        {/* Section 4B: Electrolyte Supplements for Fasting */}
+        <section className="space-y-4">
+          <h2 className="font-headline text-2xl sm:text-3xl font-bold text-primary tracking-tight">
+            Electrolyte Supplements for Fasting: What to Look For
+          </h2>
+          <p className="text-on-surface-variant leading-relaxed">
+            Electrolyte supplements for fasting are usually powders, tablets, or ready-to-drink mixes containing sodium, potassium, and magnesium — the minerals most discussed in fasting contexts. When comparing products, check the label for sugar and sweeteners first: a product with sugar adds calories, while sugar-free versions fall under the same sweetener debate as other{" "}
+            <Link
+              href="/guides/what-can-you-drink-while-fasting"
+              className="text-primary font-semibold hover:underline"
+            >
+              fasting drinks
+            </Link>
+            . This page&apos;s label guide above explains how to read those labels. No supplement replaces food during your eating window, and anyone with kidney, heart, or blood-pressure conditions should consult a healthcare provider before using them.
+          </p>
+        </section>
+
+        {/* Section 4C: Fasting Salts */}
+        <section className="space-y-4">
+          <h2 className="font-headline text-2xl sm:text-3xl font-bold text-primary tracking-tight">
+            Fasting Salts: What the Term Means
+          </h2>
+          <p className="text-on-surface-variant leading-relaxed">
+            &ldquo;Fasting salts&rdquo; is a marketing term for mineral salt blends sold to fasters — typically sodium chloride with potassium and sometimes magnesium. They are not a separate category of nutrition: they are simply electrolytes in salt form, dissolved in water. The same cautions apply as with any supplement — check for added sugar or flavourings, and consult a healthcare provider if you have a condition affected by sodium or potassium intake.
           </p>
         </section>
 

@@ -13,7 +13,7 @@ import { getSiteUrl } from "@/lib/config/site";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "FastTrack — Intermittent Fasting Calculator & Planner",
+  title: "FastTrack — Free Intermittent Fasting Calculator & Schedule Planner",
   description:
     "Free, private intermittent fasting calculator. Calculate personalized 16:8, 14:10, 18:6, 20:4, OMAD, and 5:2 fasting schedules without an account.",
   alternates: {

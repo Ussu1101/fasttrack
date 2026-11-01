@@ -1,11 +1,12 @@
 "use client";
 
 import React, { useState } from "react";
+import Link from "next/link";
 import { HelpCircle, ChevronDown } from "lucide-react";
 
 export interface FaqItem {
   question: string;
-  answer: string;
+  answer: React.ReactNode;
 }
 
 export const FAQS: FaqItem[] = [
@@ -31,13 +32,41 @@ export const FAQS: FaqItem[] = [
   },
   {
     question: "How does 5:2 fasting differ from daily protocols like 16:8?",
-    answer:
-      "Daily protocols (such as 16:8, 14:10, and OMAD) establish an hourly eating window each calendar day. In contrast, 5:2 is an intermittent weekly rhythm: you eat normally according to biological hunger for 5 days of the week, and designate 2 non-consecutive days (such as Monday and Thursday) to consume a reduced intake of approximately 500–600 calories. FastTrack models 5:2 separately because it operates on a weekly schedule rather than a daily clock.",
+    answer: (
+      <>
+        Daily protocols (such as 16:8, 14:10, the{" "}
+        <Link href="/fasting-methods/20-4" className="text-primary font-medium hover:underline">
+          20:4 method
+        </Link>
+        , and{" "}
+        <Link href="/fasting-methods/omad" className="text-primary font-medium hover:underline">
+          OMAD (23:1)
+        </Link>
+        ) establish an hourly eating window each calendar day. In contrast, 5:2 is an intermittent weekly rhythm: you eat normally according to biological hunger for 5 days of the week, and designate 2 non-consecutive days (such as Monday and Thursday) to consume a reduced intake of approximately 500–600 calories. FastTrack models 5:2 separately because it operates on a weekly schedule rather than a daily clock.
+      </>
+    ),
   },
   {
     question: "Can I shift my fasting window on weekends or social occasions?",
     answer:
       "Yes. Flexibility is a primary practical advantage of intermittent fasting. If you have an evening dinner or weekend gathering, you can adjust your eating window forward or backward by 1 to 2 hours. FastTrack allows you to recalculate your target schedule anytime your final meal finish time changes.",
+  },
+  {
+    question: "How does the FastTrack fasting calculator work?",
+    answer: (
+      <>
+        Pick your protocol —{" "}
+        <Link href="/fasting-methods/16-8" className="text-primary font-medium hover:underline">
+          16:8
+        </Link>
+        , 14:10, 18:6, 20:4, OMAD, or 5:2 — enter your last meal time, and the free calculator generates your exact fasting and eating window hours. It works for daily and weekly schedules and needs no account.
+      </>
+    ),
+  },
+  {
+    question: "What is a fasting window calculator?",
+    answer:
+      "A fasting window calculator takes your last meal time and your chosen protocol and returns your next eating window. FastTrack's calculator does this for all seven protocols and adjusts for your daily routine, so you always know when your window opens and closes.",
   },
 ];
 
