@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     canonical: "/guides/what-can-you-drink-while-fasting",
   },
   openGraph: {
-    title: "What Can You Drink While Fasting? Fasting Drinks Guide | FastTrack",
+    title: "What Can You Drink While Fasting? Fasting Drinks Guide",
     description:
       "Learn what you can drink while fasting, including water, sparkling water, black coffee, plain tea, electrolytes, and common flavored drinks. Understand which choices contain calories and when the rules change.",
     url: `${getSiteUrl()}/guides/what-can-you-drink-while-fasting`,

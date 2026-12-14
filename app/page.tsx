@@ -13,7 +13,7 @@ import { getSiteUrl } from "@/lib/config/site";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "FastTrack — Free Intermittent Fasting Calculator & Schedule Planner",
+  title: { absolute: "FastTrack — Free Intermittent Fasting Calculator & Schedule Planner" },
   description:
     "Free, private intermittent fasting calculator. Calculate personalized 16:8, 14:10, 18:6, 20:4, OMAD, and 5:2 fasting schedules without an account.",
   alternates: {
@@ -59,6 +59,14 @@ export default function HomePage() {
 
       {/* 4. How It Works Step-by-Step */}
       <HowItWorks />
+
+      {/* Worked example, method and limits */}
+      <section className="max-w-4xl mx-auto px-4 md:px-8 py-8 w-full">
+        <h2 className="text-2xl font-bold mb-4">Worked example: how the calculator builds your schedule</h2>
+        <p className="mb-3">Say your last meal ends at <strong>8:00 PM</strong> and you pick the <strong>16:8</strong> protocol. The calculator adds the 16 fasting hours to your last-meal time: 8:00 PM + 16 hours = <strong>12:00 PM the next day</strong>, when your 8-hour eating window opens. It closes again at 8:00 PM (12:00 PM + 8 hours), and the cycle repeats daily. Every protocol works the same way — eating window = 24 hours minus fasting hours, anchored to the last-meal time you enter.</p>
+        <p className="mb-3"><strong>Method:</strong> the schedule is simple clock arithmetic, not a medical model. Optional inputs (age, weight, activity) only adjust the guidance text; they never change the fasting window itself.</p>
+        <p><strong>Limits:</strong> this tool plans meal timing only. It does not estimate weight loss, blood sugar, or ketone levels, and it is not medical advice. If you are pregnant, under 18, have diabetes, or take medication affected by food timing, talk to a clinician before fasting — see our <a className="underline" href="/medical-disclaimer">medical disclaimer</a>.</p>
+      </section>
 
       {/* 5. Fasting Education & Cellular Biology */}
       <FastingScience />

@@ -15,7 +15,7 @@ import {
 import { getSiteUrl } from "@/lib/config/site";
 
 export const metadata: Metadata = {
-  title: "Frequently Asked Questions — Fasting Answers & Evidence | FastTrack",
+  title: "Frequently Asked Questions — Fasting Answers & Evidence",
   description:
     "Evidence-based answers to 11 essential intermittent fasting questions: schedule selection, coffee, electrolytes, fasted workouts, muscle retention, and gentle refeeding.",
   alternates: {

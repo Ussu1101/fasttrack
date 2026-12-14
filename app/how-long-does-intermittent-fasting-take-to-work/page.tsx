@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     canonical: "/how-long-does-intermittent-fasting-take-to-work",
   },
   openGraph: {
-    title: "How Long Does Intermittent Fasting Take to Work? A Realistic Timeline | FastTrack",
+    title: "How Long Does Intermittent Fasting Take to Work? A Realistic Timeline",
     description:
       "A realistic, evidence-based timeline for intermittent fasting. Explore physiological changes across days 1–7, weeks 2–4, and month 2+, appetite adaptation, and key factors that influence results.",
     url: `${getSiteUrl()}/how-long-does-intermittent-fasting-take-to-work`,

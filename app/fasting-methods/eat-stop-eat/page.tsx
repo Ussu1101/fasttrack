@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     canonical: "/fasting-methods/eat-stop-eat",
   },
   openGraph: {
-    title: "Eat Stop Eat: How the 24-Hour Fast Works, Schedule and Who Should Avoid It | FastTrack",
+    title: "Eat Stop Eat: How the 24-Hour Fast Works, Schedule and Who Should Avoid It",
     description:
       "An evidence-informed guide to the Eat Stop Eat method: how a dinner-to-dinner 24-hour fast works, example weekly schedules, refeeding guidelines, benefits, limitations, and safety contraindications.",
     url: `${getSiteUrl()}/fasting-methods/eat-stop-eat`,

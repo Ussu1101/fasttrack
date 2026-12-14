@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     canonical: "/electrolytes-while-fasting",
   },
   openGraph: {
-    title: "Electrolytes While Fasting: Science, Needs, Label Guide & Safety | FastTrack",
+    title: "Electrolytes While Fasting: Science, Needs, Label Guide & Safety",
     description:
       "An evidence-grounded guide to electrolytes while fasting. Understand sodium, potassium, and magnesium dynamics, who actually needs supplementation, label inspection rules, and kidney/cardiac safety limits.",
     url: `${getSiteUrl()}/electrolytes-while-fasting`,

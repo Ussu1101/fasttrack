@@ -40,7 +40,7 @@ export const metadata: Metadata = {
     canonical: "/fasting-for-night-shift-workers",
   },
   openGraph: {
-    title: "Intermittent Fasting for Night Shift Workers: Build a Schedule Around Your Shifts | FastTrack",
+    title: "Intermittent Fasting for Night Shift Workers: Build a Schedule Around Your Shifts",
     description:
       "Learn how to structure intermittent fasting on night shift. Compare 16:8 and 14:10 night shift eating windows, master rotating shift transitions, caffeine timing, and build your custom schedule.",
     url: `${getSiteUrl()}/fasting-for-night-shift-workers`,

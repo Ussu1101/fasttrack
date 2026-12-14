@@ -39,7 +39,7 @@ export const metadata: Metadata = {
     canonical: "/alternate-day-fasting",
   },
   openGraph: {
-    title: "Alternate-Day Fasting: How ADF Works, Protocol Types & Evidence | FastTrack",
+    title: "Alternate-Day Fasting: How ADF Works, Protocol Types & Evidence",
     description:
       "An evidence-grounded guide to Alternate-Day Fasting (ADF): zero-calorie vs modified 500-kcal protocols, comparison with 5:2 and 16:8, trial evidence on weight loss and adherence, and safety boundaries.",
     url: `${getSiteUrl()}/alternate-day-fasting`,

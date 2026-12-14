@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     canonical: "/guides/what-breaks-a-fast",
   },
   openGraph: {
-    title: "What Breaks a Fast? Food, Drinks & Common Questions | FastTrack",
+    title: "What Breaks a Fast? Food, Drinks & Common Questions",
     description:
       "Find out what breaks a fast, including coffee, tea, milk, sugar, gum, sweeteners, electrolytes, and common supplements. Learn the practical difference between a strict fast and intermittent fasting.",
     url: `${getSiteUrl()}/guides/what-breaks-a-fast`,

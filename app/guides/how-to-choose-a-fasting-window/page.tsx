@@ -18,7 +18,7 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "How to Choose a Fasting Window: Best Eating Window for Intermittent Fasting | FastTrack",
+  title: "How to Choose a Fasting Window: Best Eating Window for Intermittent Fasting",
   description:
     "Learn how to choose a fasting window around your meals, work, sleep, exercise, and social schedule. Compare common fasting schedules and build a practical routine with FastTrack.",
   keywords: [

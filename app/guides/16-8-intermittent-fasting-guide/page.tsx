@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     canonical: "/guides/16-8-intermittent-fasting-guide",
   },
   openGraph: {
-    title: "16:8 Intermittent Fasting: A Practical Guide | FastTrack",
+    title: "16:8 Intermittent Fasting: A Practical Guide",
     description:
       "Learn how 16:8 fasting works, explore realistic schedule options, compare fasting windows, and build a sustainable routine that fits your life.",
     url: `${getSiteUrl()}/guides/16-8-intermittent-fasting-guide`,

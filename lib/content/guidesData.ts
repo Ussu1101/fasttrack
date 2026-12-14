@@ -688,7 +688,7 @@ export const GUIDES: GuideArticle[] = [
     category: "Nutrition",
     readTime: "11 min read",
     publishedAt: "2026-10-04",
-    updatedAt: "2026-10-04",
+    updatedAt: "2026-12-14",
     author: "Muhammad Usama",
     content: {
       leadParagraph:
@@ -721,7 +721,7 @@ export const GUIDES: GuideArticle[] = [
     category: "Best Practices",
     readTime: "10 min read",
     publishedAt: "2026-10-04",
-    updatedAt: "2026-10-04",
+    updatedAt: "2026-12-14",
     author: "Muhammad Usama",
     content: {
       leadParagraph:
@@ -754,7 +754,7 @@ export const GUIDES: GuideArticle[] = [
     category: "Nutrition",
     readTime: "11 min read",
     publishedAt: "2026-10-04",
-    updatedAt: "2026-10-04",
+    updatedAt: "2026-12-14",
     author: "Muhammad Usama",
     content: {
       leadParagraph:

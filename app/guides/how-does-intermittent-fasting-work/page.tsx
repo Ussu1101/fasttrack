@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     canonical: "/guides/how-does-intermittent-fasting-work",
   },
   openGraph: {
-    title: "How Does Intermittent Fasting Work? | FastTrack",
+    title: "How Does Intermittent Fasting Work?",
     description:
       "Learn how intermittent fasting works, what fasting and eating windows mean, how the body uses stored fuel, and how common fasting schedules fit into a daily routine.",
     url: `${getSiteUrl()}/guides/how-does-intermittent-fasting-work`,

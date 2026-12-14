@@ -5,7 +5,7 @@ import { getSiteUrl } from "@/lib/config/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = getSiteUrl();
-  const now = new Date();
+  const now = new Date("2026-12-14");
 
   // Core static pages
   const staticPages = [
@@ -34,7 +34,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }));
 
   // Dynamic protocol pages
-  const protocolPages = PROTOCOL_LIST.map((protocol) => ({
+  const protocolPages = PROTOCOL_LIST.filter((protocol) => !["16-8", "14-10", "18-6"].includes(protocol.id)).map((protocol) => ({
     url: `${baseUrl}/fasting-methods/${protocol.id}`,
     lastModified: now,
     changeFrequency: "weekly" as const,

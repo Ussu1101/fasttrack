@@ -43,7 +43,7 @@ export const metadata: Metadata = {
     canonical: "/intermittent-fasting-plateau",
   },
   openGraph: {
-    title: "Intermittent Fasting Plateau: Causes, Metabolic Reality & What Works | FastTrack",
+    title: "Intermittent Fasting Plateau: Causes, Metabolic Reality & What Works",
     description:
       "Hit a weight loss stall while fasting? Learn why plateaus occur: metabolic adaptation, NEAT declines, calorie creeping, fluid shifts, and evidence-informed solutions that avoid extreme restriction.",
     url: `${getSiteUrl()}/intermittent-fasting-plateau`,

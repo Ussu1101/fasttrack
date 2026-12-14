@@ -40,7 +40,7 @@ export const metadata: Metadata = {
     canonical: "/fasting-stages",
   },
   openGraph: {
-    title: "Fasting Stages: What Real Physiology Shows vs Common Myths | FastTrack",
+    title: "Fasting Stages: What Real Physiology Shows vs Common Myths",
     description:
       "Explore the physiological stages of fasting: the fed state, post-absorptive transition, fat mobilization, and ketosis. Understand scientific reality, individual variability, and common myths.",
     url: `${getSiteUrl()}/fasting-stages`,

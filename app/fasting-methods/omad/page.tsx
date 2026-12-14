@@ -15,7 +15,7 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "OMAD (23:1) Fasting Guide: Schedule, Meal Structure & Safety | FastTrack",
+  title: "OMAD (23:1) Fasting Guide: Schedule, Meal Structure & Safety",
   description:
     "Learn how OMAD (One Meal a Day) and 23:1 fasting work. Discover realistic schedules, sample nutrient-dense meal plans, evidence trade-offs, and critical safety rules.",
   keywords: [

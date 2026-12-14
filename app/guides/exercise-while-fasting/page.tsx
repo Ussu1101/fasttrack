@@ -39,7 +39,7 @@ export const metadata: Metadata = {
     canonical: "/guides/exercise-while-fasting",
   },
   openGraph: {
-    title: "Exercise While Fasting: Workouts, Timing & Practical Tips | FastTrack",
+    title: "Exercise While Fasting: Workouts, Timing & Practical Tips",
     description:
       "Learn how to exercise while fasting, including workout timing, hydration, intensity, cardio, and strength training. Build a fasting and exercise routine that fits your schedule.",
     url: `${getSiteUrl()}/guides/exercise-while-fasting`,

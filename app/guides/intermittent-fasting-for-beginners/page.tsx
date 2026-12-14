@@ -17,7 +17,7 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Intermittent Fasting for Beginners: Schedule, Tips & How to Start | FastTrack",
+  title: "Intermittent Fasting for Beginners: Schedule, Tips & How to Start",
   description:
     "Learn how intermittent fasting works, understand fasting and eating windows, compare common fasting schedules, and calculate a schedule that fits your routine.",
   alternates: {
