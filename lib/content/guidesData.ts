@@ -382,7 +382,7 @@ export const GUIDES: GuideArticle[] = [
           heading: "Evening Hydration and Preventing Nighttime Awakenings",
           body: [
             "A common challenge for intermittent fasters is consuming excessive fluids immediately before sleep in an attempt to curb evening appetite. This frequently leads to nocturia (waking multiple times to urinate), fragmenting rapid eye movement (REM) and deep sleep cycles.",
-            "Taper fluid intake 90 to 120 minutes before bedtime. Sip only modest amounts of warm water or unsweetened herbal teas if needed, and front-load your primary hydration earlier in the day—check our complete guide on [what you can drink while fasting](/guides/what-can-you-drink-while-fasting) for full evening beverage guidelines.",
+            "Taper fluid intake 90 to 120 minutes before bedtime. Sip only modest amounts of warm water or unsweetened herbal teas if needed, and front-load your primary hydration earlier in the day—check our complete guide on [what you can drink while fasting](/guides/what-can-you-drink-while-fasting) for full evening beverage guidelines, and our [hydration while fasting guide](/guides/hydration-while-fasting) for dehydration signs and daily fluid habits.",
           ],
         },
       ],
@@ -777,6 +777,303 @@ export const GUIDES: GuideArticle[] = [
       ],
       clinicalNotice:
         "Fasting for 18 hours carries increased risks of hypoglycemia for individuals taking glucose-lowering medications. Pregnant or nursing women, underweight individuals, and those with an eating disorder history should avoid this protocol.",
+    },
+  },
+  {
+    slug: "ramadan-fasting-guide",
+    title: "Ramadan Fasting Guide: Suhoor, Iftar, Hydration and Planning Ahead",
+    shortDescription:
+      "A respectful, practical guide to Ramadan fasting: how suhoor and iftar timing works, planning meals and fluids between sunset and dawn, who should seek medical advice first, and how to plan your day.",
+    category: "Best Practices",
+    readTime: "9 min read",
+    publishedAt: "2026-12-15",
+    updatedAt: "2026-12-15",
+    author: "Muhammad Usama",
+    content: {
+      leadParagraph:
+        "Ramadan fasting is a religious practice, not a diet plan. For many Muslims it is a month of worship, reflection, charity and community, during which healthy adults abstain from food and drink from dawn to sunset. This guide explains the daily rhythm of suhoor and iftar, practical ways to plan meals, fluids and sleep around the fast, and the situations where medical advice should come first. If you also use time-restricted eating outside Ramadan, the [intermittent fasting calculator](/#calculator) can help you plan ordinary eating windows, but Ramadan timings follow your local dawn and sunset times, not a calculator.",
+      sections: [
+        {
+          heading: "What Ramadan Fasting Involves",
+          body: [
+            "Diabetes UK explains that the Qur'an requires Muslims to fast during Ramadan from dawn to dusk, and that there are exceptions, including for people who are ill or have medical conditions. The fast is traditionally broken at sunset with iftar, and the pre-dawn meal is called suhoor (also spelled sehri in some regions).",
+            "Because Ramadan follows the lunar calendar, its dates move each year and the length of each day's fast depends on where you live and the season. Diabetes UK lists Ramadan 2027 as starting on or around 7 February 2027 and lasting 29 or 30 days, ending with Eid al-Fitr. Always check the confirmed local dates and prayer timetable for your area rather than relying on a general guide.",
+            "Ramadan fasting is different from intermittent fasting. Intermittent fasting usually allows water during the fasting window and is chosen for lifestyle reasons; the Ramadan fast includes abstaining from drink during daylight hours and is observed for religious reasons. Our [comparison of intermittent fasting schedules](/guides/intermittent-fasting-schedules-compared) covers the lifestyle schedules separately.",
+          ],
+          keyTakeaway: "Ramadan timings are set by local dawn and sunset. Plan around your local timetable, not a generic fasting window.",
+        },
+        {
+          heading: "Suhoor: The Pre-Dawn Meal",
+          body: [
+            "Suhoor is eaten before dawn, and NHS hospital guidance for people with diabetes suggests eating it just before sunrise rather than at midnight, so energy intake is spread more evenly across the fasting day. The same guidance suggests including starchy foods such as basmati rice, chapatti or pitta bread, along with fruit, vegetables, dhal and yogurt, and limiting fried foods.",
+            "In practical terms, a suhoor that combines slowly digested carbohydrate, some protein and fluid tends to be more sustaining than a very light snack or a very heavy, salty meal. Examples people commonly use include oats or wholegrain bread with eggs or yogurt, lentils or beans with rice or chapatti, and fruit. Drink water with suhoor as part of your overnight fluid intake, which is covered in our [hydration while fasting guide](/guides/hydration-while-fasting).",
+            "If waking for suhoor is difficult, preparing food the night before and keeping it simple is usually more realistic than planning an elaborate meal. Missing suhoor makes the fasting day longer without food or fluid, so most guidance treats it as an important part of the routine.",
+          ],
+        },
+        {
+          heading: "Iftar: Breaking the Fast at Sunset",
+          body: [
+            "Iftar is the meal that breaks the fast at sunset. Many families begin with dates and water, pray, and then eat the main meal. Diabetes UK's general advice is to eat small quantities when breaking the fast and avoid eating only sweet or fatty foods.",
+            "A balanced iftar plate might include a soup or salad, a protein such as chicken, fish, eggs, lentils or beans, starchy foods such as rice, bread or potatoes, and vegetables. Fried snacks and sweets are part of many Ramadan tables; the practical point is portion and frequency, not removing foods that matter to your family and culture.",
+            "Eating very large amounts very quickly after a long fast can leave many people feeling uncomfortable. Eating in stages, with a pause for prayer, is a traditional pattern that also spreads intake across the evening. Our general guide on [how to break a fast](/guides/how-to-break-a-fast) covers refeeding after lifestyle fasts; Ramadan iftar follows its own religious and family customs.",
+          ],
+        },
+        {
+          heading: "Fluids Between Iftar and Suhoor",
+          body: [
+            "Because no fluid is taken during daylight hours, all drinking happens between iftar and suhoor. Spreading fluids across the evening and at suhoor is generally easier than drinking a very large amount at once. Water is the simplest choice; NHS dehydration guidance notes that water or diluted sugar-free squash are good choices and that drinking enough so urine is a pale colour is a useful general sign.",
+            "Signs that may suggest dehydration include feeling thirsty, headache, feeling light-headed or tired, a dry mouth, dark yellow strong-smelling urine, and urinating less often than usual, according to the NHS. If you feel unwell during a fast, seek medical advice promptly rather than trying to push through severe symptoms.",
+            "Caffeinated drinks are common at Ramadan evenings. The NHS advises avoiding caffeinated drinks when treating dehydration, and caffeine late in the evening can also disturb sleep for some people. If you drink tea or coffee, earlier in the evening and alongside water is a practical compromise many people use.",
+          ],
+          keyTakeaway: "Spread fluids between iftar and suhoor, keep water as the default, and treat severe symptoms as a reason to seek medical advice.",
+        },
+        {
+          heading: "Sleep, Work and Daily Routine",
+          body: [
+            "Ramadan changes the shape of the day: an early suhoor, evening iftar and often Taraweeh prayers at night. Planning sleep deliberately, for example with an earlier night where possible or a short daytime rest if your schedule allows, helps many people cope with the shifted routine. Our guide to [fasting and sleep](/guides/fasting-and-sleep) explains why meal timing and sleep interact.",
+            "For work and study, many people place demanding tasks earlier in the day and keep the late afternoon lighter where they can. If you work nights, the pattern is different again; see our guide to [fasting for night shift workers](/fasting-for-night-shift-workers) for scheduling ideas, and check how Ramadan timings fit your roster.",
+            "Light activity such as walking is part of many people's Ramadan routine, including walking to the mosque. Strenuous exercise in the hours before iftar, especially in heat, is harder to recover from without fluid, so people who train often move sessions to after iftar or reduce intensity during the month. See [exercise while fasting](/guides/exercise-while-fasting) for general considerations outside Ramadan.",
+          ],
+        },
+        {
+          heading: "Who Should Seek Advice Before Fasting",
+          body: [
+            "Diabetes UK lists groups who can be exempt from fasting, including children under the age of puberty, older people, people who are sick or have certain health conditions, people who are travelling, and people who are pregnant, breastfeeding or menstruating. For questions about exemption and alternatives, a trusted imam or scholar is the right source; this guide cannot give religious rulings.",
+            "For health questions, Diabetes UK advises people living with diabetes to discuss fasting with their diabetes team before deciding, and NHS hospital guidance suggests being seen well before Ramadan so treatment can be reviewed. The same principle applies to anyone taking medication that must be taken with food or at fixed times, anyone with kidney, heart or other long-term conditions, and anyone who has previously become unwell while fasting. Do not change medication timing or doses on your own.",
+            "This page is general information only and is not medical or religious advice. Please read our [medical disclaimer](/medical-disclaimer) and speak to your own healthcare team and, for religious questions, a scholar you trust.",
+          ],
+        },
+        {
+          heading: "Sources",
+          body: [
+            "Diabetes UK, [Diabetes and Ramadan](https://www.diabetes.org.uk/about-diabetes/looking-after-diabetes/ramadan?amp=). Hull University Teaching Hospitals NHS Trust, [Diabetes: Ramadan guidance](https://www.hey.nhs.uk/patient-leaflet/diabetes-ramadan-guidance-fasting-holy-month/). NHS, [Dehydration](https://www.nhs.uk/conditions/dehydration/). Sources checked December 2026.",
+          ],
+        },
+      ],
+      table: {
+        caption: "A Simple Ramadan Day at a Glance",
+        headers: ["Part of the Day", "What Happens", "Practical Planning Point"],
+        rows: [
+          ["Suhoor (pre-dawn)", "Meal and fluids before dawn", "Eat close to dawn; include starchy foods, protein and water"],
+          ["Daylight hours", "Fast from food and drink", "Plan demanding tasks earlier; rest where possible"],
+          ["Iftar (sunset)", "Fast broken, often with dates and water, then a meal", "Eat in stages; avoid only sweet or fatty foods"],
+          ["Evening", "Fluids, family time, Taraweeh prayers for many", "Spread fluids across the evening; protect sleep"],
+        ],
+      },
+      faqs: [
+        {
+          question: "Is Ramadan fasting the same as intermittent fasting?",
+          answer:
+            "No. Intermittent fasting is a lifestyle eating pattern that usually allows water during the fasting window. Ramadan fasting is a religious practice in which healthy adults abstain from food and drink from dawn to sunset during the month of Ramadan.",
+        },
+        {
+          question: "When is Ramadan in 2027?",
+          answer:
+            "Diabetes UK lists Ramadan 2027 as starting on or around 7 February 2027 and lasting 29 or 30 days, ending with Eid al-Fitr. Confirm the exact local dates and daily dawn and sunset times with your local mosque or timetable.",
+        },
+        {
+          question: "What if I have diabetes or take regular medication?",
+          answer:
+            "Speak to your healthcare or diabetes team well before Ramadan, and do not change medication timing or doses on your own. Diabetes UK also suggests speaking to an imam about alternatives if you are advised not to fast for health reasons.",
+        },
+        {
+          question: "How much should I drink between iftar and suhoor?",
+          answer:
+            "There is no single amount that suits everyone. Spreading fluids across the evening and at suhoor, keeping water as the default, and aiming for pale-coloured urine are general signs used in NHS dehydration guidance. Seek medical advice if you feel unwell.",
+        },
+      ],
+      clinicalNotice:
+        "This guide is general information, not medical or religious advice. People with diabetes or other long-term conditions, people who are pregnant or breastfeeding, and anyone taking medication affected by meal timing should seek advice from their healthcare team before fasting, and religious questions should be directed to a trusted scholar.",
+    },
+  },
+  {
+    slug: "intermittent-fasting-schedules-compared",
+    title: "Intermittent Fasting Schedules Compared: 12:12, 14:10, 16:8, 18:6, 20:4, OMAD and 5:2",
+    shortDescription:
+      "Compare the main intermittent fasting schedules side by side: daily windows from 12:12 to OMAD and weekly patterns like 5:2 and alternate-day fasting, with sample times and who each schedule suits.",
+    category: "Best Practices",
+    readTime: "10 min read",
+    publishedAt: "2026-12-15",
+    updatedAt: "2026-12-15",
+    author: "Muhammad Usama",
+    content: {
+      leadParagraph:
+        "Intermittent fasting schedules fall into two families: daily time-restricted eating, where you eat inside a set window each day, and weekly patterns, where a few days are much lower in food than the rest. Johns Hopkins Medicine describes intermittent fasting as an eating plan that switches between fasting and eating on a regular schedule. This guide compares the common schedules side by side so you can pick a starting point, then use the [intermittent fasting calculator](/#calculator) to turn it into clock times for your routine.",
+      sections: [
+        {
+          heading: "Daily Schedules: 12:12 to OMAD",
+          body: [
+            "In a daily schedule the first number is fasting hours and the second is eating hours. A 12:12 schedule, for example eating between 7am and 7pm, is close to a normal overnight gap and mainly removes late-night snacking. Our [14:10 guide](/guides/14-10-intermittent-fasting-guide) covers the next step, a 10-hour eating window that still fits three meals for many people.",
+            "The [16:8 schedule](/guides/16-8-intermittent-fasting-guide) is the most widely described daily approach: Johns Hopkins Medicine describes the daily approach as restricting eating to one six- to eight-hour period each day, and its patient guide gives 16:8 with eating between 12pm and 8pm as the example. In practice that often means two meals and no breakfast, though the window can sit earlier or later.",
+            "Longer daily fasts such as [18:6](/guides/18-6-intermittent-fasting-guide), 20:4 and OMAD (one meal a day) compress eating into six, four or roughly one hour. The shorter the window, the harder it becomes to fit enough food, protein and variety into the day, and the more the schedule clashes with family meals and social life. Longer is not automatically better; adherence and overall diet quality still matter.",
+          ],
+          keyTakeaway: "Start with the shortest daily fast that creates a clear eating boundary, and lengthen it only if it still fits your life.",
+        },
+        {
+          heading: "Weekly Schedules: 5:2 and Alternate-Day Fasting",
+          body: [
+            "The 5:2 pattern means eating regularly on five days and eating much less on two days. The Johns Hopkins patient guide to diabetes describes 5:2 as one moderate-sized meal of around 500 calories on each of the two fast days, with regular meals on the other five days.",
+            "Alternate-day fasting alternates a very low-intake day with a regular eating day. The same Johns Hopkins guide describes it as one moderate-sized meal of around 500 calories in the middle of the fast day. Our dedicated [alternate-day fasting guide](/alternate-day-fasting) covers that pattern in more detail.",
+            "Weekly patterns suit some people who prefer normal eating most days, but the low days are demanding and can be harder to combine with training, physical work or medication routines. They are a bigger step than a gentle daily window and deserve a conversation with a healthcare professional first, especially for anyone with diabetes or on medication.",
+          ],
+        },
+        {
+          heading: "How to Choose Between Them",
+          body: [
+            "A practical way to choose is to work backwards from your real day: when you wake, work, train, eat with family and sleep. Our guide on [how to choose a fasting window](/guides/how-to-choose-a-fasting-window) walks through that process, and the [beginners guide](/guides/intermittent-fasting-for-beginners) covers the basics if you are new to fasting.",
+            "Johns Hopkins Medicine notes that it can take two to four weeks before the body becomes accustomed to intermittent fasting, so judging a schedule after two difficult days is unreliable. Equally, persistent dizziness, nausea, headaches or unusual anxiety are reasons to stop and seek medical advice rather than push through.",
+            "Religious fasting follows different rules and timings; see our [Ramadan fasting guide](/guides/ramadan-fasting-guide) for suhoor and iftar planning instead of applying a lifestyle schedule to Ramadan.",
+          ],
+        },
+        {
+          heading: "Who Should Not Try Intermittent Fasting",
+          body: [
+            "The Johns Hopkins patient guide advises that intermittent fasting is not recommended for people with type 1 diabetes, and lists others who should not follow it, including women who are pregnant or breastfeeding, older frail adults, young children and people with eating disorders. It also flags hypoglycaemia risk for people with diabetes who take medication such as insulin and sulfonylureas.",
+            "This guide is general information, not medical advice. Talk to your healthcare provider before trying any form of fasting, especially if you take diabetes medication, and read our [medical disclaimer](/medical-disclaimer).",
+          ],
+        },
+        {
+          heading: "Sources",
+          body: [
+            "Johns Hopkins Medicine, [Intermittent Fasting: What Is It, and How Does It Work?](https://www.hopkinsmedicine.org/health/expert-qa/intermittent-fasting-what-is-it-and-how-does-it-work). Johns Hopkins Patient Guide to Diabetes, [An Overview of Intermittent Fasting](https://hopkinsdiabetesinfo.org/an-overview-of-intermittent-fasting/). Sources checked December 2026.",
+          ],
+        },
+      ],
+      table: {
+        caption: "Common Intermittent Fasting Schedules at a Glance",
+        headers: ["Schedule", "Type", "Example", "Practical Notes"],
+        rows: [
+          ["12:12", "Daily", "Eat 7am to 7pm", "Gentle starting point; mainly removes late snacking"],
+          ["[14:10](/guides/14-10-intermittent-fasting-guide)", "Daily", "Eat 9am to 7pm", "Fits three meals for many people"],
+          ["[16:8](/guides/16-8-intermittent-fasting-guide)", "Daily", "Eat 12pm to 8pm", "Most widely described daily approach; often two meals"],
+          ["[18:6](/guides/18-6-intermittent-fasting-guide)", "Daily", "Eat 12pm to 6pm", "Two substantial meals; planning matters more"],
+          ["20:4", "Daily", "Eat 4pm to 8pm", "Very short window; hard to fit enough food and variety"],
+          ["OMAD", "Daily", "One meal a day", "Most restrictive daily pattern; not a beginner schedule"],
+          ["5:2", "Weekly", "Regular eating 5 days; around 500 kcal on 2 days", "Low days are demanding; seek advice first if on medication"],
+          ["[Alternate-day](/alternate-day-fasting)", "Weekly", "Around 500 kcal every other day", "Frequent low days; hardest pattern for many people"],
+        ],
+      },
+      faqs: [
+        {
+          question: "Which intermittent fasting schedule is best for beginners?",
+          answer:
+            "A gentle daily window such as 12:12 or 14:10 is usually the easiest starting point because it keeps a long eating window and mainly removes late-night snacking. You can lengthen the fast later if the routine feels sustainable.",
+        },
+        {
+          question: "Is 16:8 better than 14:10?",
+          answer:
+            "Not automatically. 16:8 gives a longer daily fast but a shorter eating window, which can mean fewer meals and more social friction. The schedule you can follow consistently, with adequate food quality inside the window, is the more useful one.",
+        },
+        {
+          question: "How long does it take to get used to intermittent fasting?",
+          answer:
+            "Johns Hopkins Medicine notes it can take two to four weeks before the body becomes accustomed to intermittent fasting. Persistent dizziness, nausea or headaches are reasons to stop and seek medical advice.",
+        },
+        {
+          question: "Can I drink water during the fasting window?",
+          answer:
+            "For lifestyle intermittent fasting, water is normally allowed during the fasting window. See our guides on [hydration while fasting](/guides/hydration-while-fasting) and [what you can drink while fasting](/guides/what-can-you-drink-while-fasting). Ramadan fasting follows different rules.",
+        },
+      ],
+      clinicalNotice:
+        "Intermittent fasting is not appropriate for everyone. People with type 1 diabetes, people who are pregnant or breastfeeding, children and teenagers, older frail adults and people with a history of eating disorders should not follow it, and anyone taking diabetes medication should talk to their healthcare provider first.",
+      relatedProtocols: [
+        {
+          id: "20-4",
+          name: "20:4 Warrior",
+          relation: "The short-window daily schedule compared in this guide.",
+        },
+      ],
+    },
+  },
+  {
+    slug: "hydration-while-fasting",
+    title: "Hydration While Fasting: Water, Dehydration Signs and When Electrolytes Matter",
+    shortDescription:
+      "How to stay hydrated while intermittent fasting: why fasting changes fluid intake, signs of dehydration to watch for, simple daily habits, and when electrolytes are worth considering.",
+    category: "Hydration",
+    readTime: "8 min read",
+    publishedAt: "2026-12-15",
+    updatedAt: "2026-12-15",
+    author: "Muhammad Usama",
+    content: {
+      leadParagraph:
+        "Most lifestyle fasting schedules allow water during the fasting window, yet many people still end up under-hydrated simply because meals normally prompt drinking. This guide covers the basics: why fluid intake drops when you fast, the dehydration signs the NHS lists, simple habits that keep intake steady, and when electrolytes become relevant. Use the [intermittent fasting calculator](/#calculator) to plan your eating window, then plan fluids around it rather than treating hydration as an afterthought.",
+      sections: [
+        {
+          heading: "Why Hydration Changes When You Fast",
+          body: [
+            "Food contains water, and meals are natural drinking cues. When breakfast disappears on a schedule such as [16:8](/guides/16-8-intermittent-fasting-guide), the drinks that used to come with it often disappear too, unless you deliberately replace them. Comparing schedules first can help: see [intermittent fasting schedules compared](/guides/intermittent-fasting-schedules-compared) for how window length changes your day.",
+            "Ramadan is the exception to the usual rule, because fluids are also abstained from during daylight hours. That needs its own planning between iftar and suhoor, covered in our [Ramadan fasting guide](/guides/ramadan-fasting-guide).",
+          ],
+        },
+        {
+          heading: "Signs of Dehydration to Watch For",
+          body: [
+            "The NHS lists symptoms of dehydration in adults and children as feeling thirsty, headache and feeling light-headed, dark yellow strong-smelling urine, urinating less often than usual, feeling dizzy or lightheaded, feeling tired, and a dry mouth, lips and tongue.",
+            "The NHS also gives a simple everyday check: drink enough during the day so that your urine is a pale colour, and drink more when there is a higher risk of dehydrating, such as hot weather or exercise. Water or diluted sugar-free squash are described as good choices.",
+            "Severe symptoms, confusion, fainting or being unable to keep fluids down are reasons to seek urgent medical help, not reasons to try to finish a fast. Fasting should stop when health is at risk.",
+          ],
+          keyTakeaway: "Pale-coloured urine, regular drinking and no persistent headache or dizziness are simple everyday hydration checks.",
+        },
+        {
+          heading: "Simple Habits That Keep Intake Steady",
+          body: [
+            "Keep water visible where you work, drink a glass when you wake, and drink with each meal inside your eating window. Spreading intake across the day is generally more comfortable than drinking a very large amount at once, especially late in the evening when it can disturb sleep; our [fasting and sleep guide](/guides/fasting-and-sleep) covers evening fluid timing.",
+            "Plain water, sparkling water, black coffee and unsweetened tea are the usual fasting-window drinks. Our guide on [what you can drink while fasting](/guides/what-can-you-drink-while-fasting) and the guide on [what breaks a fast](/guides/what-breaks-a-fast) explain which drinks contain calories and which do not.",
+            "Caffeine deserves a mention: the NHS advises avoiding caffeinated drinks when treating dehydration. Coffee and tea can still fit a fasting routine for many people, but they should sit alongside water rather than replace it entirely.",
+          ],
+        },
+        {
+          heading: "When Electrolytes Matter",
+          body: [
+            "Electrolytes are minerals such as sodium and potassium that the body loses in sweat and urine. For a routine overnight or daily fast with normal meals in the eating window, food and water cover most people's needs, and electrolyte products are usually unnecessary.",
+            "They become more relevant with longer fasts, heavy sweating, hot weather, endurance exercise, vomiting or diarrhoea. The NHS notes that if you are being sick or have diarrhoea and are losing too much fluid, you need to replace the sugar, salts and minerals lost, and a pharmacist can recommend oral rehydration solutions.",
+            "Our dedicated [electrolytes while fasting guide](/electrolytes-while-fasting) covers sodium, potassium and magnesium in detail, including who actually needs supplementation. People with kidney or heart conditions, or on medication affected by fluid or salt intake, should take medical advice before using electrolyte supplements.",
+          ],
+        },
+        {
+          heading: "Sources",
+          body: [
+            "NHS, [Dehydration](https://www.nhs.uk/conditions/dehydration/). Johns Hopkins Medicine, [Intermittent Fasting: What Is It, and How Does It Work?](https://www.hopkinsmedicine.org/health/expert-qa/intermittent-fasting-what-is-it-and-how-does-it-work). Sources checked December 2026. This guide is general information, not medical advice; see our [medical disclaimer](/medical-disclaimer).",
+          ],
+        },
+      ],
+      table: {
+        caption: "Hydration Basics by Situation",
+        headers: ["Situation", "What Changes", "Practical Response"],
+        rows: [
+          ["Daily fast such as 16:8", "Fewer meal-time drinking cues", "Drink on waking, keep water visible, drink with meals"],
+          ["Hot weather or exercise", "More fluid lost in sweat", "Drink more; consider electrolytes if sweating heavily"],
+          ["Ramadan daylight hours", "No food or drink until sunset", "Spread fluids between iftar and suhoor; see the Ramadan guide"],
+          ["Vomiting or diarrhoea", "Fluid, sugar and salts lost", "Stop fasting; pharmacist can advise on oral rehydration"],
+          ["Evening before bed", "Large late intake can disturb sleep", "Front-load fluids earlier; taper before bed"],
+        ],
+      },
+      faqs: [
+        {
+          question: "Does drinking water break an intermittent fast?",
+          answer:
+            "For lifestyle intermittent fasting, plain water contains no calories and does not break the fast. Ramadan fasting is different, as fluids are abstained from during daylight hours for religious reasons.",
+        },
+        {
+          question: "How do I know if I am drinking enough while fasting?",
+          answer:
+            "The NHS suggests drinking enough during the day so urine is a pale colour. Thirst, headache, dizziness, dry mouth and dark yellow strong-smelling urine are listed as dehydration symptoms.",
+        },
+        {
+          question: "Do I need electrolytes every day while fasting?",
+          answer:
+            "Usually not for a routine daily fast with normal meals. Electrolytes become more relevant with longer fasts, heavy sweating, hot weather, endurance exercise, vomiting or diarrhoea. See our electrolytes while fasting guide for detail.",
+        },
+        {
+          question: "Can coffee replace water during a fast?",
+          answer:
+            "Black coffee is a common fasting-window drink, but the NHS advises avoiding caffeinated drinks when treating dehydration. Keep water as the main fluid and treat coffee or tea as an addition, not a replacement.",
+        },
+      ],
+      clinicalNotice:
+        "This guide is general information, not medical advice. Seek urgent medical help for severe dehydration symptoms such as confusion, fainting or inability to keep fluids down, and take medical advice before fasting or using electrolyte supplements if you have kidney or heart conditions or take medication affected by fluid or salt intake.",
     },
   },
 ];
