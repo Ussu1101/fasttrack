@@ -95,6 +95,10 @@ export default function GuideDetailPage({ params }: Props) {
     notFound();
   }
 
+  const guideIndex = GUIDES.findIndex((g) => g.slug === guide.slug);
+  const rotatedGuides = GUIDES.map((_, i) => GUIDES[(guideIndex + 1 + i) % GUIDES.length]).filter((g) => g.slug !== guide.slug);
+  const relatedGuides = [...rotatedGuides.filter((g) => g.category === guide.category), ...rotatedGuides.filter((g) => g.category !== guide.category)].slice(0, 3);
+
   const siteUrl = getSiteUrl();
 
   const articleJsonLd = {
@@ -342,6 +346,24 @@ export default function GuideDetailPage({ params }: Props) {
                   <span>View Protocol &amp; Calculator</span>
                   <ArrowRight className="w-3.5 h-3.5" />
                 </span>
+              </Link>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {/* Related Guides */}
+      {relatedGuides.length > 0 && (
+        <section className="mt-12 pt-8 border-t border-surface-container">
+          <h3 className="font-headline text-xl font-bold text-on-surface mb-4">Related guides</h3>
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+            {relatedGuides.map((rg) => (
+              <Link key={rg.slug} href={`/guides/${rg.slug}`} className="p-4 rounded-xl bg-surface-container-low border border-surface-container hover:border-surface-container-high transition-all group flex flex-col justify-between">
+                <div>
+                  <span className="font-headline text-base font-bold text-on-surface group-hover:text-primary transition-colors block">{rg.title}</span>
+                  <p className="font-body-sm text-xs text-on-surface-variant mt-1 leading-relaxed">{rg.shortDescription}</p>
+                </div>
+                <span className="inline-flex items-center gap-1 text-xs font-semibold text-primary mt-3"><span>Read guide</span><ArrowRight className="w-3.5 h-3.5" /></span>
               </Link>
             ))}
           </div>
