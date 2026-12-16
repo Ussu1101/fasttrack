@@ -352,6 +352,16 @@ export default function GuideDetailPage({ params }: Props) {
         </section>
       )}
 
+      {/* Calculator CTA */}
+      <section className="mt-12 p-6 rounded-xl bg-surface-container-low border border-surface-container">
+        <h3 className="font-headline text-xl font-bold text-on-surface mb-2">Plan your eating window</h3>
+        <p className="font-body-sm text-sm text-on-surface-variant leading-relaxed mb-4">Use the free FastTrack calculator to turn a schedule like 16:8 or 14:10 into exact start and stop times for your day.</p>
+        <Link href="/" className="inline-flex items-center justify-center px-6 py-3 bg-primary text-on-primary font-semibold text-sm rounded-lg hover:bg-primary-container transition-all shadow-md">Open the fasting calculator</Link>
+        <p className="font-body-sm text-xs text-on-surface-variant mt-4">
+          <Link href="/medical-disclaimer" className="underline underline-offset-2 hover:text-on-surface transition-colors">General information only — not medical advice.</Link>
+        </p>
+      </section>
+
       {/* Related Guides */}
       {relatedGuides.length > 0 && (
         <section className="mt-12 pt-8 border-t border-surface-container">
