@@ -81,7 +81,7 @@ export default function HomePage() {
       <FaqSection />
 
       {/* Embed and cite */}
-      <section className="max-w-4xl mx-auto px-4 md:px-8 py-8 w-full">
+      <section id="embed" className="max-w-4xl mx-auto px-4 md:px-8 py-8 w-full">
       <h2 className="text-2xl font-bold mb-4">Embed this calculator or cite FastTrack</h2>
       <p className="mb-3">Writing about intermittent fasting? You can embed the free FastTrack calculator on your own page — it plans meal timing only and needs no account. Copy this snippet into your page:</p>
       <pre className="overflow-x-auto border rounded p-4 mb-3 text-sm">{`<iframe src="https://fasttrackfastingcalculator.com/embed" width="100%" height="640" style="border:0" title="FastTrack Intermittent Fasting Calculator" loading="lazy"></iframe>`}</pre>
