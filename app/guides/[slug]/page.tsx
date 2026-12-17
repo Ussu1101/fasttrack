@@ -360,6 +360,9 @@ export default function GuideDetailPage({ params }: Props) {
         <p className="font-body-sm text-xs text-on-surface-variant mt-4">
           <Link href="/medical-disclaimer" className="underline underline-offset-2 hover:text-on-surface transition-colors">General information only — not medical advice.</Link>
         </p>
+          <p className="font-body-sm text-xs text-on-surface-variant mt-2">
+            <Link href="/#embed" className="underline underline-offset-2 hover:text-on-surface transition-colors">Writing about fasting? Embed this calculator on your site</Link>
+          </p>
       </section>
 
       {/* Related Guides */}
