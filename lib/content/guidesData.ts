@@ -1076,4 +1076,102 @@ export const GUIDES: GuideArticle[] = [
         "This guide is general information, not medical advice. Seek urgent medical help for severe dehydration symptoms such as confusion, fainting or inability to keep fluids down, and take medical advice before fasting or using electrolyte supplements if you have kidney or heart conditions or take medication affected by fluid or salt intake.",
     },
   },
+  {
+    slug: "intermittent-fasting-side-effects",
+    title: "Intermittent Fasting Side Effects: Headaches, Fatigue and When to Stop",
+    shortDescription:
+      "The common early side effects of intermittent fasting — hunger, headaches, tiredness and irritability — what usually causes them, practical ways to ease them, and the warning signs that mean you should stop and seek medical advice.",
+    category: "Best Practices",
+    readTime: "8 min read",
+    publishedAt: "2026-12-21",
+    updatedAt: "2026-12-21",
+    author: "Muhammad Usama",
+    content: {
+      leadParagraph:
+        "Most people who start intermittent fasting notice some discomfort in the first days: stronger hunger than usual, a headache, tiredness or irritability. Johns Hopkins Medicine notes that hunger and mood changes are common while the body adjusts to a new eating pattern, and for many people they ease as the routine becomes familiar. This guide explains the side effects people report most often, the everyday causes behind them — too little fluid, too little food in the eating window, poor sleep, or a window that is simply too long to start with — and the warning signs that should never be pushed through. It is general information, not medical advice; if you have a medical condition or take medication, talk to a clinician before fasting.",
+      sections: [
+        {
+          heading: "Hunger and Cravings in the First Days",
+          body: [
+            "Hunger is the most expected side effect. If you have eaten breakfast at the same time for years, your body and habits both expect food then, so the first mornings on a later eating window can feel difficult. Hunger usually comes in waves rather than rising endlessly, and many people find the wave passes within half an hour or so.",
+            "Practical steps that help include starting with a shorter fast — for example 12 or 14 hours — and lengthening it gradually, eating enough protein, fibre and total food in the eating window, and keeping busy during the hardest hour. Our guide on [how to handle hunger while fasting](/guides/how-to-handle-hunger) covers these tactics in detail, and the [intermittent fasting calculator](/#calculator) can help you set a window that fits your wake-up time instead of fighting it.",
+          ],
+          keyTakeaway: "Early hunger is normal and usually temporary. A shorter starting window and enough food when you do eat make the adjustment far easier.",
+        },
+        {
+          heading: "Headaches While Fasting",
+          body: [
+            "Headaches are another commonly reported early side effect. Everyday causes include drinking too little fluid, cutting caffeine suddenly at the same time as starting fasting, poor sleep, and eating far less than usual in the eating window. The NHS lists headache among the possible signs of dehydration, alongside thirst, a dry mouth, feeling light-headed or tired, and dark yellow, strong-smelling urine.",
+            "If a headache appears, check the basics first: drink water steadily rather than in one large amount, keep your usual caffeine amount and timing if you drink coffee or tea (black coffee and unsweetened tea are covered in our [what can you drink while fasting guide](/guides/what-can-you-drink-while-fasting)), and make sure your eating window contains enough food and some salt from normal meals. Our [hydration while fasting guide](/guides/hydration-while-fasting) and [electrolytes while fasting page](/electrolytes-while-fasting) explain fluid and salt in more detail.",
+            "A headache that is severe, sudden, unlike your usual headaches, or paired with confusion, fainting, vomiting or weakness is not a fasting adjustment symptom — stop fasting and seek medical help promptly.",
+          ],
+        },
+        {
+          heading: "Fatigue, Irritability and Trouble Concentrating",
+          body: [
+            "Feeling tired, irritable or less sharp than usual is common in the first week or two, especially if the fasting window is long, sleep is short, or total food intake drops sharply. Meal timing and sleep interact: eating very late can disturb sleep for some people, and poor sleep makes hunger and irritability worse the next day. See our guide to [fasting and sleep](/guides/fasting-and-sleep) for scheduling ideas.",
+            "If fatigue persists beyond the adjustment period, the usual suspects are eating too little overall, too little protein, training hard while fasted before you are used to it, or a window that leaves you under-fuelled for your work. Shortening the fast — for example moving from 18:6 back to [16:8](/guides/16-8-intermittent-fasting-guide) or [14:10](/guides/14-10-intermittent-fasting-guide) — is a reasonable step, not a failure. Our [common fasting mistakes guide](/guides/common-fasting-mistakes) lists the patterns that cause most of these problems.",
+          ],
+          keyTakeaway: "Persistent fatigue usually means under-eating, poor sleep or too long a window — fix those before blaming the fast itself.",
+        },
+        {
+          heading: "Digestive Changes and Bad Breath",
+          body: [
+            "Some people notice constipation, bloating or reflux when they change meal timing. Eating very large meals quickly after a fast, dropping fibre and fluid, or eating close to bedtime are common triggers. Breaking the fast with a moderate meal and eating more later, keeping fibre and fluid up in the eating window, and finishing eating a few hours before bed help many people. Our guide on [how to break a fast](/guides/how-to-break-a-fast) covers the first meal in detail.",
+            "Dry mouth and stronger-smelling breath can also appear during longer fasting windows, partly because less saliva is produced when you are not eating. Drinking water, brushing your teeth and tongue, and sugar-free gum or mints (if they fit your approach to a clean fast) are simple countermeasures.",
+          ],
+        },
+        {
+          heading: "Who Should Not Fast Without Medical Advice",
+          body: [
+            "Intermittent fasting is not suitable for everyone. Diabetes UK and similar guidance consistently advise people with diabetes — especially those using insulin or medication that can cause low blood sugar — to seek medical advice before fasting, because medication timing and doses may need review. The same applies if you are pregnant or breastfeeding, under 18, underweight, have a history of eating disorders, or take medication that must be taken with food.",
+            "If any of these apply to you, do not start fasting on the basis of a general guide. A clinician who knows your history can say whether fasting is appropriate at all and, if so, how to do it safely. Ramadan fasting has its own religious exemptions and considerations, covered separately in our [Ramadan fasting guide](/guides/ramadan-fasting-guide).",
+          ],
+        },
+        {
+          heading: "Warning Signs: Stop and Seek Help",
+          body: [
+            "Mild hunger and a passing headache are adjustment symptoms; the following are not. Stop fasting, eat and drink, and seek medical advice promptly if you experience fainting or near-fainting, confusion, severe or worsening headache, vomiting or inability to keep fluids down, chest pain, a racing or irregular heartbeat, or signs of low blood sugar such as shaking, sweating and confusion if you have diabetes.",
+            "Also stop and get advice if side effects are getting worse week by week instead of easing, if you are losing weight much faster than intended, or if fasting is affecting your mood, work or relationships. A schedule you cannot sustain safely is the wrong schedule, and shorter windows such as 12:12 or 14:10 remain valid options — our [comparison of intermittent fasting schedules](/guides/intermittent-fasting-schedules-compared) lays out the trade-offs.",
+          ],
+          keyTakeaway: "Adjustment symptoms ease within days to a couple of weeks. Severe, worsening or alarming symptoms mean stop and seek medical advice.",
+        },
+      ],
+      table: {
+        caption: "Common early side effects, likely everyday causes and first steps",
+        headers: ["Side effect", "Common everyday causes", "First steps"],
+        rows: [
+          ["Hunger waves", "Old meal-time habits; too little food in the eating window", "Start with 12–14 hours; eat enough protein and fibre"],
+          ["Headache", "Too little fluid; sudden caffeine cut; poor sleep", "Drink water steadily; keep caffeine steady; sleep enough"],
+          ["Fatigue / irritability", "Under-eating; long window; late meals disturbing sleep", "Shorten the window; finish eating earlier; check total intake"],
+          ["Constipation / bloating", "Less fibre and fluid; very large first meal", "Moderate first meal; fibre and fluid in the eating window"],
+          ["Dry mouth / bad breath", "Less saliva while not eating", "Water, brushing teeth and tongue, sugar-free gum"],
+        ],
+      },
+      faqs: [
+        {
+          question: "How long do intermittent fasting side effects last?",
+          answer:
+            "For many people, hunger, headaches and irritability are strongest in the first few days and ease over one to two weeks as the routine settles. If symptoms persist or worsen beyond that, check fluid, sleep and total food intake, consider a shorter window, and seek medical advice if they continue.",
+        },
+        {
+          question: "Is a headache during fasting dangerous?",
+          answer:
+            "A mild headache early on is commonly linked to dehydration, caffeine changes or poor sleep and often responds to water and rest. A severe, sudden or unusual headache, or one with confusion, fainting, vomiting or weakness, needs prompt medical attention — do not push through it.",
+        },
+        {
+          question: "Should I stop fasting if I feel tired every day?",
+          answer:
+            "Daily fatigue is a signal to adjust, not necessarily to quit entirely. Eating enough in the window, sleeping properly and shortening the fast (for example 18:6 to 16:8 or 14:10) fix many cases. If fatigue continues despite those changes, stop and discuss it with a clinician.",
+        },
+        {
+          question: "Can I take painkillers for a fasting headache?",
+          answer:
+            "Some painkillers are best taken with food, and regular use can irritate the stomach. Follow the packet instructions and ask a pharmacist or clinician what is appropriate for you, rather than relying on painkillers to push through repeated headaches.",
+        },
+      ],
+      clinicalNotice:
+        "This guide is general information, not medical advice. Do not fast without medical advice if you have diabetes, are pregnant or breastfeeding, are under 18 or underweight, have a history of eating disorders, or take medication that must be taken with food or can cause low blood sugar. Seek urgent medical help for fainting, confusion, severe headache, chest pain, vomiting or inability to keep fluids down.",
+    },
+  },
 ];
