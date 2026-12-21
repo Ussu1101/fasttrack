@@ -1174,4 +1174,98 @@ export const GUIDES: GuideArticle[] = [
         "This guide is general information, not medical advice. Do not fast without medical advice if you have diabetes, are pregnant or breastfeeding, are under 18 or underweight, have a history of eating disorders, or take medication that must be taken with food or can cause low blood sugar. Seek urgent medical help for fainting, confusion, severe headache, chest pain, vomiting or inability to keep fluids down.",
     },
   },
+  {
+    slug: "5-2-diet-guide",
+    title: "The 5:2 Diet Explained: How the Two Fast Days Work",
+    shortDescription:
+      "How the 5:2 diet works — five normal eating days and two low-calorie fast days each week — what to eat on fast days, who it suits, common mistakes, and how it compares with daily time-restricted eating like 16:8.",
+    category: "Nutrition",
+    readTime: "8 min read",
+    publishedAt: "2026-12-22",
+    updatedAt: "2026-12-22",
+    author: "Muhammad Usama",
+    content: {
+      leadParagraph:
+        "The 5:2 diet is a weekly pattern rather than a daily one: you eat normally on five days of the week and eat very lightly — roughly a quarter of your usual intake — on the other two, non-consecutive days. It became widely known through Dr Michael Mosley's BBC Horizon documentary and book, and it remains one of the most searched fasting patterns because the restriction is confined to two days. This guide explains how the fast days actually work, what a sensible fast-day plate looks like, who tends to do well on 5:2, and where people commonly go wrong. It is general information, not medical advice; if you have a medical condition or take medication, talk to a clinician before fasting.",
+      sections: [
+        {
+          heading: "How the 5:2 Week Is Structured",
+          body: [
+            "Pick two non-consecutive days — Monday and Thursday is the classic pairing — and keep them consistent so the routine becomes automatic. On those days, the original 5:2 guidance was around 500 calories for women and 600 for men, roughly a quarter of a typical day's intake. On the other five days you eat normally: no calorie counting, but also no deliberate overeating to 'make up' for the fast days, which is the single most common reason 5:2 stalls.",
+            "Because the deficit comes from just two days, the weekly maths is forgiving. Two fast days at a quarter intake create roughly a 20 percent weekly calorie reduction if the other five days stay genuinely normal — comparable to a moderate daily diet, but concentrated. Our [comparison of intermittent fasting schedules](/guides/intermittent-fasting-schedules-compared) puts 5:2 side by side with daily windows if you are deciding between them.",
+          ],
+        },
+        {
+          heading: "What to Eat on a Fast Day",
+          body: [
+            "With only 500–600 calories to spend, protein and fibre give you the most fullness per calorie: eggs, Greek yoghurt, chicken or fish, lentils, and large portions of low-calorie vegetables. Many people split the allowance into two small meals — a light breakfast and an early evening meal — while others prefer one evening meal and keep the day simple. Either works; the total matters more than the timing.",
+            "Drinks are your main tool between meals. Water, black tea and black coffee add no calories, and staying hydrated prevents the headache many beginners blame on hunger. Our [hydration while fasting guide](/guides/hydration-while-fasting) and [what can you drink while fasting](/guides/what-can-you-drink-while-fasting) cover what fits. Avoid spending fast-day calories on juice, milky coffee or alcohol — liquid calories barely dent hunger and quickly use up the whole allowance.",
+          ],
+        },
+        {
+          heading: "5:2 Compared With Daily Windows Like 16:8",
+          body: [
+            "Daily time-restricted eating, such as [16:8](/guides/16-8-intermittent-fasting-guide) or the gentler [14:10](/guides/14-10-intermittent-fasting-guide), spreads a smaller restriction across every day and suits people who like a fixed daily rhythm and dislike counting calories. 5:2 suits people who would rather have five completely normal days — including social meals — and accept two harder days, and who do not mind rough calorie awareness twice a week.",
+            "Neither pattern is inherently superior for weight loss; adherence decides. If two very low days leave you irritable and ravenous the next morning, a daily window may fit better. If skipping breakfast every day feels like a grind, confining the effort to two days may be easier to sustain for months, which is what actually produces results.",
+          ],
+        },
+        {
+          heading: "Common 5:2 Mistakes",
+          body: [
+            "The first mistake is compensating on normal days — treating them as feast days erases the weekly deficit entirely. The second is choosing consecutive fast days, which doubles the difficulty for no extra benefit and makes under-eating and poor sleep more likely. The third is exercising hard on a fast day before you are adapted; light walking is fine, but save intense training for eating days at first, as our [exercise while fasting guide](/guides/exercise-while-fasting) explains.",
+            "A subtler mistake is letting fast-day calories creep: cooking oils, dressings, milk in tea and 'just a bite' tasting while cooking can quietly double a 500-calorie day. Weighing or at least carefully estimating portions on the two fast days — only those two days — keeps the pattern honest without turning the whole week into a diet.",
+          ],
+        },
+        {
+          heading: "Who Should Not Do 5:2",
+          body: [
+            "Very low calorie days are not appropriate for everyone. Do not start 5:2 without medical advice if you have diabetes (especially if you use insulin or medication that can cause low blood sugar), are pregnant or breastfeeding, are under 18, are underweight, or have a history of eating disorders. The NHS advises that people with certain medical conditions should not fast, and medication that must be taken with food needs a plan for fast days.",
+            "Warning signs on a fast day — fainting, confusion, severe headache, vomiting or feeling unable to function — mean stop, eat, and seek medical advice rather than pushing through. Mild hunger and a slight headache in the first week or two are common and usually ease; our [intermittent fasting side effects guide](/guides/intermittent-fasting-side-effects) explains what is normal and what is not.",
+          ],
+        },
+        {
+          heading: "A Simple First Two Weeks",
+          body: [
+            "Week one: choose your two days, plan both fast-day menus in advance, and shop for them so no decisions are left to a hungry evening. Keep normal days genuinely normal. Week two: repeat the same days and similar menus, note which meal split kept you fullest, and adjust the timing rather than the calories. Most people find the second week noticeably easier than the first.",
+            "Track progress weekly, not daily — weight naturally fluctuates after fast and normal days. If after four to six consistent weeks nothing is changing, the usual culprit is normal-day compensation, not the fast days. New to fasting altogether? Start with our [intermittent fasting for beginners guide](/guides/intermittent-fasting-for-beginners) and use the calculator on this site to plan your eating windows on normal days.",
+          ],
+        },
+      ],
+      table: {
+        headers: ["Aspect", "5:2 diet", "Daily window (e.g. 16:8)"],
+        rows: [
+          ["Pattern", "2 low-calorie days, 5 normal days", "Same eating window every day"],
+          ["Fast-day intake", "About 500–600 calories", "No calories in the fasting window"],
+          ["Calorie counting", "Rough count on 2 days only", "Usually none"],
+          ["Social meals", "Easy on 5 normal days", "Must fit the daily window"],
+          ["Main risk", "Overeating on normal days", "Overeating inside the window"],
+          ["Suits people who", "Prefer effort concentrated in 2 days", "Prefer a fixed daily rhythm"],
+        ],
+      },
+      faqs: [
+        {
+          question: "Can the two 5:2 fast days be consecutive?",
+          answer:
+            "The classic 5:2 pattern uses non-consecutive days, such as Monday and Thursday. Consecutive very-low-calorie days are harder, more likely to disturb sleep and concentration, and offer no proven extra benefit, so keep at least one normal day between fast days.",
+        },
+        {
+          question: "How many calories should I eat on a 5:2 fast day?",
+          answer:
+            "The original guidance was about 500 calories for women and 600 for men — roughly a quarter of a typical day's intake. Taller, larger or very active people may need somewhat more; the principle is a substantial reduction, not a precise magic number.",
+        },
+        {
+          question: "Will I lose weight on the 5:2 diet?",
+          answer:
+            "Many people do, because two low days create a weekly calorie deficit — provided the five normal days stay normal. If weight is not changing after several consistent weeks, normal-day overeating is the most common reason.",
+        },
+        {
+          question: "Can I exercise on a 5:2 fast day?",
+          answer:
+            "Light activity such as walking is fine for most people. Until you are adapted, keep intense training for normal eating days, and stop and eat if you feel dizzy, faint or unwell.",
+        },
+      ],
+      clinicalNotice:
+        "This guide is general information, not medical advice. Do not follow very-low-calorie fast days without medical advice if you have diabetes, are pregnant or breastfeeding, are under 18 or underweight, have a history of eating disorders, or take medication that must be taken with food or can cause low blood sugar. Seek urgent medical help for fainting, confusion, severe headache, chest pain, vomiting or inability to keep fluids down.",
+    },
+  },
 ];
