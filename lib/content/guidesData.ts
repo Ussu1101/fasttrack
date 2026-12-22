@@ -1268,4 +1268,98 @@ export const GUIDES: GuideArticle[] = [
         "This guide is general information, not medical advice. Do not follow very-low-calorie fast days without medical advice if you have diabetes, are pregnant or breastfeeding, are under 18 or underweight, have a history of eating disorders, or take medication that must be taken with food or can cause low blood sugar. Seek urgent medical help for fainting, confusion, severe headache, chest pain, vomiting or inability to keep fluids down.",
     },
   },
+  {
+    slug: "omad-one-meal-a-day-guide",
+    title: "OMAD (One Meal a Day): How It Works and Who Should Avoid It",
+    shortDescription:
+      "How OMAD — one meal a day — works: the roughly 23:1 fasting pattern, what the single meal should contain, how it compares with 16:8 and 20:4, common mistakes, and who should not try it.",
+    category: "Nutrition",
+    readTime: "8 min read",
+    publishedAt: "2026-12-22",
+    updatedAt: "2026-12-22",
+    author: "Muhammad Usama",
+    content: {
+      leadParagraph:
+        "OMAD stands for one meal a day: you fast for roughly 23 hours and eat all of the day's food in a single meal, usually within about an hour. It is the most compressed form of daily time-restricted eating — effectively a 23:1 schedule — and it attracts people who want the simplest possible rule and no decisions about food for most of the day. It is also the easiest pattern to get wrong, because one meal has to carry a full day of energy, protein and micronutrients. This guide explains how OMAD works, what the meal needs to contain, how it compares with gentler windows, and who should avoid it. It is general information, not medical advice; if you have a medical condition or take medication, talk to a clinician before fasting.",
+      sections: [
+        {
+          heading: "How the OMAD Day Is Structured",
+          body: [
+            "Most people place the single meal in the early evening, so the fast runs from one dinner to the next and social meals stay possible. During the fasting hours, water, black tea and black coffee are the usual drinks; anything with calories ends the fast, as our [what breaks a fast guide](/guides/what-breaks-a-fast) explains. The meal itself is eaten at a normal pace over roughly 30 to 60 minutes — it is one sitting, not a race and not an all-evening graze.",
+            "OMAD is not automatically a very-low-calorie diet. The intention is to eat a full day's nutrition in that one meal, which for most adults means a substantially larger plate than a normal dinner. People who simply eat one ordinary-sized meal often end up under-eating by a wide margin, which brings fatigue, poor sleep and muscle loss rather than sustainable fat loss.",
+          ],
+        },
+        {
+          heading: "What the Single Meal Needs to Contain",
+          body: [
+            "Protein comes first: with only one eating opportunity, aim for a generous portion — meat, fish, eggs, dairy, lentils or tofu — because total daily protein is what protects muscle while you lose weight. Add fibre-rich vegetables, a source of healthy fats such as olive oil or nuts, and enough carbohydrate to reach a sensible daily energy total. A meal built only from salad and lean protein will leave most people far short of their needs.",
+            "Micronutrients are the quiet risk of eating once a day, so variety across the week matters more than perfection in a single meal: rotate protein sources, include different coloured vegetables, and do not skip food groups entirely. Hydration also needs attention across the long fast; our [hydration while fasting guide](/guides/hydration-while-fasting) and [what can you drink while fasting](/guides/what-can-you-drink-while-fasting) cover fluids and when electrolytes become relevant on longer fasts.",
+          ],
+        },
+        {
+          heading: "OMAD Compared With 16:8 and 20:4",
+          body: [
+            "A [16:8 window](/guides/16-8-intermittent-fasting-guide) leaves eight hours for two or three meals and suits most beginners. An [18:6 window](/guides/18-6-intermittent-fasting-guide) or a 20:4 pattern narrows eating to one large meal plus a small snack or second light meal, which many people find a practical middle ground. OMAD removes that flexibility entirely: the rule is simpler, but hunger, social friction and the risk of under-eating all rise. Our [comparison of intermittent fasting schedules](/guides/intermittent-fasting-schedules-compared) puts these patterns side by side.",
+            "There is no strong evidence that compressing the same calories into one meal beats a wider window for weight loss; total intake and adherence decide results. OMAD's real advantage is behavioural — some people find one clear rule easier to keep than watching a window. If that is not you, a wider window you can sustain for months will outperform OMAD done for two miserable weeks.",
+          ],
+        },
+        {
+          heading: "Common OMAD Mistakes",
+          body: [
+            "The biggest mistake is chronic under-eating: one normal dinner is rarely a full day's nutrition, and weeks of large deficits cost muscle, energy and sleep quality. The second is the opposite — turning the meal into an unrestricted binge of low-quality food, which can erase the deficit and leave you feeling ill. The third is jumping straight from three meals a day to OMAD; stepping down through 16:8 and 18:6 over a few weeks is far more tolerable, as our [how to choose a fasting window guide](/guides/how-to-choose-a-fasting-window) explains.",
+            "Training needs care too. Hard exercise deep into a 23-hour fast suits few people; most do better training shortly before the meal or keeping fasted sessions light. Our [exercise while fasting guide](/guides/exercise-while-fasting) covers timing, and [how to break a fast](/guides/how-to-break-a-fast) covers easing into the meal after a long fast instead of overwhelming your stomach.",
+          ],
+        },
+        {
+          heading: "Who Should Not Do OMAD",
+          body: [
+            "Eating once a day is not appropriate for everyone. Do not try OMAD without medical advice if you have diabetes (especially if you use insulin or medication that can cause low blood sugar), are pregnant or breastfeeding, are under 18, are underweight, or have a history of eating disorders. Medication that must be taken with food several times a day is also a practical barrier that needs a clinician's plan, not willpower.",
+            "Warning signs during the fast — fainting, confusion, severe headache, vomiting, chest pain or feeling unable to function — mean stop, eat, and seek medical advice rather than pushing through. Mild hunger waves and a slight headache in the first week are common and usually ease; our [intermittent fasting side effects guide](/guides/intermittent-fasting-side-effects) explains what is normal and what is not.",
+          ],
+        },
+        {
+          heading: "A Sensible Way to Try It",
+          body: [
+            "Build up gradually: two weeks of 16:8, then 18:6 or 20:4, then OMAD on some days rather than every day. Many people settle on OMAD three or four days a week with wider windows on training or social days, which keeps most of the simplicity with far less strain. Plan the meal in advance, eat it at a consistent time, and use the calculator on this site to map your fasting and eating hours.",
+            "Judge the experiment after three to four weeks, not three days: energy, sleep, hunger, training performance and weight trend together tell you whether OMAD fits your life. If sleep deteriorates or you are thinking about food all day, widen the window — that is a successful adjustment, not a failure. New to fasting altogether? Start with our [intermittent fasting for beginners guide](/guides/intermittent-fasting-for-beginners) instead of OMAD.",
+          ],
+        },
+      ],
+      table: {
+        headers: ["Aspect", "OMAD (23:1)", "16:8 window"],
+        rows: [
+          ["Eating window", "About 1 hour, one meal", "8 hours, 2–3 meals"],
+          ["Daily decisions", "Almost none until the meal", "Meals planned inside window"],
+          ["Main risk", "Under-eating / missing nutrients", "Overeating inside the window"],
+          ["Social meals", "Only if timed as the meal", "Usually easy to fit"],
+          ["Hunger", "Strongest, especially at first", "Mild for most people"],
+          ["Suits people who", "Want one simple rule", "Want a sustainable daily rhythm"],
+        ],
+      },
+      faqs: [
+        {
+          question: "Is OMAD the same as a 23:1 fast?",
+          answer:
+            "Essentially yes. OMAD means eating one meal within roughly a one-hour window and fasting the other 23 hours, so it is the 23:1 version of time-restricted eating. Some people allow a slightly longer meal, but the principle is a single daily sitting.",
+        },
+        {
+          question: "Will I lose weight on OMAD?",
+          answer:
+            "Many people do, because one meal usually means fewer total calories — but only if the meal does not become an unrestricted binge. Eating a full, balanced day's nutrition in that meal matters more than eating as little as possible.",
+        },
+        {
+          question: "Can I drink coffee during the OMAD fast?",
+          answer:
+            "Black coffee, black tea and water contain negligible calories and are what most people drink during the fast. Milk, sugar, juice or anything with meaningful calories ends the fast, so keep them for the meal.",
+        },
+        {
+          question: "Should beginners start with OMAD?",
+          answer:
+            "No. OMAD is an advanced pattern. Start with a gentler window such as 14:10 or 16:8 for a few weeks, then narrow gradually through 18:6 or 20:4 if you still want to try one meal a day.",
+        },
+      ],
+      clinicalNotice:
+        "This guide is general information, not medical advice. Do not follow one-meal-a-day fasting without medical advice if you have diabetes, are pregnant or breastfeeding, are under 18 or underweight, have a history of eating disorders, or take medication that must be taken with food or can cause low blood sugar. Seek urgent medical help for fainting, confusion, severe headache, chest pain, vomiting or inability to keep fluids down.",
+    },
+  },
 ];
