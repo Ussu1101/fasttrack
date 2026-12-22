@@ -1639,4 +1639,91 @@ export const GUIDES: GuideArticle[] = [
         "This guide is general information, not medical advice. Do not follow Eat Stop Eat or any 24-hour fast without clinician advice if you are pregnant or breastfeeding, underweight, under 18, have diabetes or a history of eating disorders, or take insulin, glucose-lowering or blood-pressure medication or any medication that must be taken with food. Stop the fast and seek urgent medical help for fainting, confusion, severe headache, chest pain, vomiting or inability to keep fluids down.",
     },
   },
+
+  {
+    slug: "12-12-intermittent-fasting-guide",
+    title: "12:12 Intermittent Fasting: The Gentlest Way to Start",
+    shortDescription:
+      "How 12:12 intermittent fasting works: eat within a 12-hour window, fast for 12 hours, who it suits, how it compares with 14:10 and 16:8, and how to use it as a stepping stone.",
+    category: "Nutrition",
+    readTime: "7 min read",
+    publishedAt: "2026-12-23",
+    updatedAt: "2026-12-23",
+    author: "Muhammad Usama",
+    content: {
+      leadParagraph:
+        "12:12 intermittent fasting means eating all your meals inside a 12-hour window and fasting for the other 12 hours — for example, eating between 7am and 7pm and fasting from 7pm to 7am. It is the gentlest fasting schedule in common use: for many people it mostly means stopping late-night snacking and eating breakfast at a normal time. That makes it the easiest schedule to start with, a sensible long-term pattern for people who find longer fasts too hard, and a natural stepping stone toward 14:10 or 16:8. This guide explains how to set your window, what results to realistically expect, and who should still check with a clinician first. It is general information, not medical advice.",
+      sections: [
+        {
+          heading: "How 12:12 Is Structured",
+          body: [
+            "Pick a 12-hour eating window that fits your day and keep it roughly the same every day. Common choices are 7am to 7pm, 8am to 8pm, or 9am to 9pm for people who eat dinner late. Inside the window you eat your normal meals; outside it you have water, black tea and black coffee only, since anything with calories ends the fast, as our [what breaks a fast guide](/guides/what-breaks-a-fast) explains.",
+            "Most of the 12 fasting hours are spent asleep, which is exactly why 12:12 feels easy. If you sleep eight hours, you are only awake and fasting for about two hours on each side of the window. The main change for most people is a firm kitchen closing time in the evening instead of grazing until bed.",
+          ],
+        },
+        {
+          heading: "What Results to Expect",
+          body: [
+            "Be honest about the size of the effect: a 12-hour fast is close to how many people already eat, so weight change from 12:12 alone is usually modest. Where it helps most is structure — cutting out late-night snacks and sugary drinks after dinner removes calories that are easy to overlook, and a consistent overnight break gives digestion a regular rest, which many people find improves morning appetite and sleep quality. Our [fasting and sleep guide](/guides/fasting-and-sleep) covers that link.",
+            "If weight loss is the main goal, 12:12 works best as the first step rather than the final schedule. Use it to build the habit of a defined eating window, then tighten to [14:10](/guides/14-10-intermittent-fasting-guide) or [16:8](/guides/16-8-intermittent-fasting-guide) once the routine feels automatic. People who cannot sustain longer windows for medical or lifestyle reasons can still keep 12:12 long term; a schedule you follow every day beats a stricter one you abandon.",
+          ],
+        },
+        {
+          heading: "What to Eat in the Window",
+          body: [
+            "12:12 does not restrict what you eat, but food quality decides whether the window helps. Three normal meals with protein at each one, fibre-rich vegetables and minimally processed foods keep you full enough that the evening cutoff is not a struggle. A very light dinner followed by a long evening is the combination most likely to end in snacking.",
+            "Watch liquid calories inside the window too: sweetened tea, juice and milky coffees between meals can quietly add up to a meal's worth of calories. Our [what can you drink while fasting guide](/guides/what-can-you-drink-while-fasting) lists what fits inside and outside the window.",
+          ],
+        },
+        {
+          heading: "12:12 vs 14:10 and 16:8",
+          body: [
+            "The three schedules are the same idea at different strengths. 14:10 fasts for 14 hours with a 10-hour eating window, and 16:8 fasts for 16 hours with an 8-hour window. Each step removes roughly one snacking occasion and extends the overnight fast, which is where most of the metabolic effects of time-restricted eating are thought to come from.",
+            "Our [intermittent fasting schedules compared guide](/guides/intermittent-fasting-schedules-compared) puts all the common patterns side by side. The practical rule is simple: start at the longest window you can keep seven days a week without misery, and only shorten it when the current one feels easy.",
+          ],
+        },
+        {
+          heading: "A Sensible Way to Start",
+          body: [
+            "Week one: just set the evening cutoff. Eat breakfast whenever you normally do, finish dinner and all snacks by your chosen closing time, and brush your teeth afterwards as a signal the kitchen is closed. Week two: fix the morning opening time as well, so the full 12 hours are consistent. Use the calculator on this site to map your exact fasting and eating hours.",
+            "After two to four comfortable weeks, decide whether to stay at 12:12 or step up. If evenings feel easy and mornings are not a struggle, try 14:10 by moving breakfast one hour later and dinner one hour earlier. If 12:12 is already a stretch because of your work or family schedule, staying there is a perfectly good outcome. New to fasting altogether? Our [intermittent fasting for beginners guide](/guides/intermittent-fasting-for-beginners) walks through the whole first month.",
+          ],
+        },
+      ],
+      table: {
+        headers: ["Aspect", "12:12", "14:10", "16:8"],
+        rows: [
+          ["Eating window", "12 hours", "10 hours", "8 hours"],
+          ["Fasting window", "12 hours", "14 hours", "16 hours"],
+          ["Typical window", "7am-7pm", "8am-6pm", "12pm-8pm"],
+          ["Difficulty", "Easiest", "Easy to moderate", "Moderate"],
+          ["Suits people who", "Are starting out or cannot fast longer", "Want a step up that still allows breakfast", "Want the most studied daily pattern"],
+        ],
+      },
+      faqs: [
+        {
+          question: "Is 12:12 fasting long enough to do anything?",
+          answer:
+            "It is a mild pattern, so effects are modest, but it is not nothing: it removes late-night snacking, gives digestion a consistent overnight break, and builds the eating-window habit that longer schedules depend on. Many people use it as the first step toward 14:10 or 16:8.",
+        },
+        {
+          question: "Can I drink coffee during the 12-hour fast?",
+          answer:
+            "Black coffee, black tea and water are fine and do not break the fast. Milk, sugar, honey or cream add calories and end the fasting window, so keep those inside your eating hours.",
+        },
+        {
+          question: "What is the best 12:12 window?",
+          answer:
+            "The one you can keep every day. An earlier window such as 7am to 7pm aligns better with sleep and daylight, but a 9am to 9pm window you actually follow beats an earlier one you keep breaking.",
+        },
+        {
+          question: "Should I move from 12:12 to 16:8?",
+          answer:
+            "Only if 12:12 feels easy after a few weeks and you want a stronger pattern. Step through 14:10 first rather than jumping straight to 16:8, and stay at whichever schedule you can sustain.",
+        },
+      ],
+      clinicalNotice:
+        "This guide is general information, not medical advice. Even a gentle schedule like 12:12 needs medical advice first if you have diabetes, are pregnant or breastfeeding, are under 18 or underweight, have a history of eating disorders, or take medication that must be taken with food or can cause low blood sugar. Seek urgent medical help for fainting, confusion, severe headache, chest pain, vomiting or inability to keep fluids down.",
+    },
+  },
 ];
