@@ -1455,4 +1455,96 @@ export const GUIDES: GuideArticle[] = [
         "This guide is general information, not medical advice. Do not follow alternate day fasting without medical advice if you have diabetes, are pregnant or breastfeeding, are under 18 or underweight, have a history of eating disorders, or take medication that must be taken with food or can cause low blood sugar. Seek urgent medical help for fainting, confusion, severe headache, chest pain, vomiting or inability to keep fluids down.",
     },
   },
+{
+    slug: "warrior-diet-20-4-guide",
+    title: "The Warrior Diet (20:4): How It Works and Who Should Avoid It",
+    shortDescription:
+        "The Warrior Diet compresses eating into a four-hour evening window after a 20-hour fast. Here is how 20:4 works, how it compares with 16:8 and OMAD, and who should avoid it.",
+      category: "Nutrition",
+      readTime: "8 min read",
+      publishedAt: "2026-12-22",
+      updatedAt: "2026-12-22",
+      author: "Muhammad Usama",
+      content: {
+        leadParagraph:
+          "The Warrior Diet, usually written as 20:4, means fasting for about 20 hours and eating within a four-hour window, most often in the evening. It is one of the stricter daily intermittent fasting patterns: simpler than counting calories all day, but much harder to sustain than 16:8, and it leaves very little room to fit enough protein, fibre and total food into the day.",
+        sections: [
+          {
+            heading: "What Is the Warrior Diet (20:4)?",
+            body: [
+              "On a typical 20:4 day you might finish eating at 8pm, fast through the night and the next day, then eat again between 4pm and 8pm. That window usually holds two meals, or one large meal plus a smaller protein-rich meal or snack, rather than a single sitting. During the fasting hours, water, black tea and black coffee are the usual drinks; anything with calories ends the fast, as our [what breaks a fast guide](/guides/what-breaks-a-fast) explains.",
+              "The original Warrior Diet idea allowed small amounts of raw fruit, vegetables or light protein during the day, but the modern 20:4 version most people mean is a clean 20-hour fast followed by a four-hour eating window. If you are new to fasting, do not start here: our [intermittent fasting for beginners guide](/guides/intermittent-fasting-for-beginners) and the gentler [16:8 schedule](/guides/16-8-intermittent-fasting-guide) are better first steps.",
+            ],
+          },
+          {
+            heading: "How 20:4 Compares With 16:8 and OMAD",
+            body: [
+              "A [16:8 window](/guides/16-8-intermittent-fasting-guide) leaves eight hours for two or three meals and fits most work and family routines. The Warrior Diet halves that window, so meal planning matters much more and social meals outside the window become difficult. [OMAD, one meal a day](/guides/omad-one-meal-a-day-guide), goes further still, with roughly one hour to eat and the highest risk of under-eating.",
+              "Longer is not automatically better. What matters is whether you can eat enough, keep protein and variety up, sleep well and repeat the pattern for months. Weekly patterns such as the [5:2 diet](/guides/5-2-diet-guide) and [alternate day fasting](/guides/alternate-day-fasting-guide) take a different approach again, concentrating restriction on certain days instead of every day. Our [comparison of intermittent fasting schedules](/guides/intermittent-fasting-schedules-compared) puts the main patterns side by side.",
+            ],
+          },
+          {
+            heading: "Eating Enough in a Four-Hour Window",
+            body: [
+              "The most common 20:4 problem is quietly eating too little, especially too little protein. Plan the window around protein first: a practical planning target many active adults use is roughly 1.2 to 1.6 grams of protein per kilogram of body weight per day, split across the two meals in the window, although individual needs vary and a clinician or dietitian can advise on your situation. Build each meal around a clear protein source, then add vegetables, whole grains or potatoes, and healthy fats so the window covers a full day of nutrition.",
+              "Break the fast in stages rather than with one huge meal. A moderate first meal with protein and vegetables, eaten slowly, followed by a second meal later in the window, is usually more comfortable than trying to eat everything at once. Our [how to break a fast guide](/guides/how-to-break-a-fast) covers easing back into eating after a long fast.",
+            ],
+          },
+          {
+            heading: "Hydration, Electrolytes, Training and Sleep",
+            body: [
+              "With food compressed into four hours, the drinks and salt that normally come with meals disappear for most of the day, so hydration needs deliberate attention. Keep water visible, drink steadily across the fasting hours rather than all at once, and include normal salted meals in the window; our [hydration while fasting guide](/guides/hydration-while-fasting) and [what you can drink while fasting](/guides/what-can-you-drink-while-fasting) explain fluids, and electrolytes become more relevant if you sweat heavily or train hard.",
+              "Training timing matters more on 20:4 than on gentler schedules. Many people do best training shortly before the eating window opens, or inside it between the two meals, and keeping sessions deep into the fast light. Eating very late can also disturb sleep, so finish the window a few hours before bed where you can; our [exercise while fasting guide](/guides/exercise-while-fasting) and [fasting and sleep guide](/guides/fasting-and-sleep) cover both in more detail.",
+            ],
+          },
+          {
+            heading: "Common Warrior Diet Mistakes",
+            body: [
+              "The first mistake is under-eating protein and total food for weeks, which costs energy, training performance and muscle. The second is the opposite: treating the four-hour window as an unrestricted binge of low-quality food, which can erase any calorie deficit and leave you feeling ill. The third is jumping straight from three meals a day to 20:4; stepping down through 16:8 and [18:6](/guides/18-6-intermittent-fasting-guide) over a few weeks is far more tolerable.",
+              "Other traps include relying on coffee to suppress hunger all day, training hard while fasted before you are adapted, and ignoring persistent warning signs. Mild hunger waves in the first week or two are common; our [intermittent fasting side effects guide](/guides/intermittent-fasting-side-effects) and [how to handle hunger guide](/guides/how-to-handle-hunger) explain what usually eases and what does not.",
+            ],
+          },
+          {
+            heading: "Who Should Avoid 20:4, and a Sensible Way to Try It",
+            body: [
+              "A 20-hour daily fast is not appropriate for everyone. Do not try the Warrior Diet without clinician advice if you have diabetes, a history of eating disorders, are pregnant or breastfeeding, are under 18 or underweight, or take glucose-lowering or blood-pressure medication or any medication that must be taken with food. Warning signs during a fast - fainting, confusion, severe headache, vomiting, chest pain or feeling unable to function - mean stop, eat, and seek medical advice rather than pushing through.",
+              "If none of that applies and you still want to try it, build up gradually: hold 16:8 comfortably first, then 18:6, then try 20:4 on a few days a week before making it daily. Judge the experiment after three to four weeks, not three days: energy, sleep, hunger, training and weight trend together tell you whether it fits your life. If sleep deteriorates or you think about food all day, widen the window - that is a successful adjustment, not a failure.",
+            ],
+          },
+        ],
+        table: {
+          headers: ["Aspect", "Warrior Diet 20:4", "16:8", "OMAD"],
+          rows: [
+            ["Eating window", "4 hours, usually evening", "8 hours", "About 1 hour, one meal"],
+            ["Fasting hours", "20 hours daily", "16 hours daily", "About 23 hours daily"],
+            ["Difficulty", "High; planning matters", "Moderate; most widely used", "Very high; under-eating risk"],
+            ["Suits people who", "Prefer one evening eating block and can eat enough in it", "Want a sustainable daily rhythm", "Want the simplest possible rule and tolerate long fasts"],
+          ],
+        },
+        faqs: [
+          {
+            question: "What can I have during the 20-hour fast?",
+            answer:
+              "In the modern 20:4 version, water, black tea and black coffee are the usual fasting-window drinks, and anything with calories ends the fast. If you follow the original Warrior Diet allowance of small raw snacks during the day, you are not strictly fasting for 20 hours, so be clear with yourself about which version you are doing.",
+          },
+          {
+            question: "Is the Warrior Diet better than 16:8 for weight loss?",
+            answer:
+              "Not inherently. A shorter window can make a calorie deficit easier for some people and impossible to sustain for others, and there are no guarantees either way. The pattern you can follow consistently, while eating enough protein and sleeping well, is the one most likely to work for you.",
+          },
+          {
+            question: "Can I train while doing 20:4?",
+            answer:
+              "Many people can, but timing matters: training shortly before the eating window, or between the two meals inside it, usually feels and performs better than hard training deep into the fast. Keep fasted sessions light until you know how you respond, and stop and eat if you feel faint or unwell.",
+          },
+          {
+            question: "Should beginners start with the Warrior Diet?",
+            answer:
+              "No. It is an advanced pattern. Start with a daily window such as 14:10 or 16:8, then try 18:6, and only move to 20:4 if you still want a stricter schedule and are eating, sleeping and feeling well on the gentler ones.",
+          },
+        ],
+        clinicalNotice:
+          "This guide is general information, not medical advice. Do not follow the Warrior Diet (20:4) without clinician advice if you have diabetes, a history of eating disorders, are pregnant or breastfeeding, are under 18 or underweight, or take glucose-lowering or blood-pressure medication or medication that must be taken with food. Seek urgent medical help for fainting, confusion, severe headache, chest pain, vomiting or inability to keep fluids down.",
+      },
+    },
 ];
