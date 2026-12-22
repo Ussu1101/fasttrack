@@ -1547,4 +1547,96 @@ export const GUIDES: GuideArticle[] = [
           "This guide is general information, not medical advice. Do not follow the Warrior Diet (20:4) without clinician advice if you have diabetes, a history of eating disorders, are pregnant or breastfeeding, are under 18 or underweight, or take glucose-lowering or blood-pressure medication or medication that must be taken with food. Seek urgent medical help for fainting, confusion, severe headache, chest pain, vomiting or inability to keep fluids down.",
       },
     },
+
+  {
+    slug: "eat-stop-eat-24-hour-fast-guide",
+    title: "Eat Stop Eat: The 24-Hour Fast Once or Twice a Week, Explained",
+    shortDescription: "Eat Stop Eat means one or two 24-hour fasts a week and normal eating the rest of the time. How a fast day works, what to eat around it, and who should avoid it.",
+    category: "Nutrition",
+    readTime: "8 min read",
+    publishedAt: "2026-12-22",
+    updatedAt: "2026-12-22",
+    author: "FastTrack Editorial Team",
+    content: {
+      leadParagraph:
+        "Eat Stop Eat is one of the simplest intermittent fasting patterns to describe and one of the harder ones to do: fast for a full 24 hours, once or twice a week, and eat normally on the other days. There is no daily eating window to track and no list of permitted foods, but a full day without calories is a real step up from skipping breakfast. This guide explains how a 24-hour fast day actually works, what to eat before and after it, how it compares with gentler schedules, and who should not try it without medical advice first.",
+      sections: [
+        {
+          heading: "What Eat Stop Eat Is",
+          body: [
+            "The approach was popularised by nutrition writer Brad Pilon, and its appeal is the contrast it creates within the week. Instead of eating a little less every day, you take one or two longer breaks from food and leave the remaining days alone. A typical fast runs from dinner to dinner: you finish eating at, say, 7 p.m. on Monday, eat nothing through Tuesday daytime, and sit down to dinner again at 7 p.m. on Tuesday. Because both ends of the fast are anchored to a normal evening meal, you still eat something on every calendar day, which many people find easier to plan around work and family life than a fast that removes a whole day of meals.",
+            "On non-fasting days the instruction is simply to eat normally. That word matters. Eat Stop Eat is not a licence to compensate with oversized meals, and it does not prescribe a particular diet for the eating days. The weekly effect, if there is one, comes from the calories not eaten during the fast days, so quietly eating them back afterwards removes the point of the exercise. People who are new to fasting should read our [guide for beginners](/guides/intermittent-fasting-for-beginners) and build up through shorter windows before attempting a full 24 hours.",
+          ],
+        },
+        {
+          heading: "How a 24-Hour Fast Day Works",
+          body: [
+            "During the fast itself, the rule is no calories. Water is the main drink, and plain black tea or black coffee are usually treated as compatible with the fast because they contain effectively no energy. Milk, sugar, honey, juice, smoothies and alcohol all end the fast, as does anything eaten, however small. If you are unsure where a particular drink or supplement falls, our [what breaks a fast guide](/guides/what-breaks-a-fast) works through the common borderline cases. Hunger during a 24-hour fast tends to arrive in waves around your usual meal times rather than rising steadily, and it often eases once that meal time has passed.",
+            "Fluid and salt deserve more attention on a full fast day than on a short one, because the water and sodium that normally arrive with food are missing. Drink to thirst, keep water within reach, and do not force down excessive amounts. Some people feel better with a pinch of salt in water or an electrolyte drink without calories, particularly in hot weather or if they have been active. Our [hydration while fasting guide](/guides/hydration-while-fasting) explains the warning signs of drinking too little or too much. Plan the day sensibly: a quieter schedule, no long drive if you tend to feel light-headed, and an easy route to food if you decide to stop early. Ending a fast early because you feel unwell is good judgement, not failure.",
+          ],
+        },
+        {
+          heading: "What to Eat Before and After the Fast",
+          body: [
+            "The meal before the fast should be an ordinary, satisfying dinner, not a farewell feast. A plate with a solid protein source, vegetables, some fibre-rich carbohydrate and enough fat to feel full will carry you more comfortably than a very large, rich meal that leaves you sluggish and thirsty overnight. There is no need to load up in advance; eating far beyond your normal amount mainly adds discomfort and offsets part of the fast. Equally, starting a 24-hour fast straight after a day of under-eating makes the experience much harder than it needs to be.",
+            "Breaking the fast deserves the same calm approach. After 24 hours, a normal-sized dinner eaten slowly is usually better tolerated than the biggest meal you can assemble. Start with something moderate, give your stomach a little time, and add more if you are still genuinely hungry. Protein, vegetables and familiar foods tend to sit well; very fatty, spicy or sugary foods are the ones people most often regret. Our [how to break a fast guide](/guides/how-to-break-a-fast) covers the first meal in more detail. The following day, return to your usual meals rather than treating it as a reward day, so the rhythm of the week stays steady.",
+          ],
+        },
+        {
+          heading: "Eat Stop Eat Compared With Other Schedules",
+          body: [
+            "The obvious comparison is with daily time-restricted eating such as [16:8](/guides/16-8-intermittent-fasting-guide), where you fast for 16 hours and eat within an 8-hour window every day. Sixteen-eight spreads the effort thinly and suits people who like a daily routine, while Eat Stop Eat concentrates it into one or two demanding days and leaves the rest of the week untouched. The [5:2 diet](/guides/5-2-diet-guide) sits between them: two days a week of very low intake rather than no intake, which some people find more manageable than a complete fast. [Alternate-day fasting](/guides/alternate-day-fasting-guide) repeats a fast or near-fast every other day, so the demanding days come far more often.",
+            "[OMAD](/guides/omad-one-meal-a-day-guide), one meal a day, produces a fast of roughly 23 hours daily, which is a much larger weekly fasting load than one or two 24-hour fasts, and it makes eating enough protein and total food a daily challenge. None of these schedules is automatically superior; the useful question is which pattern you can repeat without it damaging your sleep, training, mood or social life. Our [comparison of fasting schedules](/guides/intermittent-fasting-schedules-compared) and [guide to choosing a fasting window](/guides/how-to-choose-a-fasting-window) can help you match the pattern to your week rather than forcing your week around the pattern.",
+          ],
+        },
+        {
+          heading: "Common Mistakes",
+          body: [
+            "The most common mistake is bingeing when the fast ends. A huge, hurried meal after 24 hours often causes stomach discomfort and can quietly replace much of the energy the fast removed. The second is starting at twice a week. One weekly fast is plenty while you learn how you respond, and some people stay at once a week permanently. Jumping straight to two fasts, especially on back-to-back days, turns a flexible pattern into a grind and makes it harder to eat enough on the remaining days. Keep at least one normal eating day between fasts.",
+            "Training is another trap. Hard sessions deep into a 24-hour fast feel markedly worse for most people and can leave you dizzy; keep fast-day exercise light, such as walking, and save demanding workouts for eating days. Our [exercise while fasting guide](/guides/exercise-while-fasting) explains the timing options. Finally, watch the caffeine. Using coffee all day to suppress hunger can wreck the following night of sleep, and poor sleep makes the next fast feel far harder; see our [fasting and sleep guide](/guides/fasting-and-sleep). If hunger feels unmanageable rather than merely noticeable, the strategies in our [how to handle hunger guide](/guides/how-to-handle-hunger) are worth trying before you conclude the schedule is not for you.",
+          ],
+        },
+        {
+          heading: "Who Should Avoid It, and Possible Side Effects",
+          body: [
+            "A 24-hour fast is not appropriate for everyone. Do not try Eat Stop Eat if you are pregnant or breastfeeding, underweight, a teenager, or have a history of an eating disorder. If you have diabetes and take insulin or other glucose-lowering medication, fasting can cause dangerously low blood sugar, so it should only ever be considered with direct clinician supervision and a medication plan. The same caution applies if you take medication that must be taken with food, or blood-pressure medication, since both eating patterns and fluid balance change on a fast day. When in doubt, ask your clinician before the first fast, not after a bad experience.",
+            "Even for healthy adults, side effects are possible, especially on the first few fasts: headache, irritability, tiredness, difficulty concentrating, feeling cold, and light-headedness when standing up quickly are all commonly reported. Mild versions usually settle as you adapt and as you get better at hydration and meal timing. Our [intermittent fasting side effects guide](/guides/intermittent-fasting-side-effects) separates the expected from the worrying. Fainting, confusion, vomiting, chest pain, a severe headache or feeling unable to function are not things to push through: stop the fast, eat and drink, and seek medical advice. A schedule you have to white-knuckle every week is the wrong schedule.",
+          ],
+        },
+      ],
+      table: {
+        headers: ["Aspect", "Eat Stop Eat", "16:8", "5:2", "Alternate-day"],
+        rows: [
+          ["Pattern", "24-hour fast, 1-2 days a week", "16-hour fast daily", "Very low intake 2 days a week", "Fast or near-fast every other day"],
+          ["Eating days", "Normal meals, no window", "8-hour eating window daily", "Normal meals 5 days a week", "Normal meals on non-fast days"],
+          ["Difficulty", "High on fast days, easy otherwise", "Moderate and steady", "Moderate; no full fast", "Very high; frequent fast days"],
+          ["Suits people who", "Prefer a few hard days and a normal week", "Want a daily routine", "Want structure without full fasts", "Tolerate frequent longer fasts well"],
+        ],
+      },
+      faqs: [
+        {
+          question: "Can I drink coffee or tea during the 24-hour fast?",
+          answer:
+            "Plain black coffee and unsweetened tea are usually treated as compatible with the fast, alongside water. Adding milk, sugar or sweetened syrups introduces calories and ends the fast. Keep caffeine modest and earlier in the day so it does not disturb your sleep that night.",
+        },
+        {
+          question: "Should I fast once or twice a week?",
+          answer:
+            "Start with once a week. That is enough to learn how you respond and to see whether the pattern fits your life. Only consider a second weekly fast if the first feels routine, you are eating enough on the other days, and your sleep, mood and training are holding up. Never place the two fasts on consecutive days.",
+        },
+        {
+          question: "Will a 24-hour fast slow my metabolism or cost me muscle?",
+          answer:
+            "This guide makes no promises either way. What protects muscle in practice is eating enough total food and protein across the week and keeping up resistance training on eating days. If you find you cannot eat enough between fasts, or your training performance keeps falling, that is a sign to use a gentler schedule.",
+        },
+        {
+          question: "What if I feel unwell partway through the fast?",
+          answer:
+            "Stop and eat. Feeling faint, confused, shaky, nauseous or unable to concentrate is a reason to end the fast immediately, not a test of willpower. Sit down, have something to eat and drink, and seek medical advice if symptoms are severe or do not settle. You can always try a shorter fast another week.",
+        },
+      ],
+      clinicalNotice:
+        "This guide is general information, not medical advice. Do not follow Eat Stop Eat or any 24-hour fast without clinician advice if you are pregnant or breastfeeding, underweight, under 18, have diabetes or a history of eating disorders, or take insulin, glucose-lowering or blood-pressure medication or any medication that must be taken with food. Stop the fast and seek urgent medical help for fainting, confusion, severe headache, chest pain, vomiting or inability to keep fluids down.",
+    },
+  },
 ];
