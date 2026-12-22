@@ -1362,4 +1362,97 @@ export const GUIDES: GuideArticle[] = [
         "This guide is general information, not medical advice. Do not follow one-meal-a-day fasting without medical advice if you have diabetes, are pregnant or breastfeeding, are under 18 or underweight, have a history of eating disorders, or take medication that must be taken with food or can cause low blood sugar. Seek urgent medical help for fainting, confusion, severe headache, chest pain, vomiting or inability to keep fluids down.",
     },
   },
+  {
+    slug: "alternate-day-fasting-guide",
+    title: "Alternate Day Fasting: How It Works and Who Should Avoid It",
+    shortDescription:
+      "How alternate day fasting works: full fast days alternating with normal eating days, the modified 500-calorie version, how it compares with 5:2 and 16:8, and who should not try it.",
+    category: "Nutrition",
+    readTime: "8 min read",
+    publishedAt: "2026-12-22",
+    updatedAt: "2026-12-22",
+    author: "Muhammad Usama",
+    content: {
+      leadParagraph:
+        "Alternate day fasting means fasting every other day: one day you eat normally, the next day you fast, and the pattern repeats through the week. In its strict form the fast day means no calories at all for roughly 36 hours from one evening meal to the morning after next; in the modified form most people actually follow, the fast day allows one small meal of about 500 calories. It is one of the most studied fasting patterns and one of the hardest to sustain, so this guide explains both versions, how it compares with gentler schedules such as 5:2 and 16:8, and who should avoid it. It is general information, not medical advice; if you have a medical condition or take medication, talk to a clinician before fasting.",
+      sections: [
+        {
+          heading: "How Alternate Day Fasting Is Structured",
+          body: [
+            "A typical week looks like this: eat normally on Monday, fast on Tuesday, eat normally on Wednesday, fast on Thursday, and so on — roughly three to four fast days per week. Because the days keep shifting, your fast days move across the calendar rather than landing on fixed weekdays, which some people like and others find hard to plan around work and family meals.",
+            "On a strict fast day you drink water, black tea and black coffee only; anything with calories ends the fast, as our [what breaks a fast guide](/guides/what-breaks-a-fast) explains. On a modified fast day you eat one small meal of around 500 calories, usually at lunch or dinner, built around protein and vegetables so the limited calories keep you full. Research groups generally use the modified version because far more people can stick to it.",
+          ],
+        },
+        {
+          heading: "What to Eat on Eating Days",
+          body: [
+            "Eating days are normal days, not feast days. The pattern only creates a calorie deficit if you eat roughly your usual amount on eating days; doubling portions to compensate erases the fast day entirely. Protein at each meal, fibre-rich vegetables and minimally processed foods make both the eating day and the following fast day easier, because stable blood sugar and a properly full stomach carry you into the fast.",
+            "The meal that ends a fast matters too. After 36 hours, a huge heavy meal often causes stomach discomfort; a moderate meal with protein and vegetables, eaten slowly, is a better restart. Our [how to break a fast guide](/guides/how-to-break-a-fast) covers this, and [hydration while fasting](/guides/hydration-while-fasting) covers fluids and electrolytes on longer fasts.",
+          ],
+        },
+        {
+          heading: "Alternate Day Fasting Compared With 5:2 and 16:8",
+          body: [
+            "The [5:2 diet](/guides/5-2-diet-guide) uses the same idea at a lower dose: two low-calorie days per week instead of three or four, on fixed weekdays. A daily [16:8 window](/guides/16-8-intermittent-fasting-guide) never involves a full fast day at all. Alternate day fasting creates the largest weekly deficit of the three, which is why trials show strong weight loss when people adhere — and also why dropout rates are high. Hunger, irritability and social friction on fast days are the usual reasons people quit.",
+            "There is no strong evidence that alternate day fasting beats ordinary calorie restriction for weight loss when total calories are matched; its advantage is structural. Some people find a clear on/off rule easier than counting every day, while others find fast days miserable and do far better with a daily window. Our [comparison of intermittent fasting schedules](/guides/intermittent-fasting-schedules-compared) puts the patterns side by side, and [how to choose a fasting window](/guides/how-to-choose-a-fasting-window) helps you match a pattern to your routine.",
+          ],
+        },
+        {
+          heading: "Common Alternate Day Fasting Mistakes",
+          body: [
+            "The biggest mistake is treating eating days as a reward binge, which cancels the deficit and makes the next fast day harder. The second is starting with strict zero-calorie fasts when the modified 500-calorie version would be sustainable; a pattern you keep for months beats a stricter one you abandon in two weeks. The third is scheduling hard training on fast days — most people perform better training on eating days or keeping fast-day sessions light, as our [exercise while fasting guide](/guides/exercise-while-fasting) explains.",
+            "Sleep can suffer on fast nights, especially in the first weeks, and poor sleep drives next-day hunger. If fast-day nights regularly wreck your sleep, that is useful information that this pattern may not fit you; our [fasting and sleep guide](/guides/fasting-and-sleep) covers timing strategies, and [how to handle hunger](/guides/how-to-handle-hunger) covers getting through fast-day hunger waves.",
+          ],
+        },
+        {
+          heading: "Who Should Not Do Alternate Day Fasting",
+          body: [
+            "Full or near-full fast days are not appropriate for everyone. Do not try alternate day fasting without medical advice if you have diabetes (especially if you use insulin or medication that can cause low blood sugar), are pregnant or breastfeeding, are under 18, are underweight, or have a history of eating disorders. Medication that must be taken with food is also a practical barrier that needs a clinician's plan, not willpower.",
+            "Warning signs during a fast — fainting, confusion, severe headache, vomiting, chest pain or feeling unable to function — mean stop, eat, and seek medical advice rather than pushing through. Mild hunger waves, irritability and a slight headache in the first two weeks are common and usually ease; our [intermittent fasting side effects guide](/guides/intermittent-fasting-side-effects) explains what is normal and what is not.",
+          ],
+        },
+        {
+          heading: "A Sensible Way to Try It",
+          body: [
+            "Build up gradually: start with 16:8 for a few weeks, then try one modified fast day per week, then 5:2, and only then alternate days if you still want more. Many people discover that 5:2 gives them most of the benefit with far less strain, which is a successful outcome, not a compromise. Use the calculator on this site to map your fasting and eating hours on each type of day.",
+            "Judge the experiment after four weeks, not four days: weight trend, energy, sleep, hunger and how often you actually completed the fast days together tell you whether alternate day fasting fits your life. If adherence keeps collapsing, switch to a daily window you can sustain. New to fasting altogether? Start with our [intermittent fasting for beginners guide](/guides/intermittent-fasting-for-beginners) instead of alternate day fasting.",
+          ],
+        },
+      ],
+      table: {
+        headers: ["Aspect", "Alternate day fasting", "5:2 diet"],
+        rows: [
+          ["Fast days per week", "3-4, shifting weekdays", "2, fixed weekdays"],
+          ["Fast day intake", "0 or about 500 calories", "About 500-600 calories"],
+          ["Weekly deficit", "Largest of the common patterns", "Moderate"],
+          ["Difficulty", "High; dropout is common", "Moderate"],
+          ["Suits people who", "Like a clear on/off rule", "Want fixed, plannable fast days"],
+        ],
+      },
+      faqs: [
+        {
+          question: "Can I eat anything on an alternate day fasting fast day?",
+          answer:
+            "In the strict version, no calories at all — only water, black tea and black coffee. In the modified version most people follow, one small meal of about 500 calories is allowed, usually built around protein and vegetables.",
+        },
+        {
+          question: "Will I lose weight with alternate day fasting?",
+          answer:
+            "Many people do, because three to four fast days create a large weekly calorie deficit — but only if eating days stay normal rather than becoming compensating binges. When total calories are matched, it performs similarly to ordinary calorie restriction.",
+        },
+        {
+          question: "Is alternate day fasting better than 16:8?",
+          answer:
+            "Not inherently. Alternate day fasting creates a bigger deficit but is much harder to sustain; 16:8 is gentler and easier to keep for months. The pattern you can actually adhere to wins.",
+        },
+        {
+          question: "Should beginners start with alternate day fasting?",
+          answer:
+            "No. It is an advanced pattern. Start with a daily window such as 14:10 or 16:8, then try 5:2, and only move to alternate days if you still want a stronger pattern.",
+        },
+      ],
+      clinicalNotice:
+        "This guide is general information, not medical advice. Do not follow alternate day fasting without medical advice if you have diabetes, are pregnant or breastfeeding, are under 18 or underweight, have a history of eating disorders, or take medication that must be taken with food or can cause low blood sugar. Seek urgent medical help for fainting, confusion, severe headache, chest pain, vomiting or inability to keep fluids down.",
+    },
+  },
 ];
