@@ -1556,7 +1556,7 @@ export const GUIDES: GuideArticle[] = [
     readTime: "8 min read",
     publishedAt: "2026-12-22",
     updatedAt: "2026-12-22",
-    author: "FastTrack Editorial Team",
+    author: "Muhammad Usama",
     content: {
       leadParagraph:
         "Eat Stop Eat is one of the simplest intermittent fasting patterns to describe and one of the harder ones to do: fast for a full 24 hours, once or twice a week, and eat normally on the other days. There is no daily eating window to track and no list of permitted foods, but a full day without calories is a real step up from skipping breakfast. This guide explains how a 24-hour fast day actually works, what to eat before and after it, how it compares with gentler schedules, and who should not try it without medical advice first.",
