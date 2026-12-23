@@ -2070,4 +2070,92 @@ export const GUIDES: GuideArticle[] = [
         "This guide is general information, not medical or dietetic advice. Take medical advice before fasting if you have diabetes, are pregnant or breastfeeding, are under 18 or underweight, have a history of eating disorders, or take medication that must be taken with food or can cause low blood sugar. Limit caffeine and seek advice if you have anxiety, reflux, heart conditions or sleep problems. Seek urgent medical help for fainting, confusion, severe headache, chest pain, vomiting or inability to keep fluids down.",
     },
   },
+  {
+    slug: "intermittent-fasting-and-tea",
+    title: "Intermittent Fasting and Tea: Does Tea Break Your Fast?",
+    shortDescription:
+      "Plain unsweetened tea is one of the easiest fasting drinks, but milk, honey, sweetened bottled teas and caffeine timing change the answer. This guide explains which teas keep a fast intact, which quietly end it, and how to use tea for hunger without wrecking sleep.",
+    category: "Hydration",
+    readTime: "7 min read",
+    publishedAt: "2026-12-23",
+    updatedAt: "2026-12-23",
+    author: "Muhammad Usama",
+    content: {
+      leadParagraph:
+        "Tea is the gentlest tool many fasters have: warm, flavourful, almost calorie-free, and easier on the stomach than coffee for a lot of people. Plain unsweetened tea — black, green, white, oolong or a true herbal infusion — is generally considered compatible with intermittent fasting. The complications are the same as with coffee: what goes into the cup, how much caffeine you stack up, and when you drink it. This guide separates teas that keep your fast intact from drinks that quietly end it. It is general information, not medical advice.",
+      sections: [
+        {
+          heading: "Does Plain Tea Break a Fast?",
+          body: [
+            "A cup of plain brewed tea has roughly 0 to 2 calories and negligible carbohydrate, protein and fat, so it does not provide the energy or insulin response fasting is meant to pause. Johns Hopkins Medicine lists tea alongside black coffee among zero-calorie beverages that can be consumed during intermittent fasting. For weight-loss and general health fasting, plain tea is widely treated as fast-friendly; stricter therapeutic or religious fasts have their own rules, which this guide does not override. The wider list is in our [what breaks a fast guide](/guides/what-breaks-a-fast).",
+            "Tea also helps practically: a warm drink gives the fasting hours a ritual, and sipping something flavourful often carries people through a hunger wave, which typically peaks and passes within about 20 to 30 minutes. If hunger is constant rather than wavy, the schedule itself may be too aggressive — start gentler with [14:10](/guides/14-10-intermittent-fasting-guide) or [12:12](/guides/12-12-intermittent-fasting-guide) instead of drinking tea by the litre. More causes are covered in the [how to handle hunger guide](/guides/how-to-handle-hunger).",
+          ],
+        },
+        {
+          heading: "Which Teas Work Best While Fasting?",
+          body: [
+            "Black tea is the closest coffee substitute, with roughly 40 to 70 mg of caffeine per cup — about half a typical coffee — so it lifts alertness with less jitter. Green tea has less caffeine again, commonly 25 to 45 mg, plus a milder taste some people find easier on an empty stomach; claims that it meaningfully burns extra fat are overstated, so drink it because you enjoy it, not as a fat-burner. White and oolong teas sit in the same plain, unsweetened, fast-friendly family. Compare drinks in the [what can you drink while fasting guide](/guides/what-can-you-drink-while-fasting).",
+            "Herbal infusions — peppermint, chamomile, ginger, rooibos — are naturally caffeine-free, which makes them the evening option when you want a warm drink without touching sleep. Two cautions: some fruit blends contain dried fruit pieces and trace sugars, and liquorice root tea can raise blood pressure with regular heavy use. Check the ingredients list; a plain infusion of leaves, flowers or roots with nothing added is what keeps the fast clean. The strict-versus-flexible distinction is explained in [dirty fasting vs clean fasting](/guides/dirty-fasting-vs-clean-fasting).",
+          ],
+        },
+        {
+          heading: "Milk, Honey, Sugar and Bottled Teas",
+          body: [
+            "Additions change the answer quickly. Milk or cream adds calories with lactose sugar and a little protein; honey, sugar and syrups add straightforward carbohydrate — a teaspoon of honey is about 21 calories. Any of these technically end a strict fast, and a sweet milky chai can reach 100 to 200 calories, effectively a small snack that also restarts hunger for many people. That does not make chai forbidden; it makes it an eating-window drink. Meal-building ideas are in the [what to eat during your eating window guide](/guides/what-to-eat-during-intermittent-fasting-eating-window).",
+            "Sweetened bottled and canned teas are the easiest trap: many contain 100 to 200 calories of sugar per bottle despite a healthy image. Zero-calorie sweeteners such as stevia and monk fruit sit in a grey area — no calories and minimal blood-sugar effect, but some people find sweet taste triggers cravings. If sweetened tea keeps you fasting consistently, it is probably a reasonable compromise; if it makes you hungrier, drink it plain or move it into the window. The same logic applies to [coffee while fasting](/guides/intermittent-fasting-and-coffee).",
+          ],
+        },
+        {
+          heading: "Caffeine, Sleep and Your Stomach",
+          body: [
+            "Tea caffeine still counts toward your day. Most healthy adults are advised to keep total caffeine under about 400 mg, and tea drinkers who also drink coffee can stack up more than they realise. Caffeine has a half-life of around five to six hours, so strong black tea in the late afternoon can still fragment sleep — and poor sleep raises next-day hunger, making the fast harder. As a rule, switch to caffeine-free herbal tea at least eight hours before bed; the interaction is covered in the [fasting and sleep guide](/guides/fasting-and-sleep).",
+            "On an empty stomach, strong black tea can cause nausea or reflux in some people, partly from tannins. If that is you, try a weaker brew, green or herbal tea instead, or drink it later in the fast rather than immediately on waking. Persistent reflux or pain is a reason to talk to a clinician rather than push through. Other early symptoms are listed in the [fasting side effects guide](/guides/intermittent-fasting-side-effects), and overall fluid needs in the [hydration while fasting guide](/guides/hydration-while-fasting).",
+          ],
+        },
+        {
+          heading: "A Simple Tea Routine for Fasting Days",
+          body: [
+            "A pattern that works for most fasters: water first on waking, a cup of black or green tea mid-morning when hunger peaks, herbal tea in the afternoon and evening, and any milky or sweetened tea saved for the eating window as a deliberate treat. During Ramadan, keep tea to the non-fasting hours and go easy on caffeine at suhoor, since it can worsen daytime thirst and headaches; the [Ramadan fasting guide](/guides/ramadan-fasting-guide) suggests tapering caffeine before the month begins.",
+            "If you are new to fasting, do not change your tea and your eating window in the same week; adjust one variable at a time so you know what helped. Beginners can start with the [intermittent fasting for beginners guide](/guides/intermittent-fasting-for-beginners), keep tea plain and unsweetened, and let the window settle first. A gentler schedule you repeat beats a strict one you abandon — see [16:8](/guides/16-8-intermittent-fasting-guide) when you are ready to step up.",
+          ],
+        },
+      ],
+      table: {
+        headers: ["Tea choice", "Breaks a fast?", "Notes"],
+        rows: [
+          ["Plain black or green tea", "No, for most goals", "0-2 calories; moderate caffeine"],
+          ["Plain herbal infusion", "No", "Caffeine-free; good for evenings"],
+          ["Tea with a splash of milk", "Technically yes", "Small calories; better in window"],
+          ["Tea with honey or sugar", "Yes", "Carbohydrate; often restarts hunger"],
+          ["Sweet milky chai", "Yes", "Can reach 100-200 calories"],
+          ["Sweetened bottled tea", "Yes", "Check label; often sugary"],
+          ["Stevia or monk fruit tea", "Grey area", "No calories; watch cravings"],
+        ],
+      },
+      faqs: [
+        {
+          question: "Can I drink tea during intermittent fasting?",
+          answer:
+            "Yes — plain unsweetened tea, including black, green, white, oolong and true herbal infusions, is generally considered compatible with intermittent fasting. Milk, honey, sugar and sweetened bottled teas add calories and technically end a strict fast.",
+        },
+        {
+          question: "Does green tea break a fast?",
+          answer:
+            "Plain unsweetened green tea has roughly 0 to 2 calories and does not break a fast for most goals. It also has less caffeine than coffee, which many people find gentler on an empty stomach.",
+        },
+        {
+          question: "Does tea with milk or honey break a fast?",
+          answer:
+            "Yes, technically: milk adds lactose sugar and protein, and a teaspoon of honey adds about 21 calories. For weight loss alone a splash is unlikely to ruin progress, but it is cleaner to keep milky or sweetened tea inside your eating window.",
+        },
+        {
+          question: "How much tea can I drink while fasting?",
+          answer:
+            "A few cups spread across the day suits most people. Watch total caffeine from tea and coffee combined, switch to caffeine-free herbal tea at least eight hours before bed, and keep drinking plain water alongside.",
+        },
+      ],
+      clinicalNotice:
+        "This guide is general information, not medical or dietetic advice. Take medical advice before fasting if you have diabetes, are pregnant or breastfeeding, are under 18 or underweight, have a history of eating disorders, or take medication that must be taken with food or can cause low blood sugar. Limit caffeine and seek advice if you have anxiety, reflux, heart conditions or sleep problems; avoid regular heavy liquorice root tea if you have high blood pressure. Seek urgent medical help for fainting, confusion, severe headache, chest pain, vomiting or inability to keep fluids down.",
+    },
+  },
 ];
