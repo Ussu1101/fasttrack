@@ -1896,4 +1896,91 @@ export const GUIDES: GuideArticle[] = [
         "This guide is general information, not medical or dietetic advice. Take medical advice before fasting if you have diabetes, are pregnant or breastfeeding, are under 18 or underweight, have a history of eating disorders, or take medication that must be taken with food or can cause low blood sugar. Seek urgent medical help for fainting, confusion, severe headache, chest pain, vomiting or inability to keep fluids down.",
     },
   },
+  
 ];
+  {
+    slug: "intermittent-fasting-weight-loss-plateau",
+    title: "Intermittent Fasting Weight Loss Plateau: Why It Happens and How to Break It",
+    shortDescription:
+      "Weight loss on intermittent fasting often slows after the first weeks. This guide explains the common causes — portion creep, weekends, water weight, less movement — and the calm fixes to try before lengthening your fast.",
+    category: "Best Practices",
+    readTime: "7 min read",
+    publishedAt: "2026-12-23",
+    updatedAt: "2026-12-23",
+    author: "Muhammad Usama",
+    content: {
+      leadParagraph:
+        "Almost everyone who fasts for weight loss hits a plateau: the scale drops quickly at first, then barely moves for two or three weeks despite doing everything the same. That stall is usually normal, and it rarely means fasting has stopped working. A smaller body needs fewer calories, early losses include water, and small habits — bigger portions, weekend eating, less daily movement — quietly close the deficit. This guide shows how to check each cause in order, and what to change first. It is general information, not medical or dietetic advice.",
+      sections: [
+        {
+          heading: "First, Check It Is Really a Plateau",
+          body: [
+            "Daily weight swings by a kilogram or more with water, salt, carbohydrate intake, digestion and hormones, so a flat week proves nothing. Weigh under similar conditions, compare weekly averages, and give any schedule at least three to four consistent weeks before judging it. The [how long does intermittent fasting take to work guide](/guides/how-long-does-intermittent-fasting-take-to-work) sets realistic timelines for the early phase.",
+            "Also check measures beyond the scale: waist measurement, how clothes fit, progress photos and training performance. Fat loss with water retention can hide on the scale for a fortnight while the waist still shrinks. If the waist is moving, you are not plateaued — keep going and change nothing.",
+          ],
+        },
+        {
+          heading: "Cause 1: The Deficit Quietly Disappeared",
+          body: [
+            "Intermittent fasting works for weight loss mainly by making it easier to eat fewer calories overall. As the window becomes routine, portions often creep up: a second helping because the first meal was skipped, snacks that turn into a third meal, or sugary drinks inside the window. None of this breaks the fast, but it can erase the deficit the fast created. It is one of the [common fasting mistakes](/guides/common-fasting-mistakes).",
+            "For one week, simply notice rather than restrict: defined meals instead of grazing, protein and fibre at each meal, and honest portions. Our [what to eat during your eating window guide](/guides/what-to-eat-during-intermittent-fasting-eating-window) shows how to build meals that keep you full without quietly doubling calories.",
+          ],
+        },
+        {
+          heading: "Cause 2: Weekends and Social Eating",
+          body: [
+            "Five careful days can be cancelled by two loose ones. A large weekend brunch, takeaway dinners, desserts and late-night eating after the window closes can add back the whole weekly deficit, even while weekday fasting looks perfect. This is the most common plateau pattern, and the easiest to miss because each single meal feels earned.",
+            "The fix is not banning social meals. Keep the window roughly in place on weekends, choose one treat meal rather than a treat weekend, and return to the normal schedule at the next meal instead of waiting for Monday. Consistency across the whole week beats a stricter schedule followed five days out of seven.",
+          ],
+        },
+        {
+          heading: "Cause 3: You Are Moving Less Without Noticing",
+          body: [
+            "As weight drops and calories stay lower, everyday movement often falls: fewer steps, more sitting, less fidgeting. This background activity burns a meaningful share of daily calories, and its decline is a normal adaptation, not laziness. Poor sleep makes it worse by raising hunger and lowering next-day activity; see the [fasting and sleep guide](/guides/fasting-and-sleep).",
+            "A daily step target you can actually hold — even 6,000 to 8,000 steps — often restarts progress without touching food or fasting hours. Resistance training two or three times a week also helps protect muscle, which keeps daily energy use higher. Timing options are covered in the [exercise while fasting guide](/guides/exercise-while-fasting).",
+          ],
+        },
+        {
+          heading: "What to Change, in Order",
+          body: [
+            "Change one thing at a time for two weeks, starting with the least miserable: first confirm the plateau with weekly averages and waist measurements; then tighten portions, grazing and drinks inside the window; then bring weekends roughly in line; then add steps or training. Only after those should you consider a modestly longer window, for example from [14:10](/guides/14-10-intermittent-fasting-guide) to [16:8](/guides/16-8-intermittent-fasting-guide), rather than jumping to very long fasts.",
+            "Avoid the panic responses: slashing calories hard, fasting far longer every day, or quitting and restarting repeatedly. Those usually end in bingeing and a worse plateau. If weight has not moved for six or more consistent weeks despite these checks, or you have symptoms such as unusual fatigue, hair loss or feeling cold all the time, talk to a clinician — thyroid, medication and other medical causes are worth ruling out. If you are new to fasting itself, start with the [beginners guide](/guides/intermittent-fasting-for-beginners).",
+          ],
+        },
+      ],
+      table: {
+        headers: ["Plateau cause", "Quick check", "First fix"],
+        rows: [
+          ["Water weight masking fat loss", "Waist still shrinking", "Wait, compare weekly averages"],
+          ["Portion creep in the window", "Snacks became a third meal", "Defined meals, protein and fibre first"],
+          ["Weekend eating", "Window abandoned Sat-Sun", "One treat meal, keep rough window"],
+          ["Less daily movement", "Steps dropped since starting", "Daily step target, resistance training"],
+          ["Smaller body, lower needs", "Loss slowed after 5-10% lost", "Small portion trim or slightly longer window"],
+        ],
+      },
+      faqs: [
+        {
+          question: "How long can an intermittent fasting plateau last?",
+          answer:
+            "Two to four weeks of flat weekly averages is common and often resolves with small adjustments to portions, weekends or movement. If nothing moves for six or more consistent weeks, review the causes in this guide and consider medical advice.",
+        },
+        {
+          question: "Should I fast longer to break a plateau?",
+          answer:
+            "Not first. A longer window only helps if it actually reduces total intake, and jumping to very long fasts often backfires with bingeing. Check portions, weekends and steps first, then lengthen modestly if needed.",
+        },
+        {
+          question: "Why did I lose weight fast at first, then stop?",
+          answer:
+            "Early losses include water and glycogen as well as fat, so the first weeks look dramatic. After that, fat loss settles to a slower pace, and a smaller body needs fewer calories, so the same routine produces a smaller deficit.",
+        },
+        {
+          question: "Can fasting slow my metabolism?",
+          answer:
+            "Losing weight by any method lowers daily calorie needs because a smaller body uses less energy, and movement often drops too. Eating enough protein, resistance training and staying active help protect muscle and daily energy use.",
+        },
+      ],
+      clinicalNotice:
+        "This guide is general information, not medical or dietetic advice. Take medical advice before fasting if you have diabetes, are pregnant or breastfeeding, are under 18 or underweight, have a history of eating disorders, or take medication that must be taken with food or can cause low blood sugar. Seek urgent medical help for fainting, confusion, severe headache, chest pain, vomiting or inability to keep fluids down.",
+    },
+  },
