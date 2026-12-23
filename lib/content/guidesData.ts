@@ -2158,4 +2158,90 @@ export const GUIDES: GuideArticle[] = [
         "This guide is general information, not medical or dietetic advice. Take medical advice before fasting if you have diabetes, are pregnant or breastfeeding, are under 18 or underweight, have a history of eating disorders, or take medication that must be taken with food or can cause low blood sugar. Limit caffeine and seek advice if you have anxiety, reflux, heart conditions or sleep problems; avoid regular heavy liquorice root tea if you have high blood pressure. Seek urgent medical help for fainting, confusion, severe headache, chest pain, vomiting or inability to keep fluids down.",
     },
   },
+  {
+    slug: "intermittent-fasting-and-exercise",
+    title: "Intermittent Fasting and Exercise: When to Work Out",
+    shortDescription:
+      "You can exercise while intermittent fasting, but timing, intensity and what you eat afterwards decide whether it helps or backfires. This guide explains fasted training, the best workout windows, and when to eat before a session instead.",
+    category: "Best Practices",
+    readTime: "7 min read",
+    publishedAt: "2026-12-24",
+    updatedAt: "2026-12-24",
+    author: "Muhammad Usama",
+    content: {
+      leadParagraph:
+        "Combining intermittent fasting with exercise is common and, for most healthy adults, workable — but the details matter. A gentle walk deep into a fast is a very different demand from heavy lifting or a hard interval session on an empty stomach. This guide explains how fasted exercise feels, which workout times suit which goals, what to eat after training, and the warning signs that mean you should eat first or stop. It is general information, not medical advice.",
+      sections: [
+        {
+          heading: "Can You Exercise While Fasting?",
+          body: [
+            "Yes, for most healthy adults. Your body stores energy as glycogen in the liver and muscles plus a much larger reserve of body fat, so a typical 14 to 16 hour fast does not leave you with an empty tank for ordinary training. Many people find low to moderate intensity exercise — walking, easy cycling, light resistance work, mobility — feels fine or even better fasted. The schedule you choose sets the difficulty: a [12:12](/guides/12-12-intermittent-fasting-guide) or [14:10](/guides/14-10-intermittent-fasting-guide) window rarely clashes with training, while longer fasts need more planning.",
+            "What changes is the margin for error. Blood sugar runs lower, hydration matters more, and hard efforts can feel disproportionately tough. If you are new to both fasting and exercise, change one variable at a time: settle the eating window first, keep training easy for two weeks, then add intensity. Beginners can start with the [intermittent fasting for beginners guide](/guides/intermittent-fasting-for-beginners) and a gentler window before combining both stresses.",
+          ],
+        },
+        {
+          heading: "The Best Times to Work Out",
+          body: [
+            "Three patterns cover most fasters. First, train just before your eating window opens, then eat your first meal soon after — this suits people who like fasted training but want protein and calories for recovery without a long wait. Second, train inside the eating window, a few hours after a meal — usually the best option for heavy lifting, sprinting or long endurance sessions where performance is the goal. Third, train early in the fast, soon after your last meal the previous evening — a practical compromise for morning exercisers on a [16:8](/guides/16-8-intermittent-fasting-guide) schedule who eat at midday.",
+            "There is no single correct slot; consistency beats optimisation. Pick the time you can repeat four or five days a week, keep the fast length steady for a fortnight, and judge by energy, performance and hunger rather than by theory. If every session feels dreadful, the problem is usually total food, sleep or an overly aggressive window — see the [how to handle hunger guide](/guides/how-to-handle-hunger) and the [fasting and sleep guide](/guides/fasting-and-sleep) before blaming the workout time.",
+          ],
+        },
+        {
+          heading: "Fasted Cardio, Fat Loss and Muscle",
+          body: [
+            "Fasted low-intensity cardio does burn a higher share of fat during the session itself, but total fat loss over weeks still depends mainly on overall energy intake, activity and adherence — fasted cardio is a preference, not a shortcut. The honest summary is in the [how long does intermittent fasting take to work guide](/guides/how-long-does-intermittent-fasting-take-to-work). If fasted walks help you keep the routine, they are doing their job.",
+            "Muscle is the bigger concern. Fasting does not automatically waste muscle, but training hard while eating too little protein across the window can. Aim for a protein source at each meal in the window, keep resistance training in the week, and avoid stacking a long fast, a calorie deficit and maximal training all at once. If progress stalls, the [weight loss plateau guide](/guides/intermittent-fasting-weight-loss-plateau) covers the usual causes, and meal-building ideas are in the [what to eat during your eating window guide](/guides/what-to-eat-during-intermittent-fasting-eating-window).",
+          ],
+        },
+        {
+          heading: "What to Eat and Drink Around Training",
+          body: [
+            "If you train fasted and eat soon after, make the first meal count: protein, carbohydrate to refill glycogen, and fluid with some salt if you sweated heavily. If your window will not open for hours after a hard session, consider shifting either the workout or the window rather than sitting hungry and depleted — recovery food delayed by half a day helps nobody. During the fast itself, water is the default; plain [coffee](/guides/intermittent-fasting-and-coffee) or [tea](/guides/intermittent-fasting-and-tea) before a session is fine for most people, while sugary sports drinks end the fast.",
+            "Hydration deserves deliberate attention because you are not getting fluid from food. Drink to thirst, more in heat, and watch for headache, unusual fatigue or dark urine as signs to drink more. Electrolyte drinks with calories or sweeteners sit in the grey area covered by the [what breaks a fast guide](/guides/what-breaks-a-fast); plain water plus a salty meal in the window covers most recreational training. Full detail is in the [hydration while fasting guide](/guides/hydration-while-fasting).",
+          ],
+        },
+        {
+          heading: "When to Eat First or Skip the Session",
+          body: [
+            "Eat before training, or move the session, if you feel dizzy, shaky, nauseous or unusually weak, if you slept badly and face a maximal effort, or if the session is long and intense — a race, a heavy competition lift, a two-hour ride. Those are performance or safety situations, not willpower tests. During Ramadan, most people train either just before iftar or later in the evening after eating; the [Ramadan fasting guide](/guides/ramadan-fasting-guide) explains planning around suhoor and iftar.",
+            "Stop and seek medical advice for chest pain, fainting, confusion, palpitations or vomiting. People with diabetes, those on glucose-lowering medication, pregnant or breastfeeding people, and anyone with a history of eating disorders should not combine fasting with training without clinical guidance. Milder early symptoms are listed in the [fasting side effects guide](/guides/intermittent-fasting-side-effects). A routine you can repeat safely for months beats a heroic week followed by quitting.",
+          ],
+        },
+      ],
+      table: {
+        headers: ["Workout timing", "Best for", "Watch out for"],
+        rows: [
+          ["Just before window opens", "Fasted training + quick recovery meal", "Hard sessions may feel flat"],
+          ["Inside eating window", "Heavy lifting, intervals, long sessions", "Leave time after eating"],
+          ["Early in the fast", "Morning exercisers on 16:8", "Long wait to first meal"],
+          ["Deep into a long fast", "Gentle walks, mobility only", "Dizziness, low blood sugar"],
+          ["Before iftar (Ramadan)", "Light sessions, then eat", "Dehydration in heat"],
+        ],
+      },
+      faqs: [
+        {
+          question: "Is it safe to exercise while intermittent fasting?",
+          answer:
+            "For most healthy adults, yes, especially low to moderate intensity exercise. Hydrate well, build up gradually, and eat first or stop if you feel dizzy, shaky or unwell. People with diabetes or on glucose-lowering medication need medical advice first.",
+        },
+        {
+          question: "Does fasted cardio burn more fat?",
+          answer:
+            "It burns a higher share of fat during the session, but long-term fat loss depends mainly on total intake, activity and consistency. Fasted cardio is a workable preference, not a shortcut.",
+        },
+        {
+          question: "Will fasting and exercise make me lose muscle?",
+          answer:
+            "Not automatically. Keep resistance training in your week, eat enough protein across your eating window, and avoid combining a long fast, a big calorie deficit and maximal training all at once.",
+        },
+        {
+          question: "What should I eat after a fasted workout?",
+          answer:
+            "A normal first meal with protein, carbohydrate and fluid. If your eating window will not open for many hours after a hard session, shift the workout or the window so recovery food is not delayed too long.",
+        },
+      ],
+      clinicalNotice:
+        "This guide is general information, not medical or dietetic advice. Take medical advice before fasting or fasted training if you have diabetes, are pregnant or breastfeeding, are under 18 or underweight, have a history of eating disorders, or take medication that must be taken with food or can cause low blood sugar. Stop exercising and seek urgent medical help for chest pain, fainting, confusion, palpitations, severe headache, vomiting or inability to keep fluids down.",
+    },
+  },
 ];
