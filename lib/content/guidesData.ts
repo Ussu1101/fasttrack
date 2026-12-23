@@ -1811,4 +1811,89 @@ export const GUIDES: GuideArticle[] = [
         "This guide is general information, not medical advice. Take medical advice before fasting if you have diabetes, are pregnant or breastfeeding, are under 18 or underweight, have a history of eating disorders, or take medication that must be taken with food or can cause low blood sugar. Seek urgent medical help for fainting, confusion, severe headache, chest pain, vomiting or inability to keep fluids down.",
     },
   },
+   {
+    slug: "what-to-eat-during-intermittent-fasting-eating-window",
+    title: "What to Eat During Your Intermittent Fasting Eating Window",
+    shortDescription:
+      "Intermittent fasting sets the clock, but what you eat inside the window decides how you feel and whether it works. A practical guide to building meals that keep you full without overcomplicating it.",
+    category: "Nutrition",
+    readTime: "7 min read",
+    publishedAt: "2026-12-23",
+    updatedAt: "2026-12-23",
+    author: "Muhammad Usama",
+    content: {
+      leadParagraph:
+        "Intermittent fasting tells you when to eat, not what to eat, and that gap is where most people succeed or stall. Eat too little or too lightly inside the window and hunger, headaches and evening bingeing follow; treat the window as a licence to eat anything and the calorie deficit that drives weight loss quietly disappears. The middle path is simple: build each meal around protein, fibre-rich foods and enough total food, and keep the pattern repeatable on an ordinary week. This guide shows how, without a rigid meal plan. It is general information, not medical or dietetic advice.",
+      sections: [
+        {
+          heading: "The Basic Plate: Protein, Fibre, Volume",
+          body: [
+            "Start each main meal with a clear protein source — eggs, yoghurt, chicken, fish, lentils, beans or tofu — because protein is the most filling part of the meal and helps protect muscle while you lose weight. Add fibre-rich foods such as vegetables, fruit, beans and whole grains, which slow digestion and keep hunger away longer into the fast. Then add volume: salads, soups and vegetables let the plate look and feel generous without quietly doubling the calories.",
+            "Fats belong on the plate too, in normal portions — olive oil, nuts, seeds, cheese — because meals with some fat are more satisfying and help absorb vitamins. The goal is not a low-carb, low-fat or any other branded pattern; it is a meal you would happily eat again tomorrow, sized so you finish comfortably full rather than stuffed. If you are new to the schedules themselves, start with the [beginners guide](/guides/intermittent-fasting-for-beginners).",
+          ],
+        },
+        {
+          heading: "How Many Meals Fit the Window?",
+          body: [
+            "Window length decides meal count more than willpower does. On [12:12](/guides/12-12-intermittent-fasting-guide) or [14:10](/guides/14-10-intermittent-fasting-guide), three normal meals fit easily. On [16:8](/guides/16-8-intermittent-fasting-guide), most people land on two proper meals plus an optional snack. On [18:6](/guides/18-6-intermittent-fasting-guide) or the [Warrior Diet 20:4](/guides/warrior-diet-20-4-guide), it is usually one large meal and one smaller one — and the shorter the window, the more each meal has to carry nutritionally.",
+            "Whatever the count, spread protein across the meals rather than loading it all into one, and avoid grazing continuously through the window. Constant snacking keeps appetite switched on and makes it easy to eat back the deficit, one of the [common fasting mistakes](/guides/common-fasting-mistakes). Two or three defined meals with a clear start and finish work better for most people.",
+          ],
+        },
+        {
+          heading: "Breaking the Fast: The First Meal Matters",
+          body: [
+            "The first meal after a fast sets the tone for the rest of the window. A very large, sugary or greasy first meal often brings sleepiness, reflux or a crash that sends you back to the kitchen an hour later. A moderate first meal built on protein and fibre, eaten at a normal pace, usually leaves you steadier. Our [how to break a fast guide](/guides/how-to-break-a-fast) covers this in detail, including longer fasts.",
+            "If you train during or just after the fast, the first meal is also where recovery starts: protein plus some carbohydrate and fluid. The [exercise while fasting guide](/guides/exercise-while-fasting) explains timing options for different training types.",
+          ],
+        },
+        {
+          heading: "Foods That Make Fasting Harder",
+          body: [
+            "No food is forbidden by intermittent fasting itself, but some patterns reliably make the next fast miserable: very sugary drinks and desserts as a daily habit, ultra-processed snack foods that are easy to overeat, and alcohol late in the window, which disrupts sleep and next-day appetite. Large amounts of caffeine on an empty stomach bother some people too; the [what can you drink while fasting guide](/guides/what-can-you-drink-while-fasting) separates what keeps a fast intact from what breaks it.",
+            "The opposite mistake is eating too little. Chronically under-eating inside the window leads to constant hunger, irritability, poor training and eventually quitting — or bingeing when the window opens. If you are losing weight much faster than about half a kilogram a week, feel cold, tired or preoccupied with food, you are probably eating too little, not fasting too little.",
+          ],
+        },
+        {
+          heading: "A Simple Day on 16:8, and Adjusting From There",
+          body: [
+            "A repeatable 16:8 day might look like this: first meal at midday of eggs or yoghurt with fruit and whole-grain bread, or a lentil and vegetable soup with chicken; an optional afternoon snack of nuts or a protein yoghurt; then an evening meal of fish, chicken or beans with rice or potatoes and a large portion of vegetables, finishing by 8pm. Nothing exotic, and every part can be swapped for local equivalents — dal and roti, rice and curry, or whatever your kitchen already makes well.",
+            "Adjust by feedback, not by rules. Hungry two hours after meals? Add protein, fibre or total food before lengthening the fast. Weight not moving after several consistent weeks? Check portions, drinks and weekend eating before blaming the schedule — the [how long does intermittent fasting take to work guide](/guides/how-long-does-intermittent-fasting-take-to-work) sets realistic timelines. During Ramadan, the same plate principles apply between iftar and suhoor; see the [Ramadan fasting guide](/guides/ramadan-fasting-guide).",
+          ],
+        },
+      ],
+      table: {
+        headers: ["Window", "Meals that fit", "What each meal must do"],
+        rows: [
+          ["12:12 / 14:10", "Three normal meals", "Ordinary balanced meals, light evening cutoff"],
+          ["16:8", "Two meals + optional snack", "Protein and fibre at both meals, no grazing"],
+          ["18:6", "Two meals", "Each meal larger, protein spread across both"],
+          ["20:4 / OMAD", "One large + one small, or one meal", "Full day of nutrition in very little time"],
+        ],
+      },
+      faqs: [
+        {
+          question: "Do I need a special diet while intermittent fasting?",
+          answer:
+            "No. Intermittent fasting is a timing pattern, not a food list. Balanced meals built on protein, fibre-rich foods and normal portions work with any cuisine. Special diets are optional and only worth adding if they suit you for other reasons.",
+        },
+        {
+          question: "Can I eat anything I want in my eating window?",
+          answer:
+            "Technically yes, but weight loss still depends on eating fewer calories overall. Treating the window as unlimited usually cancels the deficit, and very sugary or greasy meals make the next fast harder. Enjoy favourite foods, but build most meals properly.",
+        },
+        {
+          question: "How much protein should I eat while fasting?",
+          answer:
+            "A practical approach is a palm-to-two-palms sized protein portion at each main meal, spread across the window rather than in one sitting. Exact targets depend on body size and goals; a clinician or dietitian can personalise them.",
+        },
+        {
+          question: "What if I feel sick eating a big first meal?",
+          answer:
+            "Make the first meal smaller and simpler, eat slowly, and have the larger meal later in the window. Persistent nausea, reflux or pain is a reason to shorten the fast and seek medical advice rather than push through.",
+        },
+      ],
+      clinicalNotice:
+        "This guide is general information, not medical or dietetic advice. Take medical advice before fasting if you have diabetes, are pregnant or breastfeeding, are under 18 or underweight, have a history of eating disorders, or take medication that must be taken with food or can cause low blood sugar. Seek urgent medical help for fainting, confusion, severe headache, chest pain, vomiting or inability to keep fluids down.",
+    },
+  },
 ];
