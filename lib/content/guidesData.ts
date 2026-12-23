@@ -1726,4 +1726,89 @@ export const GUIDES: GuideArticle[] = [
         "This guide is general information, not medical advice. Even a gentle schedule like 12:12 needs medical advice first if you have diabetes, are pregnant or breastfeeding, are under 18 or underweight, have a history of eating disorders, or take medication that must be taken with food or can cause low blood sugar. Seek urgent medical help for fainting, confusion, severe headache, chest pain, vomiting or inability to keep fluids down.",
     },
   },
+  {
+    slug: "how-long-does-intermittent-fasting-take-to-work",
+    title: "How Long Does Intermittent Fasting Take to Work?",
+    shortDescription:
+      "A realistic timeline for intermittent fasting: what changes in the first days, the first two to four weeks, and after two to three months, plus the signs it is or is not working for you.",
+    category: "Best Practices",
+    readTime: "7 min read",
+    publishedAt: "2026-12-23",
+    updatedAt: "2026-12-23",
+    author: "Muhammad Usama",
+    content: {
+      leadParagraph:
+        "Intermittent fasting does not work on a single timetable, because 'working' means different things: feeling comfortable with the schedule, losing weight, and seeing changes in blood markers all happen at different speeds. The short version is that the first few days are mostly adjustment, most people need two to four weeks before the routine feels normal, and weight or metabolic changes are fairly judged over two to three months, not two to three days. This guide walks through that timeline honestly, including the signs that a schedule is not suiting you. It is general information, not medical advice.",
+      sections: [
+        {
+          heading: "The First Few Days: Adjustment, Not Results",
+          body: [
+            "In the first days the main thing you will notice is hunger at your old mealtimes. That is largely habit and clock-watching rather than a true energy emergency, and our [how to handle hunger guide](/guides/how-to-handle-hunger) covers practical ways through it. Mild headaches, irritability and finding workouts harder are also commonly reported in week one, often linked to eating and drinking less overall rather than to fasting itself.",
+            "Any quick drop on the scale in the first days is mostly water and gut content, not fat. That is normal with any change in eating pattern and it reverses just as quickly if you return to old habits, so do not judge the method by day three in either direction.",
+          ],
+        },
+        {
+          heading: "Weeks Two to Four: The Routine Settles",
+          body: [
+            "Johns Hopkins Medicine notes that it can take two to four weeks before the body becomes accustomed to intermittent fasting. In practice this is when hunger starts arriving closer to your eating window instead of at your old breakfast time, evenings without snacking feel ordinary, and many people report steadier energy and appetite. Our [fasting and sleep guide](/guides/fasting-and-sleep) explains why a consistent evening cutoff often improves sleep in this phase too.",
+            "If you started gently, this is also the point to decide whether to stay or step up: moving from [12:12](/guides/12-12-intermittent-fasting-guide) to [14:10](/guides/14-10-intermittent-fasting-guide) or [16:8](/guides/16-8-intermittent-fasting-guide) only makes sense once the current window feels easy most days. The [schedules compared guide](/guides/intermittent-fasting-schedules-compared) puts the options side by side.",
+          ],
+        },
+        {
+          heading: "Months Two to Three: Judging Real Change",
+          body: [
+            "Weight change from intermittent fasting comes from eating less overall inside the window, not from the clock alone. If your eating window contains the same calories as before, the scale will not move however strict the fast is — the most common reason fasting 'does not work', covered in our [common fasting mistakes guide](/guides/common-fasting-mistakes). Judged over eight to twelve weeks, a modest, steady trend is a realistic expectation; crash-diet speed is not.",
+            "Changes in measures like fasting glucose or blood pressure, where they happen, are also assessed over months and only mean something when measured properly with a clinician. Do not use home readings day to day to grade the method, and never adjust medication because of a fasting schedule without medical advice.",
+          ],
+        },
+        {
+          heading: "Signs It Is Working",
+          body: [
+            "Useful signs are boring ones: you can keep the window most days without white-knuckling it, hunger is predictable rather than constant, late-night snacking has stopped, clothes fit slightly differently over weeks, and your energy and sleep feel at least as good as before. A schedule you can repeat on an ordinary week is working better than a stricter one you keep breaking.",
+            "Tracking helps keep this honest. Note your window times for a few weeks — the calculator on this site maps them exactly — and weigh yourself at the same time of day no more than a few times a week, looking at the trend rather than single readings.",
+          ],
+        },
+        {
+          heading: "Signs It Is Not Working, or Not for You",
+          body: [
+            "Persistent dizziness, nausea, headaches that do not settle after the adjustment weeks, unusual anxiety, bingeing when the window opens, or workouts and work performance clearly suffering are all reasons to shorten the fast, change the window, or stop and seek medical advice. Our [side effects guide](/guides/intermittent-fasting-side-effects) lists what is common, what is a warning sign, and who should not fast without supervision.",
+            "Also check the basics before blaming the schedule: calories sneaking in through drinks that [break a fast](/guides/what-breaks-a-fast), windows that drift later every day, and weekends that undo the week. If those are clean and nothing has changed after two to three consistent months, a gentler schedule, a different approach entirely, or a clinician's input will serve you better than fasting harder. New to all of this? Start with the [beginners guide](/guides/intermittent-fasting-for-beginners).",
+          ],
+        },
+      ],
+      table: {
+        headers: ["Phase", "Typical timeframe", "What to expect", "How to judge it"],
+        rows: [
+          ["Adjustment", "Days 1-7", "Hunger at old mealtimes, possible headache or irritability", "Comfort only, not weight"],
+          ["Settling in", "Weeks 2-4", "Hunger moves to your window, evenings feel normal", "Consistency most days"],
+          ["Real change", "Months 2-3", "Slow weight trend if calories drop, steadier appetite", "Trend over weeks, clinician measures"],
+          ["Review point", "After 3 months", "Clear picture of fit and results", "Keep, adjust, or change approach"],
+        ],
+      },
+      faqs: [
+        {
+          question: "How long until intermittent fasting feels easy?",
+          answer:
+            "For most people, two to four weeks. The first week is the hardest because hunger still follows your old meal clock; after that, appetite usually shifts toward your eating window. If it still feels like a daily struggle after a month, the window is probably too long or badly timed for your life.",
+        },
+        {
+          question: "How soon will I lose weight with intermittent fasting?",
+          answer:
+            "Quick changes in the first days are mostly water. Real fat loss depends on eating fewer calories overall inside your window and is fairly judged over eight to twelve weeks as a slow trend, not day by day.",
+        },
+        {
+          question: "What if nothing changes after a month?",
+          answer:
+            "First check the usual culprits: calorie-containing drinks during the fast, a drifting window, and eating back the deficit inside the window. If those are clean, give it until two to three consistent months before concluding, and consider a shorter window you can keep every day.",
+        },
+        {
+          question: "Should I fast longer if it is not working?",
+          answer:
+            "Not automatically. Longer is not better if it leads to bingeing, poor sleep or quitting altogether. A sustainable 14:10 or 16:8 kept daily beats an aggressive schedule kept twice a week.",
+        },
+      ],
+      clinicalNotice:
+        "This guide is general information, not medical advice. Take medical advice before fasting if you have diabetes, are pregnant or breastfeeding, are under 18 or underweight, have a history of eating disorders, or take medication that must be taken with food or can cause low blood sugar. Seek urgent medical help for fainting, confusion, severe headache, chest pain, vomiting or inability to keep fluids down.",
+    },
+  },
 ];
