@@ -1983,4 +1983,91 @@ export const GUIDES: GuideArticle[] = [
         "This guide is general information, not medical or dietetic advice. Take medical advice before fasting if you have diabetes, are pregnant or breastfeeding, are under 18 or underweight, have a history of eating disorders, or take medication that must be taken with food or can cause low blood sugar. Seek urgent medical help for fainting, confusion, severe headache, chest pain, vomiting or inability to keep fluids down.",
     },
   },
+  {
+    slug: "intermittent-fasting-and-coffee",
+    title: "Intermittent Fasting and Coffee: Does Coffee Break Your Fast?",
+    shortDescription:
+      "Black coffee is the fasting drink most people rely on, but milk, sugar, sweeteners and timing change the answer. This guide explains what keeps a fast intact, what quietly ends it, and how to use coffee without wrecking sleep or your stomach.",
+    category: "Hydration",
+    readTime: "7 min read",
+    publishedAt: "2026-12-23",
+    updatedAt: "2026-12-23",
+    author: "Muhammad Usama",
+    content: {
+      leadParagraph:
+        "For many people, coffee is what makes intermittent fasting sustainable: it blunts morning hunger, sharpens focus, and gives the fasting hours a ritual. The good news is that plain black coffee, with nothing added, is generally considered compatible with a fast — it contains only a few calories and does not meaningfully raise blood sugar for most people. The complications start with what goes into the cup, how much you drink, and when. This guide separates what keeps your fast intact from what quietly ends it. It is general information, not medical advice.",
+      sections: [
+        {
+          heading: "Does Black Coffee Break a Fast?",
+          body: [
+            "A cup of black coffee has roughly 2 to 5 calories and negligible carbohydrate, protein and fat, so it does not provide the energy or insulin response that fasting is meant to pause. For weight-loss and general health fasting, black coffee is widely treated as fast-friendly. The stricter question — whether any calorie at all ends a fast — matters mainly for therapeutic or religious fasts with their own rules, which this guide does not override. Our [what breaks a fast guide](/guides/what-breaks-a-fast) covers the wider list.",
+            "Coffee also has a practical benefit: caffeine suppresses appetite for a few hours and can make the last stretch of a [16:8 window](/guides/16-8-intermittent-fasting-guide) far easier. The trade-off is that the same effect can mask genuine signals — if you need ever more coffee to get through the morning, the schedule itself may be too aggressive. Start gentler with [14:10](/guides/14-10-intermittent-fasting-guide) or [12:12](/guides/12-12-intermittent-fasting-guide) rather than caffeinating through hunger.",
+          ],
+        },
+        {
+          heading: "Milk, Cream, Sugar and Sweeteners",
+          body: [
+            "Additions change the answer quickly. A splash of milk adds roughly 10 to 20 calories with lactose sugar and a little protein; cream and butter add mostly fat calories; sugar, honey and syrups add straightforward carbohydrate. Any of these technically end a strict fast, and a sweetened milky coffee can reach 100 to 300 calories — a small meal that also restarts hunger for many people. If your goal is weight loss, an occasional splash of milk is unlikely to ruin progress, but calling it fasting is generous; it is better placed inside the eating window. Meal-building ideas are in the [what to eat during your eating window guide](/guides/what-to-eat-during-intermittent-fasting-eating-window).",
+            "Zero-calorie sweeteners sit in a grey area. Stevia and monk fruit add no calories and minimal blood-sugar effect, while some sugar alcohols and flavoured syrups carry small calorie loads and can trigger cravings. If sweetened coffee keeps you fasting consistently, it is probably a reasonable compromise; if it makes you hungrier or leads to snacking, drink it black or move it into the window. The same logic applies to other drinks in the [what can you drink while fasting guide](/guides/what-can-you-drink-while-fasting).",
+          ],
+        },
+        {
+          heading: "How Much Coffee, and When?",
+          body: [
+            "More is not better. Most healthy adults are advised to keep caffeine under about 400 mg a day — roughly four cups of brewed coffee, though cafe drinks vary widely. During a fast, caffeine hits harder on an empty stomach: jitteriness, anxiety, a racing heart and reflux are all more likely. One or two cups in the morning is a sensible fasting pattern for most people, with water alongside; see the [hydration while fasting guide](/guides/hydration-while-fasting).",
+            "Timing matters as much as quantity. Caffeine has a half-life of around five to six hours, so an afternoon coffee can still be active at bedtime and quietly fragment sleep — and poor sleep raises next-day hunger, making the fast harder. As a rule, keep the last coffee at least eight hours before bed. The interaction is covered in the [fasting and sleep guide](/guides/fasting-and-sleep).",
+          ],
+        },
+        {
+          heading: "Coffee on an Empty Stomach",
+          body: [
+            "Coffee stimulates stomach acid, and without food some people get heartburn, nausea or stomach pain, especially with strong or very acidic brews. If that is you, options include a smaller cup, a darker or cold-brew coffee (often gentler), drinking it later in the fast rather than immediately on waking, or simply waiting until the eating window. Persistent reflux or pain is a reason to talk to a clinician rather than push through. Other early symptoms are listed in the [fasting side effects guide](/guides/intermittent-fasting-side-effects).",
+            "Coffee is also mildly diuretic, but regular drinkers adapt, and the water in the cup largely offsets the effect. It does not replace plain water across the day, particularly in hot weather or during Ramadan, where caffeine at suhoor can worsen daytime thirst and headaches; the [Ramadan fasting guide](/guides/ramadan-fasting-guide) suggests tapering caffeine before the month begins.",
+          ],
+        },
+        {
+          heading: "A Simple Coffee Routine for Fasting Days",
+          body: [
+            "A pattern that works for most fasters: water first on waking, one black coffee mid-morning when hunger peaks, a second cup only if genuinely needed and well before mid-afternoon, and any milky or sweetened coffee saved for the eating window as a deliberate treat rather than a fasting crutch. If hunger is still overwhelming, the problem is usually the schedule, sleep or the previous evening meal — the [how to handle hunger guide](/guides/how-to-handle-hunger) works through those causes.",
+            "If you are new to fasting, do not change your coffee and your eating window in the same week; adjust one variable at a time so you know what helped. Beginners can start with the [intermittent fasting for beginners guide](/guides/intermittent-fasting-for-beginners) and keep coffee exactly as it is, black, while the window settles.",
+          ],
+        },
+      ],
+      table: {
+        headers: ["Coffee choice", "Breaks a fast?", "Notes"],
+        rows: [
+          ["Black coffee, nothing added", "No, for most goals", "2-5 calories; appetite help"],
+          ["Splash of milk", "Technically yes", "Small calories; better in window"],
+          ["Cream, butter, coconut oil", "Yes", "Fat calories end a strict fast"],
+          ["Sugar, honey, syrups", "Yes", "Carbohydrate; often restarts hunger"],
+          ["Stevia or monk fruit", "Grey area", "No calories; watch cravings"],
+          ["Sweetened cafe latte", "Yes", "Can equal a small meal"],
+        ],
+      },
+      faqs: [
+        {
+          question: "Can I drink coffee during intermittent fasting?",
+          answer:
+            "Yes — plain black coffee with nothing added is generally considered compatible with intermittent fasting for weight loss and general health goals. Additions like milk, cream and sugar add calories and technically end a strict fast.",
+        },
+        {
+          question: "Does coffee with milk break a fast?",
+          answer:
+            "A splash of milk adds roughly 10 to 20 calories including lactose sugar, so it ends a strict fast. For weight loss alone it is unlikely to ruin progress, but it is cleaner to keep milky coffee inside your eating window.",
+        },
+        {
+          question: "How many cups of coffee can I have while fasting?",
+          answer:
+            "One or two cups in the morning suits most people. Keep total caffeine under about 400 mg a day, drink water alongside, and avoid coffee within about eight hours of bedtime so sleep — and next-day hunger — stay under control.",
+        },
+        {
+          question: "Why does coffee make me jittery when fasting?",
+          answer:
+            "Caffeine is absorbed faster and feels stronger on an empty stomach, especially if you slept poorly. Try a smaller or weaker cup, drink water first, or delay coffee until later in the fasting window.",
+        },
+      ],
+      clinicalNotice:
+        "This guide is general information, not medical or dietetic advice. Take medical advice before fasting if you have diabetes, are pregnant or breastfeeding, are under 18 or underweight, have a history of eating disorders, or take medication that must be taken with food or can cause low blood sugar. Limit caffeine and seek advice if you have anxiety, reflux, heart conditions or sleep problems. Seek urgent medical help for fainting, confusion, severe headache, chest pain, vomiting or inability to keep fluids down.",
+    },
+  },
 ];
