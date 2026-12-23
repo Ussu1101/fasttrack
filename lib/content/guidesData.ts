@@ -1897,7 +1897,6 @@ export const GUIDES: GuideArticle[] = [
     },
   },
   
-];
   {
     slug: "intermittent-fasting-weight-loss-plateau",
     title: "Intermittent Fasting Weight Loss Plateau: Why It Happens and How to Break It",
@@ -1984,3 +1983,4 @@ export const GUIDES: GuideArticle[] = [
         "This guide is general information, not medical or dietetic advice. Take medical advice before fasting if you have diabetes, are pregnant or breastfeeding, are under 18 or underweight, have a history of eating disorders, or take medication that must be taken with food or can cause low blood sugar. Seek urgent medical help for fainting, confusion, severe headache, chest pain, vomiting or inability to keep fluids down.",
     },
   },
+];
