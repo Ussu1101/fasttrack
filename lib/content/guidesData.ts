@@ -2498,4 +2498,88 @@ export const GUIDES: GuideArticle[] = [
         "This guide is general information, not medical advice. Take medical advice before fasting if you have diabetes, are pregnant or breastfeeding, are under 18 or underweight, have a history of eating disorders, or take medication that must be taken with food or can cause low blood sugar. Break your fast and seek help if you feel dizzy, shaky, confused or unwell.",
     },
   },
+  {
+    slug: "intermittent-fasting-and-sleep",
+    title: "Intermittent Fasting and Sleep: Does Fasting Help or Hurt Your Rest?",
+    shortDescription:
+      "Some people sleep better once they stop eating late; others lie awake hungry in the first weeks. This guide explains why both happen, how meal timing affects sleep quality, and the adjustments that usually fix fasting-related sleep problems.",
+    category: "Best Practices",
+    readTime: "7 min read",
+    publishedAt: "2026-12-24",
+    updatedAt: "2026-12-24",
+    author: "Muhammad Usama",
+    content: {
+      leadParagraph:
+        "Sleep is where many new fasters get confused: one person reports the best rest in years after cutting out late-night eating, while another is wide awake at 3 a.m. feeling wired and hungry. Both experiences are real, and both usually come down to timing rather than fasting itself. This guide explains how your eating window interacts with sleep, why the first two weeks can feel restless, and the practical changes that settle most fasting-related sleep problems without giving up the routine.",
+      sections: [
+        {
+          heading: "Why Fasting Can Improve Sleep",
+          body: [
+            "The most reliable sleep benefit comes from finishing food earlier in the evening. A large meal close to bedtime keeps digestion active, raises the risk of reflux when you lie down, and can leave you feeling hot and restless. Moving your last meal two to four hours before bed — a natural side effect of an eating window that ends in the early evening — removes those problems for many people, and morning grogginess often improves along with it.",
+            "A consistent daily rhythm helps too. Eating at roughly the same times each day reinforces your body's daily clock, which also governs when you feel sleepy and when you wake. The [choosing a fasting window guide](/guides/how-to-choose-a-fasting-window) covers how to pick window times you can repeat on workdays and weekends alike, which is what makes that rhythm effect possible.",
+          ],
+        },
+        {
+          heading: "Why the First Weeks Can Feel Restless",
+          body: [
+            "Early fasting often brings a mild alertness that some people experience as energy and others as insomnia. As the fast lengthens, the body releases hormones that mobilise stored fuel, and that same chemistry can make it harder to drift off — especially if your window ends very early, leaving a long hungry stretch before bed. Hunger itself is the other culprit: going to bed genuinely hungry, rather than simply not full, reliably fragments sleep.",
+            "This usually settles as you adapt, much like the hunger waves covered in the [fasting and hunger guide](/guides/intermittent-fasting-and-hunger). If restless nights persist beyond three consistent weeks, treat that as information about your schedule rather than a test of willpower — the window probably ends too early, the last meal is too small, or total daily food is too low. The [how long intermittent fasting takes to work guide](/guides/how-long-does-intermittent-fasting-take-to-work) sets out the normal adaptation timeline.",
+          ],
+        },
+        {
+          heading: "Meal Timing and Composition That Help",
+          body: [
+            "Aim to finish your last meal two to four hours before bed: close enough that you are not going to bed hungry, early enough that digestion is mostly done. Make that meal satisfying rather than light — adequate protein, fibre and some fat digest slowly and carry you through the night, while a small, carbohydrate-heavy final meal is the pattern most likely to produce a 3 a.m. hunger wake-up. Under-eating across the whole day has the same effect, because fasting is a timing tool, not a licence to eat too little.",
+            "Watch the quiet sleep disruptors that fasting routines sometimes introduce. Caffeine used to push through the fasting window lingers for many hours, so an afternoon black coffee can still be active at midnight; the [fasting and coffee guide](/guides/intermittent-fasting-and-coffee) covers sensible cut-offs. Alcohol in the evening fragments sleep even when it helps you fall asleep, and a very large first meal after a long fast late at night combines both problems at once.",
+          ],
+        },
+        {
+          heading: "Adjusting Your Window for Better Sleep",
+          body: [
+            "If you cannot sleep because your window ends too early, shift the whole window later rather than widening it first — moving from 11 a.m.–7 p.m. to 1–9 p.m. keeps the same fast length but puts your last meal closer to bedtime. If reflux or heaviness is the problem, shift earlier instead. Early time-restricted eating, where the window sits in the morning and early afternoon, suits some people's sleep and digestion well but leaves a long evening fast that others find miserable; neither pattern is mandatory.",
+            "Exercise timing matters as well. Training earlier in the day tends to deepen sleep, while hard exercise in the last hour or two before bed keeps some people wired. The [fasting and exercise guide](/guides/intermittent-fasting-and-exercise) explains where workouts fit inside a fasting schedule. And keep the fast clean in the evening — small caloric extras taken to help you sleep, covered in the [clean vs dirty fasting guide](/guides/clean-vs-dirty-fasting), usually wake appetite up instead of settling it.",
+          ],
+        },
+        {
+          heading: "When Poor Sleep Is a Warning Sign",
+          body: [
+            "Occasional restless nights while adapting are normal. Persistent insomnia, waking with shakiness, sweating or a racing heart, loud snoring with morning headaches, or daytime sleepiness severe enough to affect driving are not — break the pattern, eat earlier, and get medical advice. People with diabetes, those on glucose-lowering medication, and anyone pregnant, breastfeeding, underweight or with a history of eating disorders should not fast without medical supervision, because night-time symptoms for them can signal genuinely low blood sugar rather than simple hunger.",
+          ],
+        },
+      ],
+      table: {
+        headers: ["Situation", "What is usually happening", "Practical response"],
+        rows: [
+          ["Reflux or heaviness at bedtime", "Last meal too large or too close to bed", "Finish eating 2–4 hours before bed"],
+          ["Wired and awake in week one", "Adaptation chemistry plus hunger", "Shift window later, eat enough, give it 2–3 weeks"],
+          ["Waking hungry at 3 a.m.", "Final meal too small or day under-eaten", "Bigger protein-and-fibre final meal"],
+          ["Shakiness, sweating, racing heart", "Possible low blood sugar", "Eat, stop fasting at night, seek advice"],
+        ],
+      },
+      faqs: [
+        {
+          question: "Does intermittent fasting improve sleep?",
+          answer:
+            "For many people, yes — mainly because an eating window that ends in the early evening stops late-night eating, which reduces reflux and restlessness. The benefit comes from meal timing and a consistent daily rhythm rather than from fasting itself.",
+        },
+        {
+          question: "Why can I not sleep when fasting?",
+          answer:
+            "Common causes are going to bed genuinely hungry, a window that ends too early, under-eating during the day, caffeine taken late in the fasting window, and the mild alertness many people feel while adapting in the first two weeks.",
+        },
+        {
+          question: "How long before bed should I stop eating?",
+          answer:
+            "Two to four hours before bed suits most people: long enough for digestion to settle and reflux risk to drop, short enough that you are not trying to sleep hungry. Adjust within that range based on whether heaviness or hunger is your bigger problem.",
+        },
+        {
+          question: "Should I break my fast if I cannot sleep?",
+          answer:
+            "Occasionally, yes — a small protein-containing snack beats a ruined night while you adjust your window. If it happens nightly, shift your eating window later or eat more at the final meal instead of relying on night-time snacks.",
+        },
+      ],
+      clinicalNotice:
+        "This guide is general information, not medical advice. Take medical advice before fasting if you have diabetes, are pregnant or breastfeeding, are under 18 or underweight, have a history of eating disorders, or take medication that must be taken with food or can cause low blood sugar. Break your fast and seek help if you feel dizzy, shaky, confused or unwell.",
+    },
+  },
 ];
