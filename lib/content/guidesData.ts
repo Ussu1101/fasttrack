@@ -2669,7 +2669,7 @@ export const GUIDES: GuideArticle[] = [
   },
 
   {
-    slug: "how-to-break-a-fast",
+    slug: "what-to-eat-first-after-fasting",
     title: "How to Break a Fast: What to Eat First After Intermittent Fasting",
     shortDescription:
       "The first meal after a fast matters more than most people think. This guide explains how to break a 12 to 20 hour fast gently, what to eat first, what to avoid, and how the advice changes after longer fasts.",
