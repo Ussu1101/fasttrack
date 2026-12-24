@@ -2582,4 +2582,89 @@ export const GUIDES: GuideArticle[] = [
         "This guide is general information, not medical advice. Take medical advice before fasting if you have diabetes, are pregnant or breastfeeding, are under 18 or underweight, have a history of eating disorders, or take medication that must be taken with food or can cause low blood sugar. Break your fast and seek help if you feel dizzy, shaky, confused or unwell.",
     },
   },
+
+  {
+    slug: "intermittent-fasting-and-metabolism",
+    title: "Intermittent Fasting and Metabolism: Does Fasting Slow It Down?",
+    shortDescription:
+      "A common fear is that skipping meals puts your body into starvation mode and slows your metabolism. This guide explains what actually happens to metabolic rate during short daily fasts, when it can dip, and how to protect muscle and energy while fasting.",
+    category: "Best Practices",
+    readTime: "7 min read",
+    publishedAt: "2026-12-24",
+    updatedAt: "2026-12-24",
+    author: "Muhammad Usama",
+    content: {
+      leadParagraph:
+        "Few fasting myths are as stubborn as starvation mode: the idea that missing breakfast teaches your body to hoard fat and permanently slows your metabolism. The reality is more ordinary and more reassuring. Short daily fasts of 12 to 20 hours do not shut metabolism down, but eating far too little for weeks, losing muscle, and moving less can lower the calories you burn each day. This guide separates the two, so you can fast in a way that protects your metabolic rate instead of undermining it.",
+      sections: [
+        {
+          heading: "What Metabolism Actually Means",
+          body: [
+            "Metabolism is not a single dial. Your daily calorie burn is mostly your resting metabolic rate — the energy your organs and tissues use at rest — plus the calories you burn moving around, exercising, and digesting food. Resting rate tracks closely with body size and especially with muscle mass, which is why two people of the same weight can burn noticeably different amounts.",
+            "Because of that, the useful question is not whether fasting switches metabolism off, but whether your fasting routine changes the things that drive daily burn: how much you eat overall, how much muscle you keep, and how active you stay. The [how intermittent fasting works guide](/guides/how-does-intermittent-fasting-work) covers the basic fuel-switching that happens during a fast.",
+          ],
+        },
+        {
+          heading: "Short Fasts Do Not Trigger Starvation Mode",
+          body: [
+            "During a typical 16-hour fast, your body first uses stored carbohydrate, then draws more heavily on fat. Hormones that mobilise fuel, including adrenaline and growth hormone, rise rather than fall during short fasts, which is one reason many people feel alert rather than sluggish before their first meal. Resting metabolic rate measured over fasts of a day or so generally holds steady or rises slightly; it does not collapse.",
+            "True metabolic adaptation is a response to sustained energy shortage over weeks, not to the clock. When anyone — fasting or not — eats much less than they burn for a long period and loses weight, daily burn falls because a smaller body costs less to run and because the body trims some discretionary energy use. That adaptation is real but modest, and it is driven by total intake and weight lost, not by meal timing alone.",
+          ],
+        },
+        {
+          heading: "When Fasting Can Lower Daily Burn",
+          body: [
+            "Fasting can indirectly reduce the calories you burn in three practical ways. First, an eating window that is too short or too strict can make it hard to eat enough, turning a timing tool into an unintended crash diet. Second, low protein and no resistance exercise during weight loss cost muscle, and less muscle means a lower resting rate. Third, people who feel drained often move less without noticing — fewer steps, less fidgeting, skipped workouts — and that everyday movement is a large share of daily burn.",
+            "All three are fixable without abandoning fasting. The [fasting and protein guide](/guides/intermittent-fasting-and-protein) covers protein targets, and the [fasting and exercise guide](/guides/intermittent-fasting-and-exercise) covers keeping training in the schedule. If hunger is pushing you to under-eat, the [fasting and hunger guide](/guides/intermittent-fasting-and-hunger) explains why hunger peaks and how to manage it.",
+          ],
+        },
+        {
+          heading: "How to Fast Without Slowing Yourself Down",
+          body: [
+            "Eat enough inside your window. Fasting decides when you eat; it should not quietly decide that you eat far too little. If your weight is falling faster than roughly half to one percent of body weight per week, or you feel cold, exhausted and preoccupied with food, widen the window or add a meal. The [what to eat during your eating window guide](/guides/what-to-eat-during-intermittent-fasting-eating-window) helps build meals that actually cover your needs.",
+            "Protect muscle with protein at each meal and resistance training two or three times a week, keep daily steps up even on fasting days, and sleep properly — poor sleep raises hunger and reduces next-day activity, which the [fasting and sleep guide](/guides/intermittent-fasting-and-sleep) covers. Choose a schedule you can repeat calmly; the [schedules compared guide](/guides/intermittent-fasting-schedules-compared) shows gentler options such as 14:10 that many people sustain better than aggressive windows.",
+          ],
+        },
+        {
+          heading: "Signs Your Deficit Is Too Aggressive",
+          body: [
+            "Persistent fatigue, feeling cold all the time, hair shedding, loss of libido, constant food thoughts, declining workout performance and weight loss that stalls despite very low intake are signs to eat more, not to fast harder. These symptoms deserve medical attention if they persist, because thyroid problems, anaemia and other conditions can look similar. People who are pregnant, breastfeeding, underweight, under 18, or who have diabetes, take glucose-lowering medication, or have a history of eating disorders should not fast without medical supervision.",
+          ],
+        },
+      ],
+      table: {
+        headers: ["Concern", "What is usually happening", "Practical response"],
+        rows: [
+          ["Skipping breakfast slows metabolism", "Short fasts do not shut down resting rate", "Judge the routine by total intake and activity"],
+          ["Weight loss stalls after months", "Smaller body burns less; movement often drops", "Recheck portions, steps and protein"],
+          ["Feeling cold and drained", "Deficit too large for too long", "Widen window, eat more, seek advice if persistent"],
+          ["Losing strength while fasting", "Muscle loss from low protein and no training", "Protein each meal plus resistance exercise"],
+        ],
+      },
+      faqs: [
+        {
+          question: "Does intermittent fasting slow down your metabolism?",
+          answer:
+            "Short daily fasts of 12 to 20 hours do not meaningfully slow resting metabolic rate. Daily burn can fall over time if you eat far too little for weeks, lose muscle, or move less — effects driven by total intake and weight loss rather than meal timing itself.",
+        },
+        {
+          question: "What is starvation mode?",
+          answer:
+            "It is a popular name for metabolic adaptation during prolonged, severe energy shortage. It does not switch on after missing a meal; it develops gradually when intake stays far below needs, and its size is usually modest compared with the weight lost.",
+        },
+        {
+          question: "How can I protect my metabolism while fasting?",
+          answer:
+            "Eat enough inside your window, include protein at each meal, do resistance training, keep daily steps up, sleep well, and pick a fasting schedule you can sustain without feeling drained.",
+        },
+        {
+          question: "Why did my weight loss stall on intermittent fasting?",
+          answer:
+            "As you lose weight, a smaller body burns fewer calories, portions often creep up inside the window, and everyday movement tends to drop. Rechecking intake, protein, steps and sleep usually explains the stall better than a damaged metabolism.",
+        },
+      ],
+      clinicalNotice:
+        "This guide is general information, not medical advice. Take medical advice before fasting if you have diabetes, are pregnant or breastfeeding, are under 18 or underweight, have a history of eating disorders, or take medication that must be taken with food or can cause low blood sugar. Break your fast and seek help if you feel dizzy, shaky, confused or unwell.",
+    },
+  },
 ];
