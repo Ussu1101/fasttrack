@@ -233,7 +233,7 @@ export default function IntermittentFastingForBeginnersPage() {
             What Is Intermittent Fasting?
           </h2>
           <p className="text-on-surface-variant leading-relaxed">
-            Intermittent fasting is a pattern of alternating between eating periods and fasting periods.
+            Intermittent fasting is a pattern of alternating between eating periods and fasting periods. If a simple schedule tool helps you stay consistent, I shared the thinking behind it in <a href="https://muhammadusama.hashnode.dev/building-a-free-fasting-calculator-tool-lessons-in-simple-useful-web-apps" target="_blank" rel="noopener noreferrer" className="text-primary font-semibold underline underline-offset-4">building a free fasting calculator tool</a>.
           </p>
           <p className="text-on-surface-variant leading-relaxed">
             One common form is{" "}

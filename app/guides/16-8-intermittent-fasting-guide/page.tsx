@@ -263,7 +263,7 @@ export default function SixteenEightFastingGuidePage() {
             <div>
               <span className="font-bold text-on-surface">Core Principle: </span>
               <span className="text-on-surface-variant">
-                16:8 creates a reliable daily cadence: 16 hours of digestive pause (including overnight sleep) followed by an 8-hour window for balanced, wholesome meals.
+                16:8 creates a reliable daily cadence: 16 hours of digestive pause (including overnight sleep) followed by an 8-hour window for balanced, wholesome meals. The simple clock arithmetic behind schedules like this is what I explored in <a href="https://dev.to/usama_khan/building-a-privacy-first-fasting-calculator-with-simple-clock-arithmetic-231d" target="_blank" rel="noopener noreferrer" className="text-primary font-semibold underline underline-offset-4">building a privacy-first fasting calculator</a>.
               </span>
             </div>
           </div>
