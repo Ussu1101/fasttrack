@@ -2329,4 +2329,89 @@ export const GUIDES: GuideArticle[] = [
         "This guide is general information, not medical or dietetic advice. Take medical advice before fasting if you have diabetes, are pregnant or breastfeeding, are under 18 or underweight, have a history of eating disorders, or take medication that must be taken with food or can cause low blood sugar. Never skip prescribed medication to keep a fast clean, and stop fasting and seek medical help for fainting, confusion, palpitations, vomiting or inability to keep fluids down.",
     },
   },
+  {
+    slug: "intermittent-fasting-and-protein",
+    title: "Intermittent Fasting and Protein: How Much Do You Need?",
+    shortDescription:
+      "A shorter eating window makes protein planning matter more, not less. This guide explains how much protein most fasters should aim for, how to spread it across meals, and the signs you are falling short.",
+    category: "Nutrition",
+    readTime: "7 min read",
+    publishedAt: "2026-12-24",
+    updatedAt: "2026-12-24",
+    author: "Muhammad Usama",
+    content: {
+      leadParagraph:
+        "Intermittent fasting shortens the hours in which you eat, but it does not reduce how much protein your body needs. If anything, protein becomes the nutrient to plan first: it protects muscle while you lose weight, keeps you full through the fasting window, and is the easiest target to miss when two meals replace three. This guide explains sensible protein ranges, how to fit them into common fasting schedules, and how to tell whether you are getting enough.",
+      sections: [
+        {
+          heading: "Why Protein Matters More When You Fast",
+          body: [
+            "When total calories drop, some of the weight lost can come from muscle as well as fat. Adequate protein, especially alongside resistance exercise, is the main dietary lever that shifts that balance toward fat loss. Protein is also the most satiating macronutrient: a protein-anchored final meal makes the overnight fast noticeably easier than a meal built mostly on refined carbohydrates. The [what to eat during your eating window guide](/guides/what-to-eat-during-intermittent-fasting-eating-window) covers building those meals in full.",
+            "There is a timing point too. Your body cannot store protein the way it stores fat or carbohydrate, so a long fasting window is also a long stretch with no incoming amino acids. That is normal and not a problem by itself, but it means the meals you do eat need to carry the full day's requirement rather than relying on snacks spread across the day.",
+          ],
+        },
+        {
+          heading: "How Much Protein Should You Aim For?",
+          body: [
+            "The widely used minimum for sedentary adults is about 0.8 grams of protein per kilogram of body weight per day, but that figure is a floor to avoid deficiency, not an optimum. For people who are active, training with weights, or deliberately losing weight, commonly cited target ranges sit around 1.2 to 1.6 grams per kilogram of body weight, with the higher end suiting leaner people in a calorie deficit. Older adults generally benefit from the upper part of that range as well, because muscle becomes harder to maintain with age.",
+            "Use your goal weight rather than current weight if you carry a lot of body fat, otherwise the target becomes unrealistic. As a worked example, a 75 kg person aiming at 1.4 g/kg needs roughly 105 grams of protein a day. Spread over two meals, that is about 50 grams per meal — a large chicken breast, a tin of tuna plus Greek yogurt, or a generous portion of lentils with eggs. These are general educational ranges, not a personal prescription; kidney disease and some other conditions change protein advice, which is a clinician conversation.",
+          ],
+        },
+        {
+          heading: "Fitting Protein Into Common Schedules",
+          body: [
+            "On [16:8](/guides/16-8-intermittent-fasting-guide) with two or three meals, hitting your target is straightforward: anchor each meal around a palm-to-two-palms portion of a protein food and add a protein-rich snack if needed. On tighter schedules the maths gets harder. [OMAD](/guides/omad-one-meal-a-day-guide) asks you to eat the whole day's protein in one sitting, which many people find physically difficult, and very large single protein meals are not used as efficiently as the same amount split across the day. If protein targets keep slipping, a slightly wider window usually fixes it more reliably than willpower.",
+            "Protein shakes deserve a clear answer: a whey or plant protein shake contains calories, so it belongs in the eating window and ends a fast, exactly like other foods in the [what breaks a fast guide](/guides/what-breaks-a-fast). Used inside the window, a shake is simply a convenient protein source — useful after training, but not superior to whole foods that also bring fibre and micronutrients.",
+          ],
+        },
+        {
+          heading: "Best Protein Sources for a Shorter Window",
+          body: [
+            "Prioritise protein-dense foods so the target fits comfortably: eggs, Greek yogurt, cottage cheese, chicken, turkey, fish, lean meat, tofu, tempeh and edamame all deliver a lot of protein per calorie. Lentils, chickpeas and beans are excellent foods but less protein-dense, so vegetarian fasters usually need to combine them with dairy, eggs, soy foods or a shake to reach higher targets without overshooting calories.",
+            "A practical plate formula for each meal is: one clear protein anchor, vegetables or salad for volume and fibre, a whole-food carbohydrate or healthy fat depending on appetite and activity, and flavour you actually enjoy. If weight loss has stalled despite consistent fasting, protein is one of the first things to audit — the [weight loss plateau guide](/guides/intermittent-fasting-weight-loss-plateau) walks through the other common causes.",
+          ],
+        },
+        {
+          heading: "Signs You Are Not Getting Enough",
+          body: [
+            "Warning signs include persistent hunger soon after meals, noticeable strength loss in training, hair shedding, slow recovery from minor illness or workouts, and losing weight while feeling softer rather than leaner. None of these proves low protein on its own, but together they justify a week of honest tracking: weigh or estimate your protein for a few typical days and compare it with your target before changing anything else.",
+            "If you train, pair the protein target with sensible session timing — the [fasting and exercise guide](/guides/intermittent-fasting-and-exercise) covers fasted versus fed training. And if you are new to fasting entirely, start with the [beginners guide](/guides/intermittent-fasting-for-beginners) and a gentle window; protein planning gets easier once the routine itself feels automatic.",
+          ],
+        },
+      ],
+      table: {
+        headers: ["Situation", "Common protein range", "Practical note"],
+        rows: [
+          ["Sedentary adult (minimum)", "About 0.8 g per kg body weight", "A deficiency floor, not an optimum"],
+          ["Active or weight training", "About 1.2–1.6 g per kg body weight", "Higher end if lean and in a deficit"],
+          ["Older adults", "Upper part of the active range", "Muscle is harder to maintain with age"],
+          ["OMAD / very short windows", "Same daily total, one meal", "Hard to fit; consider a wider window"],
+        ],
+      },
+      faqs: [
+        {
+          question: "Does protein break a fast?",
+          answer:
+            "Yes. Protein contains calories, whether it comes from food, a shake or collagen powder, so it ends a fast and belongs in the eating window. Plain water and unsweetened drinks are the fasting-window options covered in the clean vs dirty fasting guide.",
+        },
+        {
+          question: "Can you build muscle while intermittent fasting?",
+          answer:
+            "Yes, provided total protein and calories are sufficient and you train progressively with resistance exercise. A wider window such as 16:8 makes the protein target easier to hit than OMAD, which is why most muscle-focused fasters choose it.",
+        },
+        {
+          question: "How much protein can you absorb in one meal?",
+          answer:
+            "Your body absorbs nearly all the protein you eat; the real question is how much goes toward muscle repair at once, where returns diminish beyond roughly 30–50 grams per meal for most people. Splitting the daily total across two or three meals is the practical approach.",
+        },
+        {
+          question: "What if I cannot hit my protein target in my window?",
+          answer:
+            "First add protein-dense foods or a shake inside the window. If it still does not fit, widen the window — moving from OMAD or 20:4 to 16:8 keeps most fasting benefits while making nutrition far easier to sustain.",
+        },
+      ],
+      clinicalNotice:
+        "This guide is general information, not medical or dietetic advice. Protein needs differ with kidney or liver disease, pregnancy, breastfeeding, age and medication, so take personal advice before making large changes. Take medical advice before fasting if you have diabetes, are pregnant or breastfeeding, are under 18 or underweight, have a history of eating disorders, or take medication that must be taken with food or can cause low blood sugar.",
+    },
+  },
 ];
