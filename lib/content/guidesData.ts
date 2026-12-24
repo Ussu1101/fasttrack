@@ -2244,4 +2244,89 @@ export const GUIDES: GuideArticle[] = [
         "This guide is general information, not medical or dietetic advice. Take medical advice before fasting or fasted training if you have diabetes, are pregnant or breastfeeding, are under 18 or underweight, have a history of eating disorders, or take medication that must be taken with food or can cause low blood sugar. Stop exercising and seek urgent medical help for chest pain, fainting, confusion, palpitations, severe headache, vomiting or inability to keep fluids down.",
     },
   },
+  {
+    slug: "clean-vs-dirty-fasting",
+    title: "Clean vs Dirty Fasting: What Counts and What Does Not",
+    shortDescription:
+      "Clean fasting allows only water and plain drinks; dirty fasting permits small extras like a splash of milk or sweeteners. This guide explains the difference, which approach suits which goal, and when the extras quietly undo your fast.",
+    category: "Best Practices",
+    readTime: "7 min read",
+    publishedAt: "2026-12-24",
+    updatedAt: "2026-12-24",
+    author: "Muhammad Usama",
+    content: {
+      leadParagraph:
+        "Clean fasting and dirty fasting describe how strict you are during the fasting window. A clean fast allows only water and plain, unsweetened drinks. A dirty fast permits small extras — a splash of milk in coffee, a diet drink, a stick of gum — on the theory that tiny amounts will not matter much. Neither approach is automatically right: the best choice depends on your goal, your schedule and, honestly, on which version you can repeat every day. This guide explains what each approach allows, where the grey areas sit, and how to pick without guessing.",
+      sections: [
+        {
+          heading: "What Is a Clean Fast?",
+          body: [
+            "A clean fast means nothing with calories, sweetness or flavour additives during the fasting window: water, plain black [coffee](/guides/intermittent-fasting-and-coffee) and plain unsweetened [tea](/guides/intermittent-fasting-and-tea) are the usual list. The reasoning is simple — anything that tastes sweet or carries calories can trigger hunger, cravings or a small insulin response in some people, and a bright-line rule removes daily negotiation. If you are fasting mainly for appetite control, blood-sugar steadiness or the discipline of a clear boundary, clean is the version most experienced fasters recommend starting with.",
+            "Clean does not mean dry: water is always allowed, and drinking enough matters more than most beginners expect. The [hydration while fasting guide](/guides/hydration-while-fasting) covers how much to drink and the signs you are falling short. Medication taken as prescribed is never something to skip for a cleaner fast — if a medicine must be taken with food, that conversation belongs with your clinician, not with a fasting rule.",
+          ],
+        },
+        {
+          heading: "What Is a Dirty Fast?",
+          body: [
+            "Dirty fasting keeps the eating window but allows small extras during the fast: a splash of milk or cream in coffee, zero-calorie sweeteners, diet soda, sugar-free gum or mints, and sometimes broth or a small amount of fat such as butter or MCT oil in coffee. Supporters argue these extras make fasting sustainable — a coffee you actually enjoy can be the difference between a routine that lasts a year and one abandoned in week two — and that the calorie amounts involved are too small to matter for weight loss driven by the overall eating window.",
+            "The honest trade-off is that dirty fasting blurs the boundary. Sweet tastes keep cravings switched on for some people, milk and cream do carry calories, and extras tend to creep: a splash becomes a latte, one mint becomes a packet. The [what breaks a fast guide](/guides/what-breaks-a-fast) goes item by item through the common extras so you can see exactly what each one does rather than relying on labels.",
+          ],
+        },
+        {
+          heading: "Which One Fits Your Goal?",
+          body: [
+            "If your main goal is weight loss through a shorter eating window, either approach can work, because total intake across the day does most of the work — a splash of milk will not undo a consistent [16:8](/guides/16-8-intermittent-fasting-guide) routine. If your goal is appetite control, clean usually wins: many people find hunger waves pass faster when nothing sweet or milky keeps the appetite system primed. If you fast for metabolic reasons or alongside blood-sugar management, stricter is safer, and that is a decision to make with medical guidance rather than internet rules.",
+            "Beginners often do best starting clean on a gentle schedule such as [12:12](/guides/12-12-intermittent-fasting-guide) or [14:10](/guides/14-10-intermittent-fasting-guide), where the window is short enough that extras are rarely needed. The [intermittent fasting for beginners guide](/guides/intermittent-fasting-for-beginners) lays out that ramp. If a clean fast repeatedly fails because of one specific habit — the morning coffee with milk is the classic — a planned dirty fast you actually keep beats a clean fast you keep quitting.",
+          ],
+        },
+        {
+          heading: "The Grey Areas People Ask About",
+          body: [
+            "Sweeteners are the biggest grey area: they carry no calories, but sweet taste alone may keep cravings alive, and evidence on insulin response is mixed and person-dependent. Gum and mints are similar — trivial calories, but constant flavour can make the fast feel longer. Broth is genuinely useful for sodium on longer fasts yet does contain calories, so it belongs to dirty fasting by definition. Supplements split both ways: plain electrolyte salts in water are fine on a clean fast, while gummy vitamins, flavoured powders and anything with sugar belong in the eating window.",
+            "A practical test cuts through the debate: try two clean weeks and note hunger, cravings, energy and how easy the window felt, then compare honestly with your dirty-fasting weeks. Your own data beats forum arguments. If hunger is the main problem either way, the [fasting side effects guide](/guides/intermittent-fasting-side-effects) covers the common early symptoms and which ones mean you should stop and eat.",
+          ],
+        },
+        {
+          heading: "How to Choose and Stick With It",
+          body: [
+            "Pick one definition, write it down, and run it for at least two weeks before judging. Switching rules daily — clean on Monday, dirty on Tuesday, a snack on Wednesday because the day was hard — is how windows quietly dissolve. If you choose dirty fasting, cap the extras in advance: for example, one coffee with a measured splash of milk, nothing else. A cap keeps the convenience without the creep, and it keeps your results interpretable when you review progress.",
+            "Whichever version you choose, the eating window still decides most outcomes: adequate protein, mostly whole foods and enough total food to avoid rebound overeating. The [what to eat during your eating window guide](/guides/what-to-eat-during-intermittent-fasting-eating-window) covers building those meals, and the [schedules compared guide](/guides/intermittent-fasting-schedules-compared) helps if the window itself, rather than its strictness, is what needs adjusting.",
+          ],
+        },
+      ],
+      table: {
+        headers: ["Approach", "Allowed during the fast", "Best for"],
+        rows: [
+          ["Clean fast", "Water, plain black coffee, plain unsweetened tea", "Appetite control, clear boundaries, metabolic goals"],
+          ["Dirty fast (light)", "Clean list + sweeteners, gum, diet drinks", "Keeping the routine when sweet taste helps adherence"],
+          ["Dirty fast (with calories)", "Above + splash of milk/cream, broth, fats in coffee", "Sustainability when one habit makes or breaks the fast"],
+          ["Not fasting", "Snacks, juices, milky lattes, protein shakes", "Eating window only — these end the fast"],
+        ],
+      },
+      faqs: [
+        {
+          question: "Does a splash of milk break a fast?",
+          answer:
+            "Technically yes — milk contains calories, so it ends a clean fast. In practice, a small splash is unlikely to undo weight-loss results from a consistent eating window, which is why it sits in dirty fasting rather than being treated as a full meal.",
+        },
+        {
+          question: "Is dirty fasting still effective for weight loss?",
+          answer:
+            "It can be, because the shorter eating window and total daily intake drive most of the effect. It works less well if the extras trigger cravings or keep growing, so cap them in advance and review honestly after a few weeks.",
+        },
+        {
+          question: "Do zero-calorie sweeteners break a fast?",
+          answer:
+            "They add no calories, so they do not break a fast in the calorie sense. Some people find sweet taste keeps hunger and cravings switched on, which is why clean fasting excludes them; your own response is the deciding test.",
+        },
+        {
+          question: "Should beginners start with clean or dirty fasting?",
+          answer:
+            "Most beginners do better starting clean on a gentle window like 12:12 or 14:10, where extras are rarely needed and the rule is simple. If one specific habit keeps breaking the fast, a planned, capped dirty fast you can sustain is the better fallback.",
+        },
+      ],
+      clinicalNotice:
+        "This guide is general information, not medical or dietetic advice. Take medical advice before fasting if you have diabetes, are pregnant or breastfeeding, are under 18 or underweight, have a history of eating disorders, or take medication that must be taken with food or can cause low blood sugar. Never skip prescribed medication to keep a fast clean, and stop fasting and seek medical help for fainting, confusion, palpitations, vomiting or inability to keep fluids down.",
+    },
+  },
 ];
