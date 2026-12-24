@@ -2414,4 +2414,88 @@ export const GUIDES: GuideArticle[] = [
         "This guide is general information, not medical or dietetic advice. Protein needs differ with kidney or liver disease, pregnancy, breastfeeding, age and medication, so take personal advice before making large changes. Take medical advice before fasting if you have diabetes, are pregnant or breastfeeding, are under 18 or underweight, have a history of eating disorders, or take medication that must be taken with food or can cause low blood sugar.",
     },
   },
+  {
+    slug: "intermittent-fasting-and-hunger",
+    title: "Intermittent Fasting and Hunger: Why It Peaks and How to Manage It",
+    shortDescription:
+      "Hunger during a fast comes in waves, not a steady climb. This guide explains why it peaks at your usual meal times, how long adaptation really takes, and the practical levers that make fasting windows feel easier.",
+    category: "Best Practices",
+    readTime: "7 min read",
+    publishedAt: "2026-12-24",
+    updatedAt: "2026-12-24",
+    author: "Muhammad Usama",
+    content: {
+      leadParagraph:
+        "The most common reason people quit intermittent fasting is not the schedule — it is hunger that feels unmanageable in the first two weeks. The reassuring part is that fasting hunger behaves differently from how most people expect: it rises and falls in waves tied to your old meal times, and for most people it fades substantially once the routine settles. This guide explains what drives those waves, what makes them worse, and the practical changes that reliably take the edge off.",
+      sections: [
+        {
+          heading: "Why Hunger Comes in Waves",
+          body: [
+            "Hunger is partly a trained signal. Hormones involved in appetite, including ghrelin, follow a daily rhythm shaped by when you habitually eat, so your body prompts you to eat at your usual breakfast or lunch time whether or not you actually need food. Skip that meal for a week or two and the prompt weakens — which is why experienced fasters often report that the hardest hunger of the day arrives at a predictable clock time and passes within twenty to forty minutes if they wait it out.",
+            "That wave pattern matters for strategy. A hunger peak is not a sign the fast is failing or that you are harming yourself; it is usually a scheduled reminder from a body still running the old timetable. Drinking water, taking a short walk, or simply getting absorbed in work until the wave passes is often enough. The [how long intermittent fasting takes to work guide](/guides/how-long-does-intermittent-fasting-take-to-work) covers the wider adaptation timeline.",
+          ],
+        },
+        {
+          heading: "How Long Adaptation Really Takes",
+          body: [
+            "Most beginners notice the first three to five days are the hardest, with meaningful improvement by the end of the second week. Starting with a gentler window such as 14:10 or 16:8, rather than jumping straight to 20:4 or OMAD, makes that adaptation far more likely to succeed. If hunger is still intense after three consistent weeks, the problem is usually not willpower — it is total food, meal composition, sleep, or a window that does not fit your life, and those are fixable.",
+            "Consistency speeds adaptation. Eating at roughly the same times each day lets appetite hormones re-train to the new schedule; wildly shifting windows keep the old prompts firing. The [choosing a fasting window guide](/guides/how-to-choose-a-fasting-window) helps you pick times you can actually repeat on workdays and weekends alike.",
+          ],
+        },
+        {
+          heading: "What Makes Fasting Hunger Worse",
+          body: [
+            "The biggest driver is the last meal before the fast. A final meal built mostly on refined carbohydrates and little protein or fibre digests quickly and sets up a sharper hunger rebound a few hours later. Alcohol in the evening has a similar effect and also fragments sleep, and poor sleep independently raises next-day appetite. Very low total calories compound everything: fasting is a timing tool, not a licence to under-eat, and chronic under-eating produces hunger that no trick will fix.",
+            "Liquid calories during the fasting window are another trap. A milky coffee or sweetened drink can wake up appetite without satisfying it, which is one reason clean fasting — water and plain unsweetened drinks only — feels easier for many people than a dirty fast with small extras. The [clean vs dirty fasting guide](/guides/clean-vs-dirty-fasting) explains that distinction in full.",
+          ],
+        },
+        {
+          heading: "Practical Ways to Make Hunger Easier",
+          body: [
+            "Anchor the final meal with protein, fibre and some fat; the [protein guide](/guides/intermittent-fasting-and-protein) gives sensible daily targets and how to spread them. Keep plain drinks handy during the window — water first, and unsweetened tea or black coffee if you tolerate caffeine, covered in the [tea](/guides/intermittent-fasting-and-tea) and [coffee](/guides/intermittent-fasting-and-coffee) guides. Staying mildly busy during your known hunger peak, and scheduling exercise then if it suits you, both blunt the wave.",
+            "If hunger remains the limiting factor, widen the window before abandoning fasting altogether. Moving from 18:6 to 16:8, or shifting the window later so it covers the meal you struggle most to skip, preserves most of the routine's benefit. A sustainable moderate fast done for months beats an aggressive one abandoned in a fortnight.",
+          ],
+        },
+        {
+          heading: "When Hunger Is a Warning Sign",
+          body: [
+            "Normal fasting hunger is a wave of appetite that passes. Persistent dizziness, shakiness, sweating, confusion, nausea, or hunger so intense it dominates your thoughts all day are different — break the fast, eat, and reconsider the schedule. People with diabetes, those on glucose-lowering medication, and anyone pregnant, breastfeeding, underweight or with a history of eating disorders should not fast without medical supervision, because for them hunger can signal genuinely low blood sugar rather than a trained appetite prompt.",
+          ],
+        },
+      ],
+      table: {
+        headers: ["Situation", "What is usually happening", "Practical response"],
+        rows: [
+          ["Hunger at your old meal time", "Trained appetite rhythm, peaks then passes", "Water, walk, wait 20–40 minutes"],
+          ["Hungry again soon after eating", "Last meal low in protein and fibre", "Anchor final meal with protein and fibre"],
+          ["All-day intense hunger after 3 weeks", "Under-eating, poor sleep, or wrong window", "Eat more, widen window, fix sleep"],
+          ["Shakiness, dizziness, confusion", "Possible low blood sugar", "Break the fast and seek advice"],
+        ],
+      },
+      faqs: [
+        {
+          question: "Is it normal to feel hungry while intermittent fasting?",
+          answer:
+            "Yes, especially in the first one to two weeks. Hunger typically peaks around your habitual meal times and passes in waves rather than building all day, and it usually fades as your appetite rhythm adapts to the new schedule.",
+        },
+        {
+          question: "Does hunger mean fasting is working?",
+          answer:
+            "Not by itself. Mild waves of hunger are a normal part of adaptation, but constant intense hunger usually means you are under-eating, sleeping poorly, or using a window that is too aggressive — none of which improves results.",
+        },
+        {
+          question: "What can I drink to reduce hunger without breaking my fast?",
+          answer:
+            "Water, plain unsweetened tea and black coffee keep a clean fast intact and help many people through a hunger wave. Drinks with milk, sugar or other calories end the fast and can stimulate appetite instead of settling it.",
+        },
+        {
+          question: "Should I break my fast if I am very hungry?",
+          answer:
+            "If hunger comes with dizziness, shakiness, sweating or confusion, break the fast and eat. Occasional early breaks while adapting are normal; if they happen daily, widen the window or move it rather than forcing a schedule that does not fit.",
+        },
+      ],
+      clinicalNotice:
+        "This guide is general information, not medical advice. Take medical advice before fasting if you have diabetes, are pregnant or breastfeeding, are under 18 or underweight, have a history of eating disorders, or take medication that must be taken with food or can cause low blood sugar. Break your fast and seek help if you feel dizzy, shaky, confused or unwell.",
+    },
+  },
 ];
