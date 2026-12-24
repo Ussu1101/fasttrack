@@ -2667,4 +2667,90 @@ export const GUIDES: GuideArticle[] = [
         "This guide is general information, not medical advice. Take medical advice before fasting if you have diabetes, are pregnant or breastfeeding, are under 18 or underweight, have a history of eating disorders, or take medication that must be taken with food or can cause low blood sugar. Break your fast and seek help if you feel dizzy, shaky, confused or unwell.",
     },
   },
+
+  {
+    slug: "how-to-break-a-fast",
+    title: "How to Break a Fast: What to Eat First After Intermittent Fasting",
+    shortDescription:
+      "The first meal after a fast matters more than most people think. This guide explains how to break a 12 to 20 hour fast gently, what to eat first, what to avoid, and how the advice changes after longer fasts.",
+    category: "Best Practices",
+    readTime: "7 min read",
+    publishedAt: "2026-12-25",
+    updatedAt: "2026-12-25",
+    author: "Muhammad Usama",
+    content: {
+      leadParagraph:
+        "How you break a fast decides whether the next hour feels steady or miserable. After a typical 16-hour fast your digestive system is not fragile, but it is primed: insulin sensitivity is higher, stomach acid is ready, and a huge, greasy, sugary first meal can bring bloating, reflux, sleepiness and a blood-sugar swing that leaves you hungrier than before. Break the fast in two gentle steps instead — something small and protein-based first, then a normal balanced meal — and most people feel the difference within days.",
+      sections: [
+        {
+          heading: "Why the First Meal Feels Different",
+          body: [
+            "During a fast your body runs on stored fuel, first glycogen and then fat. When you eat again, insulin rises to move glucose and amino acids into cells, blood flow shifts toward the gut, and the stomach starts work after hours of rest. That transition is normal, but the bigger and faster the first load, the stronger the swing can feel.",
+            "This is why the same meal that sits fine at lunch can feel heavy as a first meal after 18 hours. The [how intermittent fasting works guide](/guides/how-does-intermittent-fasting-work) explains the fuel switch behind this, and the [intermittent fasting and hunger guide](/guides/intermittent-fasting-and-hunger) covers why appetite often spikes right before the window opens.",
+          ],
+        },
+        {
+          heading: "The Two-Step Way to Break a Daily Fast",
+          body: [
+            "Step one, about 15 to 30 minutes before your main meal: eat something small with protein and a little fat or fibre — a boiled egg, a small pot of Greek yogurt, a handful of nuts, or a protein shake. This wakes digestion up gently and blunts the glucose rise from the meal that follows.",
+            "Step two: eat a normal balanced meal built around protein, vegetables or salad, and a moderate portion of whole-food carbohydrates such as rice, potatoes, oats or wholegrain bread. Eat at a normal pace and stop at comfortably full. The [what to eat during your eating window guide](/guides/what-to-eat-during-intermittent-fasting-eating-window) and the [intermittent fasting and protein guide](/guides/intermittent-fasting-and-protein) help you build that plate and hit a sensible protein target.",
+          ],
+        },
+        {
+          heading: "What to Avoid as the First Thing You Eat",
+          body: [
+            "Breaking a fast with a large sugary drink, juice, sweets or a big pile of refined carbohydrates on an empty stomach is the fastest route to a spike-and-crash: a quick glucose rise, a strong insulin response, then renewed hunger and tiredness an hour later. Very fatty fried food first can cause nausea, reflux and loose stools because bile and digestive enzymes need a gentler warm-up.",
+            "Alcohol on an empty stomach after a fast is also a poor idea — it absorbs faster and hits harder. Coffee is fine for most people during the fast itself, as the [intermittent fasting and coffee guide](/guides/intermittent-fasting-and-coffee) explains, but if black coffee on an empty stomach gives you reflux, have it with or after your first small food instead.",
+          ],
+        },
+        {
+          heading: "Breaking Longer Fasts Needs More Care",
+          body: [
+            "The two-step approach suits daily fasts of 12 to 20 hours. After a 24-hour fast such as [eat-stop-eat](/guides/eat-stop-eat-24-hour-fast-guide) or a one-meal-a-day pattern like [OMAD](/guides/omad-one-meal-a-day-guide), start smaller and slower: a small protein-based snack or soup first, wait 30 to 60 minutes, then eat your main meal in a relaxed sitting rather than all at once.",
+            "Fasts longer than about 48 hours are a different category. Refeeding after prolonged fasting can shift electrolytes such as phosphate, potassium and magnesium in ways that are genuinely dangerous, which is why multi-day fasts should only be done with medical supervision and a planned, gradual refeed. If you feel dizzy, shaky, confused or unwell at any point, break the fast and seek medical help.",
+          ],
+        },
+        {
+          heading: "Hydration and Electrolytes When You Eat Again",
+          body: [
+            "Drink a glass of water when you break your fast, especially if your window opens after exercise or a hot day. A normal meal containing some salt, plus potassium-rich foods such as yogurt, beans, potatoes or bananas, replaces what a daily fast uses. The [hydration while fasting guide](/guides/hydration-while-fasting) covers fluids and electrolytes in more detail.",
+            "If breaking your fast regularly brings headaches, cramps or light-headedness, the problem is often too little total food, fluid or salt across the window rather than the first meal itself. Widen the window slightly, eat enough, and choose a schedule you can repeat calmly — the [schedules compared guide](/guides/intermittent-fasting-schedules-compared) shows gentler options such as 14:10.",
+          ],
+        },
+      ],
+      table: {
+        headers: ["Fast length", "First thing to eat", "Then"],
+        rows: [
+          ["12 to 16 hours", "Small protein snack or go straight to a balanced meal", "Normal meal, moderate whole-food carbs"],
+          ["18 to 20 hours", "Egg, yogurt, nuts or protein shake", "Balanced meal 15 to 30 minutes later"],
+          ["24 hours / OMAD", "Small snack or soup, eaten slowly", "Main meal after 30 to 60 minutes"],
+          ["Over 48 hours", "Only with medical supervision and a planned refeed", "Gradual, electrolyte-aware refeeding"],
+        ],
+      },
+      faqs: [
+        {
+          question: "What is the best food to break a fast with?",
+          answer:
+            "Something small with protein and a little fat or fibre — a boiled egg, Greek yogurt, a handful of nuts or a protein shake — followed 15 to 30 minutes later by a balanced meal. This wakes digestion gently and softens the blood-sugar rise.",
+        },
+        {
+          question: "Can I break my fast with fruit or juice?",
+          answer:
+            "Whole fruit with yogurt or nuts is fine, but juice or sweets alone on an empty stomach can spike blood sugar and leave you hungry again quickly. Pair any fast carbohydrate with protein or fat.",
+        },
+        {
+          question: "Why do I feel bloated or sleepy after breaking my fast?",
+          answer:
+            "Usually the first meal was too large, too fatty or too sugary for a stomach that had rested for many hours. A small protein-based starter, a moderate balanced meal and a normal eating pace fix it for most people.",
+        },
+        {
+          question: "How should I break a 24-hour fast?",
+          answer:
+            "Start with a small snack or soup eaten slowly, wait 30 to 60 minutes, then eat your main meal in a relaxed sitting. Fasts beyond about 48 hours need medical supervision and a planned gradual refeed because of electrolyte risks.",
+        },
+      ],
+      clinicalNotice:
+        "This guide is general information, not medical advice. Take medical advice before fasting if you have diabetes, are pregnant or breastfeeding, are under 18 or underweight, have a history of eating disorders, or take medication that must be taken with food or can cause low blood sugar. Break your fast and seek help if you feel dizzy, shaky, confused or unwell.",
+    },
+  },
 ];
