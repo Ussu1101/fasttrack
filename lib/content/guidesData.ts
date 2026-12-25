@@ -3181,4 +3181,91 @@ export const GUIDES: GuideArticle[] = [
         "This guide is general information, not medical advice. Take medical advice before fasting if you are underweight, pregnant or breastfeeding, under 18, have diabetes, kidney disease or a history of eating disorders, or take medication that must be taken with food. Stop and seek advice if you notice persistent exhaustion, dizziness, fainting or palpitations.",
     },
   },
+
+  {
+    slug: "intermittent-fasting-and-constipation",
+    title: "Intermittent Fasting and Constipation: Causes and Fixes",
+        shortDescription:
+      "Constipation is one of the most common early side effects of intermittent fasting. Eating less food, less fibre and less water in a shorter window slows things down. Here is how to get regular again without giving up your schedule.",
+    category: "Best Practices",
+    readTime: "7 min read",
+    publishedAt: "2026-12-26",
+    updatedAt: "2026-12-26",
+    author: "Muhammad Usama",
+    content: {
+      leadParagraph:
+        "If your digestion slowed down after you started intermittent fasting, you are not imagining it. Constipation is a very common early side effect, and it usually has a simple explanation: in a shorter eating window most people eat less total food, less fibre and drink less water than before, and all three slow the bowel down. The good news is that this is normally a routine problem, not a fasting problem. Restore fibre, fluid and movement inside the window you already have, and most people are regular again within a week or two.",
+      sections: [
+        {
+          heading: "Why Fasting Can Cause Constipation",
+          body: [
+            "Your bowel responds to volume and rhythm. Eating triggers a natural reflex that moves things along, so fewer meals means fewer of those triggers during the day. At the same time, a compressed window often means smaller meals, fewer vegetables and whole grains, and long stretches where you forget to drink because you are not eating either.",
+            "There is also an adjustment period. In the first one to two weeks your gut bacteria and bowel rhythm are adapting to the new pattern, which is why the [intermittent fasting and gut health guide](/guides/intermittent-fasting-and-gut-health) describes early bloating and irregularity as normal. Constipation that is mild and improving is usually part of that adjustment; constipation that is severe or getting worse needs the fixes below, and sometimes medical advice.",
+          ],
+        },
+        {
+          heading: "Fix One: Fibre Inside the Eating Window",
+          body: [
+            "Fibre is the first thing to check, because it is the first thing a short window squeezes out. Aim to build each meal around a fibre source: vegetables, beans or lentils, oats, whole grains, fruit with the skin on, nuts and seeds. Two proper meals with fibre at both beat one large low-fibre meal for regularity.",
+            "Increase fibre gradually over several days rather than all at once, since a sudden jump can cause gas and bloating. The [what to eat during your eating window guide](/guides/what-to-eat-during-intermittent-fasting-eating-window) shows how to structure meals so fibre, protein and enough total food all fit inside the window.",
+          ],
+        },
+        {
+          heading: "Fix Two: Water and Electrolytes Through the Fast",
+          body: [
+            "Fibre only works when there is enough water with it. Many people drink far less on fasting days simply because meals were their reminder to drink. Keep water with you during the fasting hours and drink steadily, rather than trying to catch up in the eating window.",
+            "On longer fasts, low electrolytes can add to sluggishness and headaches. The [hydration while fasting guide](/guides/hydration-while-fasting) covers how much to drink and when electrolytes help, and the [intermittent fasting and headaches guide](/guides/intermittent-fasting-and-headaches) covers the headache pattern that often travels with dehydration.",
+          ],
+        },
+        {
+          heading: "Fix Three: Movement, Coffee and Routine",
+          body: [
+            "Movement is a genuine bowel stimulant. A walk after your main meal, and regular exercise across the week, will do more for regularity than any supplement. The [intermittent fasting and exercise guide](/guides/intermittent-fasting-and-exercise) covers how to time training around your window.",
+            "Coffee also stimulates the bowel for many people, which is one reason a morning coffee helps some fasters stay regular. Keep it earlier in the day so it does not damage sleep, as the [intermittent fasting and coffee guide](/guides/intermittent-fasting-and-coffee) explains. Finally, keep your eating window at roughly the same times each day: a predictable rhythm trains a predictable bowel habit, while constantly shifting windows keeps digestion unsettled.",
+          ],
+        },
+        {
+          heading: "When Constipation Means Stop and Get Advice",
+          body: [
+            "Mild constipation in the first two weeks that responds to fibre, water and movement is not a reason to abandon fasting. But severe pain, blood in the stool, vomiting, unexplained weight loss, or constipation that persists beyond two to three weeks despite the fixes above are not normal adjustment.",
+            "In that case, pause fasting and get medical advice, especially if you take medication that affects digestion or have a bowel condition. The [intermittent fasting side effects guide](/guides/intermittent-fasting-side-effects) separates normal early symptoms from warning signs across the whole schedule.",
+          ],
+        },
+      ],
+      table: {
+        headers: ["Cause of constipation", "Typical sign", "Fix"],
+        rows: [
+          ["Too little fibre in the window", "Small, hard stools after starting fasting", "Vegetables, beans, oats and whole grains at both meals"],
+          ["Not drinking enough", "Dry stools, headaches, dark urine", "Water steadily through the fasting hours"],
+          ["Eating much less overall", "Going days without a bowel movement", "Bigger meals, enough total food in the window"],
+          ["Less movement", "Worse on sedentary fasting days", "Walk after meals, exercise across the week"],
+          ["Shifting window times", "Irregular habit, unsettled digestion", "Same window times each day"],
+        ],
+      },
+      faqs: [
+        {
+          question: "Does intermittent fasting cause constipation?",
+          answer:
+            "It commonly does at first, mainly because a shorter eating window usually means less total food, less fibre and less water. Restoring those three inside your existing window fixes it for most people within a week or two.",
+        },
+        {
+          question: "How long does fasting constipation last?",
+          answer:
+            "Mild constipation in the first one to two weeks is common while your routine adjusts. If it is severe, or unchanged after two to three weeks despite more fibre, water and movement, pause fasting and get medical advice.",
+        },
+        {
+          question: "Can I take fibre supplements while fasting?",
+          answer:
+            "Fibre from food inside the eating window is the better first step. If you use a fibre supplement, take it with plenty of water and check whether it contains calories or sweeteners that would break your fast.",
+        },
+        {
+          question: "Will coffee help constipation while fasting?",
+          answer:
+            "For many people, yes: coffee stimulates the bowel, and black coffee does not break a fast. Keep it earlier in the day so it does not disturb your sleep.",
+        },
+      ],
+      clinicalNotice:
+        "This guide is general information, not medical advice. Take medical advice before fasting if you are underweight, pregnant or breastfeeding, under 18, have diabetes, kidney disease, a bowel condition or a history of eating disorders, or take medication that must be taken with food. Seek advice promptly for severe pain, blood in the stool, vomiting or constipation that persists beyond two to three weeks.",
+    },
+  },
 ];
