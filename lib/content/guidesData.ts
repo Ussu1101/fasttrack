@@ -3095,4 +3095,90 @@ export const GUIDES: GuideArticle[] = [
         "This guide is general information, not medical advice. Take medical advice before fasting if you are underweight, pregnant or breastfeeding, under 18, have diabetes, kidney disease or a history of eating disorders, or take medication that must be taken with food. Stop and seek advice if you notice rapid unintentional weight loss, marked weakness or persistent fatigue.",
     },
   },
+  {
+    slug: "intermittent-fasting-and-energy",
+    title: "Intermittent Fasting and Energy: Why You Feel Tired (and the Fix)",
+    shortDescription:
+      "Feeling tired or flat while fasting is usually fixable. The common causes are too little food in the window, poor sleep, dehydration and electrolytes, and a window that is too aggressive. Here is how to get your energy back.",
+    category: "Best Practices",
+    readTime: "7 min read",
+    publishedAt: "2026-12-25",
+    updatedAt: "2026-12-25",
+    author: "Muhammad Usama",
+    content: {
+      leadParagraph:
+        "Some people feel sharper and steadier while intermittent fasting, while others feel tired, flat or foggy, especially in the first week or two. That tiredness is rarely a sign that fasting itself is wrong for you. It usually points to one of a few fixable causes: eating too little inside the eating window, sleeping poorly, not drinking enough water or electrolytes, relying on coffee to push through, or choosing a fasting window that is too long for your current routine. Work through those causes in order and most people get their energy back without giving up the schedule.",
+      sections: [
+        {
+          heading: "The First Two Weeks: Adjustment Is Normal",
+          body: [
+            "When you first shorten your eating window, your body is used to expecting food at the old times, and hunger hormones, habits and blood sugar patterns take a few days to settle. Mild tiredness, irritability or a dip in concentration during the first one to two weeks is common and usually fades as the routine becomes familiar.",
+            "That is why starting gently works better than jumping straight to a long fast. The [intermittent fasting for beginners guide](/guides/intermittent-fasting-for-beginners) sets out a gradual first two weeks, and the [12:12 intermittent fasting guide](/guides/12-12-intermittent-fasting-guide) is a sensible starting window if 16:8 leaves you drained. If tiredness is getting worse after two weeks instead of better, treat it as a signal to adjust, not something to push through.",
+          ],
+        },
+        {
+          heading: "Cause One: Eating Too Little in the Window",
+          body: [
+            "The most common reason for low energy while fasting is simply not eating enough. A short window makes it easy to under-eat without noticing, and a large calorie deficit leaves you tired, cold and unable to concentrate, whether the deficit comes from fasting or from any other diet.",
+            "Build the window around two or three proper meals with protein, fibre and enough total food, rather than one small meal and snacks. The [what to eat during your eating window guide](/guides/what-to-eat-during-intermittent-fasting-eating-window) shows how to structure those meals, and the [intermittent fasting and protein guide](/guides/intermittent-fasting-and-protein) helps you check you are eating enough to support training and daily life. If you cannot eat enough in your current window, widen it by an hour or two.",
+          ],
+        },
+        {
+          heading: "Cause Two: Sleep and Window Timing",
+          body: [
+            "Poor sleep makes fasting feel much harder, and fasting too close to bedtime can make sleep worse for some people. Going to bed very hungry, or eating a huge meal right before bed, both disturb sleep quality, and one bad night is enough to make the next fasting day feel like a struggle.",
+            "Finishing your eating window two to three hours before bed suits many people, and keeping wake and sleep times consistent helps hunger arrive at predictable times. The [intermittent fasting and sleep guide](/guides/intermittent-fasting-and-sleep) covers timing in detail, and the [how to choose a fasting window guide](/guides/how-to-choose-a-fasting-window) helps you match the window to your work and family routine instead of fighting it.",
+          ],
+        },
+        {
+          heading: "Cause Three: Water, Electrolytes and Coffee",
+          body: [
+            "Dehydration and low electrolytes are a quiet cause of fatigue, headaches and brain fog while fasting, especially on longer windows or hot days. You also get less water from food when you eat fewer meals, so drinking deliberately during the fast matters more than most people expect.",
+            "Drink water through the fasting hours, salt your food normally in the window, and consider electrolyte drinks on longer fasts if you feel flat. The [hydration while fasting guide](/guides/hydration-while-fasting) and the [what can you drink while fasting guide](/guides/what-can-you-drink-while-fasting) cover the details. Coffee can help alertness, but using it to mask exhaustion all day usually backfires on sleep; the [intermittent fasting and coffee guide](/guides/intermittent-fasting-and-coffee) explains how to use it without wrecking your night.",
+          ],
+        },
+        {
+          heading: "When Tiredness Means Stop and Get Advice",
+          body: [
+            "Persistent exhaustion, dizziness, fainting, palpitations, or tiredness that keeps worsening after you have widened the window, eaten more and slept properly are not normal adjustment. They can point to under-eating, low blood sugar, anaemia, thyroid problems or medication issues that fasting can make worse.",
+            "In that case, pause fasting and get medical advice rather than trying a longer or stricter schedule. The [intermittent fasting side effects guide](/guides/intermittent-fasting-side-effects) separates normal early symptoms from warning signs, and the [intermittent fasting and headaches guide](/guides/intermittent-fasting-and-headaches) covers the headache and dizziness pattern that often travels with fatigue.",
+          ],
+        },
+      ],
+      table: {
+        headers: ["Cause of tiredness", "Typical sign", "Fix"],
+        rows: [
+          ["Eating too little in the window", "Tired all day, cold, losing weight very fast", "Bigger meals, more protein, widen the window"],
+          ["Poor sleep or late window", "Hard to fall asleep, hungry at bedtime", "Finish eating 2 to 3 hours before bed"],
+          ["Dehydration or low electrolytes", "Headache, fog, flat feeling on longer fasts", "Water through the fast, salt food, electrolytes"],
+          ["Window too aggressive", "Fine on rest days, drained on work days", "Step back to 14:10 or 12:12 and rebuild"],
+          ["Too much coffee, too late", "Wired then crashed, broken sleep", "Coffee earlier, less of it, protect sleep"],
+        ],
+      },
+      faqs: [
+        {
+          question: "Does intermittent fasting give you more energy?",
+          answer:
+            "Some people report steadier energy and focus once they adapt, mainly because meals and sleep become more regular. Others feel tired at first. Energy depends far more on total food, sleep, hydration and window length than on fasting itself.",
+        },
+        {
+          question: "Why am I so tired while intermittent fasting?",
+          answer:
+            "The usual causes are eating too little in the eating window, poor sleep, dehydration or low electrolytes, too much coffee, and a fasting window that is too long for your routine. Fix those in order before deciding fasting is not for you.",
+        },
+        {
+          question: "How long does fasting fatigue last?",
+          answer:
+            "Mild tiredness in the first one to two weeks is common while your routine adjusts. If fatigue is unchanged or worse after two weeks despite eating and sleeping properly, widen the window or pause and get advice.",
+        },
+        {
+          question: "Should I work out if fasting makes me tired?",
+          answer:
+            "Light movement such as walking usually helps energy rather than hurting it. Keep hard training inside or near the eating window while you adapt, and scale back intensity until your energy stabilises.",
+        },
+      ],
+      clinicalNotice:
+        "This guide is general information, not medical advice. Take medical advice before fasting if you are underweight, pregnant or breastfeeding, under 18, have diabetes, kidney disease or a history of eating disorders, or take medication that must be taken with food. Stop and seek advice if you notice persistent exhaustion, dizziness, fainting or palpitations.",
+    },
+  },
 ];
