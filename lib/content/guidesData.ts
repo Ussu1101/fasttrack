@@ -2840,4 +2840,89 @@ export const GUIDES: GuideArticle[] = [
         "This guide is general information, not medical advice, and it does not diagnose, treat or promise any effect on blood sugar. People with diabetes or anyone taking insulin or other glucose-lowering medication must talk to their doctor before fasting. Seek medical advice promptly for symptoms of low blood sugar, and before fasting if you are pregnant or breastfeeding, under 18 or underweight, or have a history of eating disorders.",
     },
   },
+  {
+    slug: "intermittent-fasting-and-gut-health",
+    title: "Intermittent Fasting and Gut Health: Bloating, Constipation and Digestion",
+    shortDescription:
+      "Fasting changes when and how much your gut works, so bloating, constipation and reflux are common in the first weeks. This guide explains why it happens and the simple fixes that settle digestion without quitting your schedule.",
+    category: "Best Practices",
+    readTime: "7 min read",
+    publishedAt: "2026-12-25",
+    updatedAt: "2026-12-25",
+    author: "Muhammad Usama",
+    content: {
+      leadParagraph:
+        "Many people start intermittent fasting expecting a flatter stomach and instead get bloating, constipation or reflux in the first two weeks. That does not usually mean fasting is harming your gut. It usually means your eating pattern changed faster than your digestion adapted: bigger meals in a shorter window, less fibre and fluid across the day, more black coffee on an empty stomach, and a first meal that lands too large and too fast. Fix those four things and digestion settles for most people while keeping the schedule that works for them.",
+      sections: [
+        {
+          heading: "Why Digestion Feels Different When You Fast",
+          body: [
+            "Your gut works to a rhythm. During the fast, stomach acid and digestive enzymes still cycle, and the migrating motor complex sweeps the small intestine between meals. When the window opens, blood flow shifts to the gut and a large meal asks for a lot of work at once. If that meal is much bigger than your old breakfast or lunch, fullness, gas and sleepiness are a normal mechanical result, not damage.",
+            "The [how intermittent fasting works guide](/guides/how-does-intermittent-fasting-work) explains the fuel switch behind the fast itself. The digestive side is mostly about meal size, fibre, fluid and timing, which is good news: all four are in your control.",
+          ],
+        },
+        {
+          heading: "Constipation: The Most Common Complaint",
+          body: [
+            "Constipation on intermittent fasting is usually a volume problem. Eating in a shorter window often means less total food, less fibre and less water than before, and less bulk moving through the colon means slower, harder stools. Coffee-only mornings can make it worse if they replace the fluid and food that used to trigger a bowel movement.",
+            "The fixes are plain: drink water steadily through the fast and the window, build meals around fibre-rich foods such as vegetables, beans, lentils, oats and fruit, and keep some healthy fats in the window. The [hydration while fasting guide](/guides/hydration-while-fasting) covers fluid and electrolytes, and the [what to eat during your eating window guide](/guides/what-to-eat-during-intermittent-fasting-eating-window) helps you build a fibre-and-protein plate that still fits your calories.",
+          ],
+        },
+        {
+          heading: "Bloating and Gas After the First Meal",
+          body: [
+            "Bloating right after breaking a fast usually comes from eating too much, too fast, or from a first meal heavy in fat, fried food, sugar alcohols or very large amounts of raw vegetables and beans that your gut is not used to yet. Carbonated drinks with that meal add gas on top.",
+            "Break the fast in two steps instead: something small and protein-based first, then a normal balanced meal 15 to 30 minutes later, eaten at a normal pace. The [what to eat first after fasting guide](/guides/what-to-eat-first-after-fasting) walks through that sequence. Increase fibre gradually over one to two weeks rather than doubling it overnight, and chewing properly matters more than most people expect when meals get bigger.",
+          ],
+        },
+        {
+          heading: "Reflux, Coffee and an Empty Stomach",
+          body: [
+            "Black coffee during the fast is fine for many people, but on an empty stomach it can raise stomach acid and relax the valve that keeps acid down, which is why some fasters get heartburn by mid-morning. Very long windows and large late meals close to bedtime make reflux more likely too.",
+            "If coffee burns, have it with or after your first small food, switch to a milder brew or tea, or move your window earlier so the last meal finishes two to three hours before sleep. The [intermittent fasting and coffee guide](/guides/intermittent-fasting-and-coffee) and the [intermittent fasting and sleep guide](/guides/intermittent-fasting-and-sleep) cover both adjustments. Persistent reflux, trouble swallowing or unexplained weight loss needs a doctor, not a schedule tweak.",
+          ],
+        },
+        {
+          heading: "When to Shorten the Fast or Stop",
+          body: [
+            "Mild adjustment symptoms usually ease within two to three weeks. Shorten the fast, for example from 16:8 to 14:10, if constipation, bloating or reflux persist despite the fixes above, and compare gentler options in the [schedules compared guide](/guides/intermittent-fasting-schedules-compared). A schedule you digest comfortably and repeat daily beats an aggressive one you abandon.",
+            "Stop and get medical advice if you have severe or persistent abdominal pain, vomiting, blood in stool, black stools, ongoing diarrhoea, or symptoms that wake you at night. The [intermittent fasting side effects guide](/guides/intermittent-fasting-side-effects) lists the other warning signs that mean a fast is not suiting you.",
+          ],
+        },
+      ],
+      table: {
+        headers: ["Symptom", "Likely cause", "First fix"],
+        rows: [
+          ["Constipation", "Less fibre, fluid and food volume", "Water through the day, fibre-rich meals, healthy fats"],
+          ["Bloating after first meal", "Meal too large or too fast, fat/fried food first", "Two-step break, smaller first portion, eat slowly"],
+          ["Gas", "Sudden fibre jump, sugar alcohols, fizzy drinks", "Raise fibre gradually over 1 to 2 weeks"],
+          ["Reflux / heartburn", "Coffee on empty stomach, large late meals", "Coffee with food, earlier window, last meal 2 to 3 hours before bed"],
+        ],
+      },
+      faqs: [
+        {
+          question: "Does intermittent fasting damage gut health?",
+          answer:
+            "For most healthy adults there is no good evidence that daily time-restricted eating damages the gut. Bloating, constipation and reflux in the first weeks usually come from bigger meals, less fibre and fluid, and coffee on an empty stomach, and they settle when those are fixed.",
+        },
+        {
+          question: "Why am I constipated since starting intermittent fasting?",
+          answer:
+            "Usually because the shorter window quietly cut your total fibre, fluid and food volume. Drink water steadily, build window meals around vegetables, beans, lentils, oats and fruit, and include some healthy fats.",
+        },
+        {
+          question: "How do I stop bloating when I break my fast?",
+          answer:
+            "Break the fast in two steps: a small protein-based snack first, then a balanced meal 15 to 30 minutes later at a normal pace. Avoid making the first meal very large, fried or sugary, and raise fibre gradually.",
+        },
+        {
+          question: "Can fasting cause acid reflux?",
+          answer:
+            "It can contribute if black coffee on an empty stomach irritates you or if large meals land close to bedtime. Have coffee with food, move the window earlier, and finish eating two to three hours before sleep. Persistent reflux needs medical advice.",
+        },
+      ],
+      clinicalNotice:
+        "This guide is general information, not medical advice. Take medical advice before fasting if you have diabetes, reflux disease, gallstones, are pregnant or breastfeeding, are under 18 or underweight, have a history of eating disorders, or take medication that must be taken with food. Seek care promptly for severe abdominal pain, vomiting, blood in stool, black stools or unexplained weight loss.",
+    },
+  },
 ];
