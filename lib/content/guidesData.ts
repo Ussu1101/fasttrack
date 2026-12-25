@@ -3010,4 +3010,89 @@ export const GUIDES: GuideArticle[] = [
         "This guide is general information, not medical advice. Take medical advice before fasting if you have migraine, diabetes, low blood pressure, kidney disease, are pregnant or breastfeeding, are under 18 or underweight, have a history of eating disorders, or take medication that must be taken with food. Seek care promptly for a sudden severe headache or a headache with vision changes, weakness, confusion, fever, neck stiffness or vomiting.",
     },
   },
+  {
+    slug: "intermittent-fasting-and-muscle-loss",
+    title: "Intermittent Fasting and Muscle Loss: How to Protect Your Muscle",
+    shortDescription:
+      "Fasting does not automatically burn muscle. Muscle is lost mainly when total calories and protein are too low and there is no resistance training. This guide shows how to fast and keep your strength.",
+    category: "Best Practices",
+    readTime: "7 min read",
+    publishedAt: "2026-12-25",
+    updatedAt: "2026-12-25",
+    author: "Muhammad Usama",
+    content: {
+      leadParagraph:
+        "The fear that intermittent fasting eats your muscle is understandable, but the fast itself is rarely the problem. Muscle is lost when you stay in a large calorie deficit for weeks, eat too little protein, and give your muscles no reason to stay by skipping resistance training. A moderate fasting window with enough protein and two or three strength sessions a week protects muscle for most healthy adults, while an aggressive window with tiny meals and no training puts it at risk. The schedule matters far less than those three basics.",
+      sections: [
+        {
+          heading: "Why Muscle Loss Happens on Any Diet",
+          body: [
+            "Whenever you lose weight, some of the loss can come from lean tissue as well as fat, and that is true for ordinary calorie restriction just as much as for fasting. The faster and larger the deficit, the bigger the share that can come from muscle, especially if protein is low and you are not training.",
+            "That is why very long fasts with one small meal are the riskiest pattern for muscle, while a 14:10 or 16:8 window that still lets you eat properly is much easier to protect. The [schedules compared guide](/guides/intermittent-fasting-schedules-compared) and the [how to choose a fasting window guide](/guides/how-to-choose-a-fasting-window) help you pick the gentlest window that still works for you.",
+          ],
+        },
+        {
+          heading: "Protein: The First Line of Defence",
+          body: [
+            "Protein supplies the building blocks your muscles need, and spreading it across the meals in your window works better than loading it all into one sitting. Aim for a solid protein portion at every meal in the window, such as eggs, Greek yogurt, chicken, fish, lentils, beans, tofu or cottage cheese.",
+            "The [intermittent fasting and protein guide](/guides/intermittent-fasting-and-protein) works through how much you need and how to fit it into a short window, and the [what to eat during your eating window guide](/guides/what-to-eat-during-intermittent-fasting-eating-window) shows how to build meals that cover protein without guesswork. If your window is so short that you cannot reach your protein target, the window is too short for your goal.",
+          ],
+        },
+        {
+          heading: "Resistance Training Tells Muscle to Stay",
+          body: [
+            "Muscle is kept by use. Resistance training two or three times a week, even with bodyweight exercises, dumbbells or bands at home, signals your body that the muscle is needed, so weight loss comes preferentially from fat instead.",
+            "You do not need to train fasted to get this benefit. Training near the end of the fast or inside the eating window both work, so pick the time you can repeat. The [intermittent fasting and exercise guide](/guides/intermittent-fasting-and-exercise) covers timing, and the [intermittent fasting for beginners guide](/guides/intermittent-fasting-for-beginners) sets out a gentle first two weeks if you are new to both.",
+          ],
+        },
+        {
+          heading: "Keep the Deficit Moderate",
+          body: [
+            "Aiming to lose weight slowly protects muscle far better than crash dieting. If the scale is dropping very fast week after week and your strength in training is falling with it, you are probably eating too little for the window you chose.",
+            "Widen the window by an hour or two, or add a protein-rich meal or snack inside it, before you abandon fasting altogether. The [weight loss plateau guide](/guides/intermittent-fasting-weight-loss-plateau) explains why slower loss is often the more sustainable kind, and the [what to eat first after fasting guide](/guides/what-to-eat-first-after-fasting) helps you break the fast with a meal that supports training.",
+          ],
+        },
+        {
+          heading: "Signs You Are Losing Muscle, Not Just Fat",
+          body: [
+            "Warning signs include strength dropping noticeably over a few weeks, clothes fitting looser around the arms and thighs while the waist barely changes, and constant fatigue or poor recovery from workouts. A single weak session means little; a steady downward trend means the plan needs adjusting.",
+            "Respond by checking protein first, then total calories, then training, and shorten the fast if needed. The [intermittent fasting side effects guide](/guides/intermittent-fasting-side-effects) separates normal adjustment from symptoms that mean you should pause and get advice.",
+          ],
+        },
+      ],
+      table: {
+        headers: ["Risk factor", "Why it costs muscle", "Fix"],
+        rows: [
+          ["Very large calorie deficit", "Body draws on lean tissue as well as fat", "Widen the window, eat more in it, lose weight slowly"],
+          ["Too little protein", "No building blocks to maintain muscle", "Protein portion at every window meal"],
+          ["No resistance training", "No signal that muscle is needed", "Strength training 2 to 3 times a week"],
+          ["Window too short to eat enough", "Meals cannot cover protein or calories", "Step back to 14:10 or 16:8"],
+        ],
+      },
+      faqs: [
+        {
+          question: "Does intermittent fasting burn muscle?",
+          answer:
+            "Not by itself. Muscle loss during fasting usually comes from eating far too little overall, too little protein, and no resistance training, the same causes as on any diet. A moderate window with enough protein and strength training protects muscle for most healthy adults.",
+        },
+        {
+          question: "How much protein do I need while fasting to keep muscle?",
+          answer:
+            "Most active adults do well aiming for a solid protein portion at every meal in the eating window, spread across the window rather than in one sitting. The protein guide on this site works through targets by body weight and activity.",
+        },
+        {
+          question: "Should I lift weights while intermittent fasting?",
+          answer:
+            "Yes, if you want to protect muscle. Two or three resistance sessions a week, at home or in a gym, are the strongest signal to keep muscle while losing fat. Train fasted or fed, whichever you can repeat consistently.",
+        },
+        {
+          question: "Is OMAD bad for muscle?",
+          answer:
+            "One meal a day makes it hard for many people to eat enough total protein and calories, which raises muscle-loss risk. If you cannot reach your protein target in one meal, a wider window such as 16:8 is the safer choice for muscle.",
+        },
+      ],
+      clinicalNotice:
+        "This guide is general information, not medical advice. Take medical advice before fasting if you are underweight, pregnant or breastfeeding, under 18, have diabetes, kidney disease or a history of eating disorders, or take medication that must be taken with food. Stop and seek advice if you notice rapid unintentional weight loss, marked weakness or persistent fatigue.",
+    },
+  },
 ];
