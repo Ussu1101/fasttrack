@@ -2753,4 +2753,91 @@ export const GUIDES: GuideArticle[] = [
         "This guide is general information, not medical advice. Take medical advice before fasting if you have diabetes, are pregnant or breastfeeding, are under 18 or underweight, have a history of eating disorders, or take medication that must be taken with food or can cause low blood sugar. Break your fast and seek help if you feel dizzy, shaky, confused or unwell.",
     },
   },
+  {
+    slug: "intermittent-fasting-and-blood-sugar",
+    title: "Intermittent Fasting and Blood Sugar: What Happens During a Fast",
+    shortDescription:
+      "What typically happens to blood glucose and insulin during a fast, why readings can rise in the morning, how the first meal matters, and who should not fast without medical advice.",
+    category: "Physiology",
+    readTime: "7 min read",
+    publishedAt: "2026-12-25",
+    updatedAt: "2026-12-25",
+    author: "Muhammad Usama",
+    content: {
+      leadParagraph:
+        "Blood sugar does not simply fall in a straight line while you fast. In a healthy body it is actively managed: after a meal glucose rises and insulin helps store it, and during a fast insulin falls while the liver releases stored glucose to keep levels in a workable range. Understanding that rhythm explains most of what people notice, from a surprisingly high morning reading to a sleepy dip after a large first meal. If you are new to the mechanics, start with [how intermittent fasting works](/guides/how-does-intermittent-fasting-work).",
+      sections: [
+        {
+          heading: "After a Meal: Glucose Rises, Insulin Responds",
+          body: [
+            "When you eat, carbohydrate is broken down into glucose and blood glucose rises. The pancreas releases insulin, which helps muscle and other tissues take up glucose and signals the liver to store some of it as glycogen. Fat and protein in the meal generally slow this process down compared with eating fast carbohydrate on its own.",
+            "As digestion finishes over the next few hours, glucose and insulin drift back toward their between-meal levels. This is the normal starting point of a fast, and it is one reason the composition of your last meal affects how the first hours of fasting feel. Our guide to [what to eat during the eating window](/guides/what-to-eat-during-intermittent-fasting-eating-window) covers building meals that do not set up a sharp rise and fall.",
+          ],
+        },
+        {
+          heading: "During the Fast: The Liver Keeps Glucose Available",
+          body: [
+            "Once you stop eating, insulin levels fall. With less insulin around, the liver can release glucose from its glycogen stores into the bloodstream, which keeps blood sugar from dropping simply because you have skipped a meal. As a fast gets longer, the body also makes some new glucose and gradually uses more fat for fuel.",
+            "That is why many people on a daily schedule such as [16:8](/guides/16-8-intermittent-fasting-guide) find their energy steadier than they expected. It does not mean blood sugar is flat: it still moves with sleep, stress, illness, activity and time of day, and individual responses vary a lot. Feeling shaky, sweaty, confused or unwell is not something to push through; stop, eat, and seek medical advice if symptoms are severe or keep happening.",
+          ],
+        },
+        {
+          heading: "Why Morning Readings Can Be Higher Than Expected",
+          body: [
+            "Some people check their glucose on waking and are surprised that it is not lower after hours without food. In the early morning, hormones that help you wake up can prompt the liver to release glucose before you eat. This is often called the dawn phenomenon, and it can also show up after a poor night of sleep or during a stressful or unwell period.",
+            "A single morning reading is not a verdict on your fasting schedule. Patterns over time, and how you feel, matter more, and anyone who monitors glucose for a medical reason should interpret readings with their own clinician rather than adjusting medication or fasting length on their own. Sleep itself interacts with appetite and glucose handling, as covered in [intermittent fasting and sleep](/guides/intermittent-fasting-and-sleep).",
+          ],
+        },
+        {
+          heading: "Breaking the Fast: The First Meal Sets the Curve",
+          body: [
+            "The end of a fast is where blood sugar swings are most often self-inflicted. A large amount of juice, sweets or refined carbohydrate on an empty stomach can raise glucose quickly, and the insulin response that follows can leave some people hungry or sleepy soon after. Starting smaller, with protein, fiber and some fat, usually produces a gentler rise.",
+            "You do not need a special product. An egg, Greek yogurt, nuts, soup or a modest balanced meal all work as a first step, especially after longer fasts. The practical order is laid out in [what to eat first after fasting](/guides/what-to-eat-first-after-fasting), and a short walk after eating is a simple habit many people find helps them feel better than sitting straight down.",
+          ],
+        },
+        {
+          heading: "Who Needs Medical Advice Before Fasting",
+          body: [
+            "Fasting changes when glucose comes in, which matters most for people whose glucose is managed with medication. Insulin and some other glucose-lowering medicines can drive blood sugar too low if meals are skipped or delayed, so people with diabetes, or anyone taking glucose-lowering medication, must talk to their doctor before fasting and should never change doses to fit a fasting schedule without medical supervision.",
+            "Extra caution also applies if you are pregnant or breastfeeding, under 18, underweight, have a history of eating disorders, or have a condition affected by meal timing. For everyone else, start with a modest window, keep the first meal balanced, and treat persistent dizziness, headaches or irritability as a signal to shorten the fast rather than a test to endure; common issues are listed in [intermittent fasting side effects](/guides/intermittent-fasting-side-effects), and [hunger during a fast](/guides/intermittent-fasting-and-hunger) explains which sensations are ordinary.",
+          ],
+        },
+      ],
+      table: {
+        caption: "A simplified timeline of glucose and insulin around a daily fast",
+        headers: ["Phase", "Glucose", "Insulin and fuel"],
+        rows: [
+          ["Just after a meal", "Rises as carbohydrate is digested", "Insulin rises; glucose is used and stored"],
+          ["A few hours later", "Settles back toward between-meal levels", "Insulin falls as digestion finishes"],
+          ["During the fast", "Kept available mainly by the liver", "Lower insulin; stored glucose, then more fat, is used"],
+          ["Early morning", "May rise before eating", "Wake-up hormones prompt the liver to release glucose"],
+          ["Breaking the fast", "Rises again; speed depends on the meal", "A smaller protein-and-fiber start usually means a gentler rise"],
+        ],
+      },
+      faqs: [
+        {
+          question: "Does blood sugar keep dropping the longer you fast?",
+          answer:
+            "Not in a simple straight line in a healthy body. As insulin falls, the liver releases stored glucose to keep blood sugar in a workable range. Levels still vary with sleep, stress, activity and health, and symptoms such as shakiness, sweating or confusion are a reason to stop and eat.",
+        },
+        {
+          question: "Why is my morning blood sugar higher even though I have not eaten?",
+          answer:
+            "Early-morning hormones can prompt the liver to release glucose before you eat, often called the dawn phenomenon. Poor sleep, stress and illness can also raise morning readings. A pattern is more informative than one reading, and medical monitoring should be reviewed with your clinician.",
+        },
+        {
+          question: "What is the gentlest way to break a fast for blood sugar?",
+          answer:
+            "Start with a modest portion containing protein, fiber and some fat, such as an egg, Greek yogurt, nuts or soup, then eat a balanced meal. Avoid leading with a large sugary drink, juice or sweets on an empty stomach, which can raise glucose quickly.",
+        },
+        {
+          question: "Can people with diabetes do intermittent fasting?",
+          answer:
+            "Only with medical guidance. Fasting changes meal timing, and insulin or other glucose-lowering medication can cause blood sugar to fall too low when meals are skipped. Talk to your doctor before fasting and never adjust medication doses on your own to fit a schedule.",
+        },
+      ],
+      clinicalNotice:
+        "This guide is general information, not medical advice, and it does not diagnose, treat or promise any effect on blood sugar. People with diabetes or anyone taking insulin or other glucose-lowering medication must talk to their doctor before fasting. Seek medical advice promptly for symptoms of low blood sugar, and before fasting if you are pregnant or breastfeeding, under 18 or underweight, or have a history of eating disorders.",
+    },
+  },
 ];
