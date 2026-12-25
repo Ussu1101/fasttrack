@@ -2925,4 +2925,89 @@ export const GUIDES: GuideArticle[] = [
         "This guide is general information, not medical advice. Take medical advice before fasting if you have diabetes, reflux disease, gallstones, are pregnant or breastfeeding, are under 18 or underweight, have a history of eating disorders, or take medication that must be taken with food. Seek care promptly for severe abdominal pain, vomiting, blood in stool, black stools or unexplained weight loss.",
     },
   },
+  {
+    slug: "intermittent-fasting-and-headaches",
+    title: "Intermittent Fasting and Headaches: Why They Happen and How to Stop Them",
+    shortDescription:
+      "Headaches in the first days of intermittent fasting are usually dehydration, caffeine withdrawal, low electrolytes or a window that jumped too fast. This guide shows how to tell which one it is and fix it without quitting.",
+    category: "Best Practices",
+    readTime: "7 min read",
+    publishedAt: "2026-12-25",
+    updatedAt: "2026-12-25",
+    author: "Muhammad Usama",
+    content: {
+      leadParagraph:
+        "A headache in the first week of intermittent fasting is one of the most common reasons people quit, and it is rarely a sign that fasting itself is wrong for you. In most cases the cause is boring and fixable: you drank less water than usual because your morning drink disappeared, you cut caffeine without noticing, your sodium and electrolytes dropped with your food intake, or you jumped straight from eating all day to an 18-hour fast. Work through those four causes in order and most fasting headaches fade within a few days while you keep the schedule.",
+      sections: [
+        {
+          heading: "Dehydration: The First Thing to Check",
+          body: [
+            "When breakfast disappears, the glass of water, juice or milky tea that came with it often disappears too, so total fluid quietly falls even though the fast itself does not dehydrate you. Mild dehydration alone is enough to trigger a dull headache, dry mouth and difficulty concentrating by late morning.",
+            "Drink water steadily through the fast instead of one large glass when the headache starts, and keep a bottle where you can see it. The [hydration while fasting guide](/guides/hydration-while-fasting) covers how much to drink and which drinks keep the fast intact, and the [what can you drink while fasting guide](/guides/what-can-you-drink-while-fasting) lists the options that do not break it.",
+          ],
+        },
+        {
+          heading: "Caffeine Withdrawal in Disguise",
+          body: [
+            "Many new fasters cut caffeine by accident: the milky coffee or sweet tea they used to have at breakfast no longer fits the fast, so intake drops from two or three cups to none overnight. Caffeine withdrawal headaches typically start 12 to 24 hours after the last cup and peak over the next day or two, which matches the timing people blame on fasting.",
+            "You do not have to quit caffeine to fast. Black coffee and plain tea are fine during the fast for most people, as the [intermittent fasting and coffee guide](/guides/intermittent-fasting-and-coffee) and the [intermittent fasting and tea guide](/guides/intermittent-fasting-and-tea) explain. If you do want to reduce caffeine, taper it over a week instead of stopping on the same day you start fasting, so you are not changing two variables at once.",
+          ],
+        },
+        {
+          heading: "Electrolytes and Eating Too Little",
+          body: [
+            "Eating fewer meals usually means less sodium, potassium and magnesium, and low sodium in particular can bring on headache, light-headedness and fatigue, especially if you also exercise or sweat. The same symptoms appear when the eating window is simply too small and total calories drop far below what you need.",
+            "Salt your window meals normally unless a doctor has told you to restrict sodium, and build them around whole foods that carry potassium and magnesium, such as vegetables, beans, lentils, nuts and dairy. The [what to eat during your eating window guide](/guides/what-to-eat-during-intermittent-fasting-eating-window) helps you build a window that actually covers your needs, and the [intermittent fasting side effects guide](/guides/intermittent-fasting-side-effects) separates normal adjustment symptoms from warning signs.",
+          ],
+        },
+        {
+          heading: "A Window That Jumped Too Fast",
+          body: [
+            "Going from three meals and snacks to one meal a day in a single step is a shock, and headache is a common part of that shock alongside irritability and strong hunger. A gentler ramp gets most people to the same schedule without the rough first week.",
+            "Start with 12:12 for a few days, then 14:10, then 16:8 only when the previous step feels easy. The [12:12 guide](/guides/12-12-intermittent-fasting-guide), the [14:10 guide](/guides/14-10-intermittent-fasting-guide) and the [how to choose a fasting window guide](/guides/how-to-choose-a-fasting-window) walk through that progression, and the [intermittent fasting for beginners guide](/guides/intermittent-fasting-for-beginners) sets out the first two weeks step by step.",
+          ],
+        },
+        {
+          heading: "When a Headache Means Stop",
+          body: [
+            "Adjustment headaches are usually mild, dull and gone within the first week. Shorten the fast or pause it if headaches keep returning despite water, steady caffeine, normal salt and a gentler window, and compare easier options in the [schedules compared guide](/guides/intermittent-fasting-schedules-compared). A schedule you can repeat without pain beats an aggressive one you abandon.",
+            "Get medical care promptly for a sudden severe headache, a headache with vision changes, weakness, confusion, fever, neck stiffness, vomiting, or one that is clearly different from any you have had before. Those are not fasting adjustment symptoms and should never be waited out.",
+          ],
+        },
+      ],
+      table: {
+        headers: ["Likely cause", "Typical timing", "First fix"],
+        rows: [
+          ["Dehydration", "Late morning, dry mouth", "Water steadily through the fast, bottle in sight"],
+          ["Caffeine withdrawal", "12 to 24 hours after last cup", "Black coffee or plain tea, or taper over a week"],
+          ["Low electrolytes / eating too little", "With light-headedness or fatigue", "Normal salt, potassium and magnesium foods, bigger window meals"],
+          ["Window jumped too fast", "First 2 to 3 days of a long fast", "Step back to 12:12 or 14:10 and build up"],
+        ],
+      },
+      faqs: [
+        {
+          question: "Why do I get headaches when I start intermittent fasting?",
+          answer:
+            "Usually because of dehydration, accidental caffeine withdrawal, lower sodium and electrolytes, eating far too little in the window, or jumping to a long fast too quickly. All five are fixable without quitting the schedule.",
+        },
+        {
+          question: "How long do fasting headaches last?",
+          answer:
+            "Adjustment headaches typically ease within the first week once water, caffeine and electrolytes are steady. Headaches that keep returning after that, or that are severe, need a shorter fast and medical advice.",
+        },
+        {
+          question: "Can I take painkillers during a fast?",
+          answer:
+            "Many painkillers are easier on the stomach with food, and some must be taken with food. Follow the packet directions or your pharmacist, and take medication with food if instructed, even if that shortens the fast.",
+        },
+        {
+          question: "Does a headache mean intermittent fasting is not for me?",
+          answer:
+            "Not usually. A mild headache in the first days most often means fluid, caffeine, electrolytes or the size of the jump needs adjusting. Try a gentler window such as 14:10 before deciding fasting does not suit you.",
+        },
+      ],
+      clinicalNotice:
+        "This guide is general information, not medical advice. Take medical advice before fasting if you have migraine, diabetes, low blood pressure, kidney disease, are pregnant or breastfeeding, are under 18 or underweight, have a history of eating disorders, or take medication that must be taken with food. Seek care promptly for a sudden severe headache or a headache with vision changes, weakness, confusion, fever, neck stiffness or vomiting.",
+    },
+  },
 ];
