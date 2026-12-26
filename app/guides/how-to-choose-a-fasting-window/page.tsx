@@ -497,7 +497,7 @@ export default function HowToChooseAFastingWindowPage() {
             Start With Your Real Schedule
           </h2>
           <p className="text-on-surface-variant leading-relaxed">
-            Before choosing a fasting window, look at when you normally eat. That same real-life test is summarised in our companion <a href="https://heyzine.com/flip-book/c55c7393fe.html" target="_blank" rel="noopener noreferrer" className="text-primary font-semibold underline underline-offset-4">fasting window guide flipbook</a>.
+            Before choosing a fasting window, look at when you normally eat. That same real-life test is the focus of <a href="https://muhammadusama.mataroa.blog/blog/choosing-an-intermittent-fasting-window-you-can-actually-keep/" target="_blank" rel="noopener noreferrer" className="text-primary font-semibold underline underline-offset-4">choosing an intermittent fasting window you can actually keep</a>.
           </p>
           <p className="text-on-surface font-medium leading-relaxed">
             Ask yourself:
