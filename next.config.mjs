@@ -7,6 +7,9 @@ const nextConfig = {
       { source: "/fasting-methods/16-8", destination: "/guides/16-8-intermittent-fasting-guide", permanent: true },
       { source: "/fasting-methods/14-10", destination: "/guides/14-10-intermittent-fasting-guide", permanent: true },
       { source: "/fasting-methods/18-6", destination: "/guides/18-6-intermittent-fasting-guide", permanent: true },
+      { source: "/guides/intermittent-fasting-and-exercise", destination: "/guides/exercise-while-fasting", permanent: true },
+      { source: "/guides/intermittent-fasting-and-sleep", destination: "/guides/fasting-and-sleep", permanent: true },
+      { source: "/guides/intermittent-fasting-and-hunger", destination: "/guides/how-to-handle-hunger", permanent: true },
     ];
   },
   async headers() {
