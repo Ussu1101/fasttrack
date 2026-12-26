@@ -103,7 +103,7 @@ export const GUIDES: GuideArticle[] = [
         {
           heading: "Start With Your Real Schedule",
           body: [
-            "Before choosing a fasting window, look at when you normally eat. The goal is not to force your day around a fasting timer, but to place the timer around a routine you can actually follow. Our companion notes on [planning a fasting window around work, sleep, and family meals](https://smallspaceresetnotes.blogspot.com/2026/12/planning-fasting-window-around-work.html) summarise the same idea in a shorter read.",
+            "Before choosing a fasting window, look at when you normally eat. The goal is not to force your day around a fasting timer, but to place the timer around a routine you can actually follow. Our companion [fasting window guide flipbook](https://heyzine.com/flip-book/c55c7393fe.html) summarises the same idea in a shorter visual read.",
           ],
         },
       ],
@@ -905,7 +905,7 @@ export const GUIDES: GuideArticle[] = [
           body: [
             "In a daily schedule the first number is fasting hours and the second is eating hours. A 12:12 schedule, for example eating between 7am and 7pm, is close to a normal overnight gap and mainly removes late-night snacking. Our [14:10 guide](/guides/14-10-intermittent-fasting-guide) covers the next step, a 10-hour eating window that still fits three meals for many people.",
             "The [16:8 schedule](/guides/16-8-intermittent-fasting-guide) is the most widely described daily approach: Johns Hopkins Medicine describes the daily approach as restricting eating to one six- to eight-hour period each day, and its patient guide gives 16:8 with eating between 12pm and 8pm as the example. In practice that often means two meals and no breakfast, though the window can sit earlier or later.",
-            "Longer daily fasts such as [18:6](/guides/18-6-intermittent-fasting-guide), 20:4 and OMAD (one meal a day) compress eating into six, four or roughly one hour. The shorter the window, the harder it becomes to fit enough food, protein and variety into the day, and the more the schedule clashes with family meals and social life. Longer is not automatically better; adherence and overall diet quality still matter. A shorter overview of [what small single-purpose tools teach about building for real life](https://dev.to/usama_khan/what-small-single-purpose-tools-taught-me-about-building-for-real-life-2o8i) covers why a simple timer beats a complicated routine.",
+            "Longer daily fasts such as [18:6](/guides/18-6-intermittent-fasting-guide), 20:4 and OMAD (one meal a day) compress eating into six, four or roughly one hour. The shorter the window, the harder it becomes to fit enough food, protein and variety into the day, and the more the schedule clashes with family meals and social life. Longer is not automatically better; adherence and overall diet quality still matter. A shorter slide guide to [16:8, 18:6, 20:4 and OMAD fasting windows explained](https://www.slideserve.com/usamakhan1/fasting-window-guide-16-8-18-6-20-4-and-omad-explained) covers the same schedules in visual form.",
           ],
           keyTakeaway: "Start with the shortest daily fast that creates a clear eating boundary, and lengthen it only if it still fits your life.",
         },
