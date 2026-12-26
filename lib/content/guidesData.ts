@@ -103,7 +103,7 @@ export const GUIDES: GuideArticle[] = [
         {
           heading: "Start With Your Real Schedule",
           body: [
-            "Before choosing a fasting window, look at when you normally eat. The goal is not to force your day around a fasting timer, but to place the timer around a routine you can actually follow. Our companion [fasting window guide flipbook](https://heyzine.com/flip-book/c55c7393fe.html) summarises the same idea in a shorter visual read.",
+            "Before choosing a fasting window, look at when you normally eat. The goal is not to force your day around a fasting timer, but to place the timer around a routine you can actually follow. Our companion notes on [planning a fasting window around work, sleep, and family meals](https://smallspaceresetnotes.blogspot.com/2026/12/planning-fasting-window-around-work.html) summarise the same idea in a shorter read.",
           ],
         },
       ],
