@@ -2159,92 +2159,6 @@ export const GUIDES: GuideArticle[] = [
     },
   },
   {
-    slug: "intermittent-fasting-and-exercise",
-    title: "Intermittent Fasting and Exercise: When to Work Out",
-    shortDescription:
-      "You can exercise while intermittent fasting, but timing, intensity and what you eat afterwards decide whether it helps or backfires. This guide explains fasted training, the best workout windows, and when to eat before a session instead.",
-    category: "Best Practices",
-    readTime: "7 min read",
-    publishedAt: "2026-12-24",
-    updatedAt: "2026-12-24",
-    author: "Muhammad Usama",
-    content: {
-      leadParagraph:
-        "Combining intermittent fasting with exercise is common and, for most healthy adults, workable — but the details matter. A gentle walk deep into a fast is a very different demand from heavy lifting or a hard interval session on an empty stomach. This guide explains how fasted exercise feels, which workout times suit which goals, what to eat after training, and the warning signs that mean you should eat first or stop. It is general information, not medical advice.",
-      sections: [
-        {
-          heading: "Can You Exercise While Fasting?",
-          body: [
-            "Yes, for most healthy adults. Your body stores energy as glycogen in the liver and muscles plus a much larger reserve of body fat, so a typical 14 to 16 hour fast does not leave you with an empty tank for ordinary training. Many people find low to moderate intensity exercise — walking, easy cycling, light resistance work, mobility — feels fine or even better fasted. The schedule you choose sets the difficulty: a [12:12](/guides/12-12-intermittent-fasting-guide) or [14:10](/guides/14-10-intermittent-fasting-guide) window rarely clashes with training, while longer fasts need more planning.",
-            "What changes is the margin for error. Blood sugar runs lower, hydration matters more, and hard efforts can feel disproportionately tough. If you are new to both fasting and exercise, change one variable at a time: settle the eating window first, keep training easy for two weeks, then add intensity. Beginners can start with the [intermittent fasting for beginners guide](/guides/intermittent-fasting-for-beginners) and a gentler window before combining both stresses.",
-          ],
-        },
-        {
-          heading: "The Best Times to Work Out",
-          body: [
-            "Three patterns cover most fasters. First, train just before your eating window opens, then eat your first meal soon after — this suits people who like fasted training but want protein and calories for recovery without a long wait. Second, train inside the eating window, a few hours after a meal — usually the best option for heavy lifting, sprinting or long endurance sessions where performance is the goal. Third, train early in the fast, soon after your last meal the previous evening — a practical compromise for morning exercisers on a [16:8](/guides/16-8-intermittent-fasting-guide) schedule who eat at midday.",
-            "There is no single correct slot; consistency beats optimisation. Pick the time you can repeat four or five days a week, keep the fast length steady for a fortnight, and judge by energy, performance and hunger rather than by theory. If every session feels dreadful, the problem is usually total food, sleep or an overly aggressive window — see the [how to handle hunger guide](/guides/how-to-handle-hunger) and the [fasting and sleep guide](/guides/fasting-and-sleep) before blaming the workout time.",
-          ],
-        },
-        {
-          heading: "Fasted Cardio, Fat Loss and Muscle",
-          body: [
-            "Fasted low-intensity cardio does burn a higher share of fat during the session itself, but total fat loss over weeks still depends mainly on overall energy intake, activity and adherence — fasted cardio is a preference, not a shortcut. The honest summary is in the [how long does intermittent fasting take to work guide](/guides/how-long-does-intermittent-fasting-take-to-work). If fasted walks help you keep the routine, they are doing their job.",
-            "Muscle is the bigger concern. Fasting does not automatically waste muscle, but training hard while eating too little protein across the window can. Aim for a protein source at each meal in the window, keep resistance training in the week, and avoid stacking a long fast, a calorie deficit and maximal training all at once. If progress stalls, the [weight loss plateau guide](/guides/intermittent-fasting-weight-loss-plateau) covers the usual causes, and meal-building ideas are in the [what to eat during your eating window guide](/guides/what-to-eat-during-intermittent-fasting-eating-window).",
-          ],
-        },
-        {
-          heading: "What to Eat and Drink Around Training",
-          body: [
-            "If you train fasted and eat soon after, make the first meal count: protein, carbohydrate to refill glycogen, and fluid with some salt if you sweated heavily. If your window will not open for hours after a hard session, consider shifting either the workout or the window rather than sitting hungry and depleted — recovery food delayed by half a day helps nobody. During the fast itself, water is the default; plain [coffee](/guides/intermittent-fasting-and-coffee) or [tea](/guides/intermittent-fasting-and-tea) before a session is fine for most people, while sugary sports drinks end the fast.",
-            "Hydration deserves deliberate attention because you are not getting fluid from food. Drink to thirst, more in heat, and watch for headache, unusual fatigue or dark urine as signs to drink more. Electrolyte drinks with calories or sweeteners sit in the grey area covered by the [what breaks a fast guide](/guides/what-breaks-a-fast); plain water plus a salty meal in the window covers most recreational training. Full detail is in the [hydration while fasting guide](/guides/hydration-while-fasting).",
-          ],
-        },
-        {
-          heading: "When to Eat First or Skip the Session",
-          body: [
-            "Eat before training, or move the session, if you feel dizzy, shaky, nauseous or unusually weak, if you slept badly and face a maximal effort, or if the session is long and intense — a race, a heavy competition lift, a two-hour ride. Those are performance or safety situations, not willpower tests. During Ramadan, most people train either just before iftar or later in the evening after eating; the [Ramadan fasting guide](/guides/ramadan-fasting-guide) explains planning around suhoor and iftar.",
-            "Stop and seek medical advice for chest pain, fainting, confusion, palpitations or vomiting. People with diabetes, those on glucose-lowering medication, pregnant or breastfeeding people, and anyone with a history of eating disorders should not combine fasting with training without clinical guidance. Milder early symptoms are listed in the [fasting side effects guide](/guides/intermittent-fasting-side-effects). A routine you can repeat safely for months beats a heroic week followed by quitting.",
-          ],
-        },
-      ],
-      table: {
-        headers: ["Workout timing", "Best for", "Watch out for"],
-        rows: [
-          ["Just before window opens", "Fasted training + quick recovery meal", "Hard sessions may feel flat"],
-          ["Inside eating window", "Heavy lifting, intervals, long sessions", "Leave time after eating"],
-          ["Early in the fast", "Morning exercisers on 16:8", "Long wait to first meal"],
-          ["Deep into a long fast", "Gentle walks, mobility only", "Dizziness, low blood sugar"],
-          ["Before iftar (Ramadan)", "Light sessions, then eat", "Dehydration in heat"],
-        ],
-      },
-      faqs: [
-        {
-          question: "Is it safe to exercise while intermittent fasting?",
-          answer:
-            "For most healthy adults, yes, especially low to moderate intensity exercise. Hydrate well, build up gradually, and eat first or stop if you feel dizzy, shaky or unwell. People with diabetes or on glucose-lowering medication need medical advice first.",
-        },
-        {
-          question: "Does fasted cardio burn more fat?",
-          answer:
-            "It burns a higher share of fat during the session, but long-term fat loss depends mainly on total intake, activity and consistency. Fasted cardio is a workable preference, not a shortcut.",
-        },
-        {
-          question: "Will fasting and exercise make me lose muscle?",
-          answer:
-            "Not automatically. Keep resistance training in your week, eat enough protein across your eating window, and avoid combining a long fast, a big calorie deficit and maximal training all at once.",
-        },
-        {
-          question: "What should I eat after a fasted workout?",
-          answer:
-            "A normal first meal with protein, carbohydrate and fluid. If your eating window will not open for many hours after a hard session, shift the workout or the window so recovery food is not delayed too long.",
-        },
-      ],
-      clinicalNotice:
-        "This guide is general information, not medical or dietetic advice. Take medical advice before fasting or fasted training if you have diabetes, are pregnant or breastfeeding, are under 18 or underweight, have a history of eating disorders, or take medication that must be taken with food or can cause low blood sugar. Stop exercising and seek urgent medical help for chest pain, fainting, confusion, palpitations, severe headache, vomiting or inability to keep fluids down.",
-    },
-  },
-  {
     slug: "clean-vs-dirty-fasting",
     title: "Clean vs Dirty Fasting: What Counts and What Does Not",
     shortDescription:
@@ -2375,7 +2289,7 @@ export const GUIDES: GuideArticle[] = [
           heading: "Signs You Are Not Getting Enough",
           body: [
             "Warning signs include persistent hunger soon after meals, noticeable strength loss in training, hair shedding, slow recovery from minor illness or workouts, and losing weight while feeling softer rather than leaner. None of these proves low protein on its own, but together they justify a week of honest tracking: weigh or estimate your protein for a few typical days and compare it with your target before changing anything else.",
-            "If you train, pair the protein target with sensible session timing — the [fasting and exercise guide](/guides/intermittent-fasting-and-exercise) covers fasted versus fed training. And if you are new to fasting entirely, start with the [beginners guide](/guides/intermittent-fasting-for-beginners) and a gentle window; protein planning gets easier once the routine itself feels automatic.",
+            "If you train, pair the protein target with sensible session timing — the [fasting and exercise guide](/guides/exercise-while-fasting) covers fasted versus fed training. And if you are new to fasting entirely, start with the [beginners guide](/guides/intermittent-fasting-for-beginners) and a gentle window; protein planning gets easier once the routine itself feels automatic.",
           ],
         },
       ],
@@ -2415,175 +2329,6 @@ export const GUIDES: GuideArticle[] = [
     },
   },
   {
-    slug: "intermittent-fasting-and-hunger",
-    title: "Intermittent Fasting and Hunger: Why It Peaks and How to Manage It",
-    shortDescription:
-      "Hunger during a fast comes in waves, not a steady climb. This guide explains why it peaks at your usual meal times, how long adaptation really takes, and the practical levers that make fasting windows feel easier.",
-    category: "Best Practices",
-    readTime: "7 min read",
-    publishedAt: "2026-12-24",
-    updatedAt: "2026-12-24",
-    author: "Muhammad Usama",
-    content: {
-      leadParagraph:
-        "The most common reason people quit intermittent fasting is not the schedule — it is hunger that feels unmanageable in the first two weeks. The reassuring part is that fasting hunger behaves differently from how most people expect: it rises and falls in waves tied to your old meal times, and for most people it fades substantially once the routine settles. This guide explains what drives those waves, what makes them worse, and the practical changes that reliably take the edge off.",
-      sections: [
-        {
-          heading: "Why Hunger Comes in Waves",
-          body: [
-            "Hunger is partly a trained signal. Hormones involved in appetite, including ghrelin, follow a daily rhythm shaped by when you habitually eat, so your body prompts you to eat at your usual breakfast or lunch time whether or not you actually need food. Skip that meal for a week or two and the prompt weakens — which is why experienced fasters often report that the hardest hunger of the day arrives at a predictable clock time and passes within twenty to forty minutes if they wait it out.",
-            "That wave pattern matters for strategy. A hunger peak is not a sign the fast is failing or that you are harming yourself; it is usually a scheduled reminder from a body still running the old timetable. Drinking water, taking a short walk, or simply getting absorbed in work until the wave passes is often enough. The [how long intermittent fasting takes to work guide](/guides/how-long-does-intermittent-fasting-take-to-work) covers the wider adaptation timeline.",
-          ],
-        },
-        {
-          heading: "How Long Adaptation Really Takes",
-          body: [
-            "Most beginners notice the first three to five days are the hardest, with meaningful improvement by the end of the second week. Starting with a gentler window such as 14:10 or 16:8, rather than jumping straight to 20:4 or OMAD, makes that adaptation far more likely to succeed. If hunger is still intense after three consistent weeks, the problem is usually not willpower — it is total food, meal composition, sleep, or a window that does not fit your life, and those are fixable.",
-            "Consistency speeds adaptation. Eating at roughly the same times each day lets appetite hormones re-train to the new schedule; wildly shifting windows keep the old prompts firing. The [choosing a fasting window guide](/guides/how-to-choose-a-fasting-window) helps you pick times you can actually repeat on workdays and weekends alike.",
-          ],
-        },
-        {
-          heading: "What Makes Fasting Hunger Worse",
-          body: [
-            "The biggest driver is the last meal before the fast. A final meal built mostly on refined carbohydrates and little protein or fibre digests quickly and sets up a sharper hunger rebound a few hours later. Alcohol in the evening has a similar effect and also fragments sleep, and poor sleep independently raises next-day appetite. Very low total calories compound everything: fasting is a timing tool, not a licence to under-eat, and chronic under-eating produces hunger that no trick will fix.",
-            "Liquid calories during the fasting window are another trap. A milky coffee or sweetened drink can wake up appetite without satisfying it, which is one reason clean fasting — water and plain unsweetened drinks only — feels easier for many people than a dirty fast with small extras. The [clean vs dirty fasting guide](/guides/clean-vs-dirty-fasting) explains that distinction in full.",
-          ],
-        },
-        {
-          heading: "Practical Ways to Make Hunger Easier",
-          body: [
-            "Anchor the final meal with protein, fibre and some fat; the [protein guide](/guides/intermittent-fasting-and-protein) gives sensible daily targets and how to spread them. Keep plain drinks handy during the window — water first, and unsweetened tea or black coffee if you tolerate caffeine, covered in the [tea](/guides/intermittent-fasting-and-tea) and [coffee](/guides/intermittent-fasting-and-coffee) guides. Staying mildly busy during your known hunger peak, and scheduling exercise then if it suits you, both blunt the wave.",
-            "If hunger remains the limiting factor, widen the window before abandoning fasting altogether. Moving from 18:6 to 16:8, or shifting the window later so it covers the meal you struggle most to skip, preserves most of the routine's benefit. A sustainable moderate fast done for months beats an aggressive one abandoned in a fortnight.",
-          ],
-        },
-        {
-          heading: "When Hunger Is a Warning Sign",
-          body: [
-            "Normal fasting hunger is a wave of appetite that passes. Persistent dizziness, shakiness, sweating, confusion, nausea, or hunger so intense it dominates your thoughts all day are different — break the fast, eat, and reconsider the schedule. People with diabetes, those on glucose-lowering medication, and anyone pregnant, breastfeeding, underweight or with a history of eating disorders should not fast without medical supervision, because for them hunger can signal genuinely low blood sugar rather than a trained appetite prompt.",
-          ],
-        },
-      ],
-      table: {
-        headers: ["Situation", "What is usually happening", "Practical response"],
-        rows: [
-          ["Hunger at your old meal time", "Trained appetite rhythm, peaks then passes", "Water, walk, wait 20–40 minutes"],
-          ["Hungry again soon after eating", "Last meal low in protein and fibre", "Anchor final meal with protein and fibre"],
-          ["All-day intense hunger after 3 weeks", "Under-eating, poor sleep, or wrong window", "Eat more, widen window, fix sleep"],
-          ["Shakiness, dizziness, confusion", "Possible low blood sugar", "Break the fast and seek advice"],
-        ],
-      },
-      faqs: [
-        {
-          question: "Is it normal to feel hungry while intermittent fasting?",
-          answer:
-            "Yes, especially in the first one to two weeks. Hunger typically peaks around your habitual meal times and passes in waves rather than building all day, and it usually fades as your appetite rhythm adapts to the new schedule.",
-        },
-        {
-          question: "Does hunger mean fasting is working?",
-          answer:
-            "Not by itself. Mild waves of hunger are a normal part of adaptation, but constant intense hunger usually means you are under-eating, sleeping poorly, or using a window that is too aggressive — none of which improves results.",
-        },
-        {
-          question: "What can I drink to reduce hunger without breaking my fast?",
-          answer:
-            "Water, plain unsweetened tea and black coffee keep a clean fast intact and help many people through a hunger wave. Drinks with milk, sugar or other calories end the fast and can stimulate appetite instead of settling it.",
-        },
-        {
-          question: "Should I break my fast if I am very hungry?",
-          answer:
-            "If hunger comes with dizziness, shakiness, sweating or confusion, break the fast and eat. Occasional early breaks while adapting are normal; if they happen daily, widen the window or move it rather than forcing a schedule that does not fit.",
-        },
-      ],
-      clinicalNotice:
-        "This guide is general information, not medical advice. Take medical advice before fasting if you have diabetes, are pregnant or breastfeeding, are under 18 or underweight, have a history of eating disorders, or take medication that must be taken with food or can cause low blood sugar. Break your fast and seek help if you feel dizzy, shaky, confused or unwell.",
-    },
-  },
-  {
-    slug: "intermittent-fasting-and-sleep",
-    title: "Intermittent Fasting and Sleep: Does Fasting Help or Hurt Your Rest?",
-    shortDescription:
-      "Some people sleep better once they stop eating late; others lie awake hungry in the first weeks. This guide explains why both happen, how meal timing affects sleep quality, and the adjustments that usually fix fasting-related sleep problems.",
-    category: "Best Practices",
-    readTime: "7 min read",
-    publishedAt: "2026-12-24",
-    updatedAt: "2026-12-24",
-    author: "Muhammad Usama",
-    content: {
-      leadParagraph:
-        "Sleep is where many new fasters get confused: one person reports the best rest in years after cutting out late-night eating, while another is wide awake at 3 a.m. feeling wired and hungry. Both experiences are real, and both usually come down to timing rather than fasting itself. This guide explains how your eating window interacts with sleep, why the first two weeks can feel restless, and the practical changes that settle most fasting-related sleep problems without giving up the routine.",
-      sections: [
-        {
-          heading: "Why Fasting Can Improve Sleep",
-          body: [
-            "The most reliable sleep benefit comes from finishing food earlier in the evening. A large meal close to bedtime keeps digestion active, raises the risk of reflux when you lie down, and can leave you feeling hot and restless. Moving your last meal two to four hours before bed — a natural side effect of an eating window that ends in the early evening — removes those problems for many people, and morning grogginess often improves along with it.",
-            "A consistent daily rhythm helps too. Eating at roughly the same times each day reinforces your body's daily clock, which also governs when you feel sleepy and when you wake. The [choosing a fasting window guide](/guides/how-to-choose-a-fasting-window) covers how to pick window times you can repeat on workdays and weekends alike, which is what makes that rhythm effect possible.",
-          ],
-        },
-        {
-          heading: "Why the First Weeks Can Feel Restless",
-          body: [
-            "Early fasting often brings a mild alertness that some people experience as energy and others as insomnia. As the fast lengthens, the body releases hormones that mobilise stored fuel, and that same chemistry can make it harder to drift off — especially if your window ends very early, leaving a long hungry stretch before bed. Hunger itself is the other culprit: going to bed genuinely hungry, rather than simply not full, reliably fragments sleep.",
-            "This usually settles as you adapt, much like the hunger waves covered in the [fasting and hunger guide](/guides/intermittent-fasting-and-hunger). If restless nights persist beyond three consistent weeks, treat that as information about your schedule rather than a test of willpower — the window probably ends too early, the last meal is too small, or total daily food is too low. The [how long intermittent fasting takes to work guide](/guides/how-long-does-intermittent-fasting-take-to-work) sets out the normal adaptation timeline.",
-          ],
-        },
-        {
-          heading: "Meal Timing and Composition That Help",
-          body: [
-            "Aim to finish your last meal two to four hours before bed: close enough that you are not going to bed hungry, early enough that digestion is mostly done. Make that meal satisfying rather than light — adequate protein, fibre and some fat digest slowly and carry you through the night, while a small, carbohydrate-heavy final meal is the pattern most likely to produce a 3 a.m. hunger wake-up. Under-eating across the whole day has the same effect, because fasting is a timing tool, not a licence to eat too little.",
-            "Watch the quiet sleep disruptors that fasting routines sometimes introduce. Caffeine used to push through the fasting window lingers for many hours, so an afternoon black coffee can still be active at midnight; the [fasting and coffee guide](/guides/intermittent-fasting-and-coffee) covers sensible cut-offs. Alcohol in the evening fragments sleep even when it helps you fall asleep, and a very large first meal after a long fast late at night combines both problems at once.",
-          ],
-        },
-        {
-          heading: "Adjusting Your Window for Better Sleep",
-          body: [
-            "If you cannot sleep because your window ends too early, shift the whole window later rather than widening it first — moving from 11 a.m.–7 p.m. to 1–9 p.m. keeps the same fast length but puts your last meal closer to bedtime. If reflux or heaviness is the problem, shift earlier instead. Early time-restricted eating, where the window sits in the morning and early afternoon, suits some people's sleep and digestion well but leaves a long evening fast that others find miserable; neither pattern is mandatory.",
-            "Exercise timing matters as well. Training earlier in the day tends to deepen sleep, while hard exercise in the last hour or two before bed keeps some people wired. The [fasting and exercise guide](/guides/intermittent-fasting-and-exercise) explains where workouts fit inside a fasting schedule. And keep the fast clean in the evening — small caloric extras taken to help you sleep, covered in the [clean vs dirty fasting guide](/guides/clean-vs-dirty-fasting), usually wake appetite up instead of settling it.",
-          ],
-        },
-        {
-          heading: "When Poor Sleep Is a Warning Sign",
-          body: [
-            "Occasional restless nights while adapting are normal. Persistent insomnia, waking with shakiness, sweating or a racing heart, loud snoring with morning headaches, or daytime sleepiness severe enough to affect driving are not — break the pattern, eat earlier, and get medical advice. People with diabetes, those on glucose-lowering medication, and anyone pregnant, breastfeeding, underweight or with a history of eating disorders should not fast without medical supervision, because night-time symptoms for them can signal genuinely low blood sugar rather than simple hunger.",
-          ],
-        },
-      ],
-      table: {
-        headers: ["Situation", "What is usually happening", "Practical response"],
-        rows: [
-          ["Reflux or heaviness at bedtime", "Last meal too large or too close to bed", "Finish eating 2–4 hours before bed"],
-          ["Wired and awake in week one", "Adaptation chemistry plus hunger", "Shift window later, eat enough, give it 2–3 weeks"],
-          ["Waking hungry at 3 a.m.", "Final meal too small or day under-eaten", "Bigger protein-and-fibre final meal"],
-          ["Shakiness, sweating, racing heart", "Possible low blood sugar", "Eat, stop fasting at night, seek advice"],
-        ],
-      },
-      faqs: [
-        {
-          question: "Does intermittent fasting improve sleep?",
-          answer:
-            "For many people, yes — mainly because an eating window that ends in the early evening stops late-night eating, which reduces reflux and restlessness. The benefit comes from meal timing and a consistent daily rhythm rather than from fasting itself.",
-        },
-        {
-          question: "Why can I not sleep when fasting?",
-          answer:
-            "Common causes are going to bed genuinely hungry, a window that ends too early, under-eating during the day, caffeine taken late in the fasting window, and the mild alertness many people feel while adapting in the first two weeks.",
-        },
-        {
-          question: "How long before bed should I stop eating?",
-          answer:
-            "Two to four hours before bed suits most people: long enough for digestion to settle and reflux risk to drop, short enough that you are not trying to sleep hungry. Adjust within that range based on whether heaviness or hunger is your bigger problem.",
-        },
-        {
-          question: "Should I break my fast if I cannot sleep?",
-          answer:
-            "Occasionally, yes — a small protein-containing snack beats a ruined night while you adjust your window. If it happens nightly, shift your eating window later or eat more at the final meal instead of relying on night-time snacks.",
-        },
-      ],
-      clinicalNotice:
-        "This guide is general information, not medical advice. Take medical advice before fasting if you have diabetes, are pregnant or breastfeeding, are under 18 or underweight, have a history of eating disorders, or take medication that must be taken with food or can cause low blood sugar. Break your fast and seek help if you feel dizzy, shaky, confused or unwell.",
-    },
-  },
-
-  {
     slug: "intermittent-fasting-and-metabolism",
     title: "Intermittent Fasting and Metabolism: Does Fasting Slow It Down?",
     shortDescription:
@@ -2615,14 +2360,14 @@ export const GUIDES: GuideArticle[] = [
           heading: "When Fasting Can Lower Daily Burn",
           body: [
             "Fasting can indirectly reduce the calories you burn in three practical ways. First, an eating window that is too short or too strict can make it hard to eat enough, turning a timing tool into an unintended crash diet. Second, low protein and no resistance exercise during weight loss cost muscle, and less muscle means a lower resting rate. Third, people who feel drained often move less without noticing — fewer steps, less fidgeting, skipped workouts — and that everyday movement is a large share of daily burn.",
-            "All three are fixable without abandoning fasting. The [fasting and protein guide](/guides/intermittent-fasting-and-protein) covers protein targets, and the [fasting and exercise guide](/guides/intermittent-fasting-and-exercise) covers keeping training in the schedule. If hunger is pushing you to under-eat, the [fasting and hunger guide](/guides/intermittent-fasting-and-hunger) explains why hunger peaks and how to manage it.",
+            "All three are fixable without abandoning fasting. The [fasting and protein guide](/guides/intermittent-fasting-and-protein) covers protein targets, and the [fasting and exercise guide](/guides/exercise-while-fasting) covers keeping training in the schedule. If hunger is pushing you to under-eat, the [fasting and hunger guide](/guides/how-to-handle-hunger) explains why hunger peaks and how to manage it.",
           ],
         },
         {
           heading: "How to Fast Without Slowing Yourself Down",
           body: [
             "Eat enough inside your window. Fasting decides when you eat; it should not quietly decide that you eat far too little. If your weight is falling faster than roughly half to one percent of body weight per week, or you feel cold, exhausted and preoccupied with food, widen the window or add a meal. The [what to eat during your eating window guide](/guides/what-to-eat-during-intermittent-fasting-eating-window) helps build meals that actually cover your needs.",
-            "Protect muscle with protein at each meal and resistance training two or three times a week, keep daily steps up even on fasting days, and sleep properly — poor sleep raises hunger and reduces next-day activity, which the [fasting and sleep guide](/guides/intermittent-fasting-and-sleep) covers. Choose a schedule you can repeat calmly; the [schedules compared guide](/guides/intermittent-fasting-schedules-compared) shows gentler options such as 14:10 that many people sustain better than aggressive windows.",
+            "Protect muscle with protein at each meal and resistance training two or three times a week, keep daily steps up even on fasting days, and sleep properly — poor sleep raises hunger and reduces next-day activity, which the [fasting and sleep guide](/guides/fasting-and-sleep) covers. Choose a schedule you can repeat calmly; the [schedules compared guide](/guides/intermittent-fasting-schedules-compared) shows gentler options such as 14:10 that many people sustain better than aggressive windows.",
           ],
         },
         {
@@ -2686,7 +2431,7 @@ export const GUIDES: GuideArticle[] = [
           heading: "Why the First Meal Feels Different",
           body: [
             "During a fast your body runs on stored fuel, first glycogen and then fat. When you eat again, insulin rises to move glucose and amino acids into cells, blood flow shifts toward the gut, and the stomach starts work after hours of rest. That transition is normal, but the bigger and faster the first load, the stronger the swing can feel.",
-            "This is why the same meal that sits fine at lunch can feel heavy as a first meal after 18 hours. The [how intermittent fasting works guide](/guides/how-does-intermittent-fasting-work) explains the fuel switch behind this, and the [intermittent fasting and hunger guide](/guides/intermittent-fasting-and-hunger) covers why appetite often spikes right before the window opens.",
+            "This is why the same meal that sits fine at lunch can feel heavy as a first meal after 18 hours. The [how intermittent fasting works guide](/guides/how-does-intermittent-fasting-work) explains the fuel switch behind this, and the [intermittent fasting and hunger guide](/guides/how-to-handle-hunger) covers why appetite often spikes right before the window opens.",
           ],
         },
         {
@@ -2785,7 +2530,7 @@ export const GUIDES: GuideArticle[] = [
           heading: "Why Morning Readings Can Be Higher Than Expected",
           body: [
             "Some people check their glucose on waking and are surprised that it is not lower after hours without food. In the early morning, hormones that help you wake up can prompt the liver to release glucose before you eat. This is often called the dawn phenomenon, and it can also show up after a poor night of sleep or during a stressful or unwell period.",
-            "A single morning reading is not a verdict on your fasting schedule. Patterns over time, and how you feel, matter more, and anyone who monitors glucose for a medical reason should interpret readings with their own clinician rather than adjusting medication or fasting length on their own. Sleep itself interacts with appetite and glucose handling, as covered in [intermittent fasting and sleep](/guides/intermittent-fasting-and-sleep).",
+            "A single morning reading is not a verdict on your fasting schedule. Patterns over time, and how you feel, matter more, and anyone who monitors glucose for a medical reason should interpret readings with their own clinician rather than adjusting medication or fasting length on their own. Sleep itself interacts with appetite and glucose handling, as covered in [intermittent fasting and sleep](/guides/fasting-and-sleep).",
           ],
         },
         {
@@ -2799,7 +2544,7 @@ export const GUIDES: GuideArticle[] = [
           heading: "Who Needs Medical Advice Before Fasting",
           body: [
             "Fasting changes when glucose comes in, which matters most for people whose glucose is managed with medication. Insulin and some other glucose-lowering medicines can drive blood sugar too low if meals are skipped or delayed, so people with diabetes, or anyone taking glucose-lowering medication, must talk to their doctor before fasting and should never change doses to fit a fasting schedule without medical supervision.",
-            "Extra caution also applies if you are pregnant or breastfeeding, under 18, underweight, have a history of eating disorders, or have a condition affected by meal timing. For everyone else, start with a modest window, keep the first meal balanced, and treat persistent dizziness, headaches or irritability as a signal to shorten the fast rather than a test to endure; common issues are listed in [intermittent fasting side effects](/guides/intermittent-fasting-side-effects), and [hunger during a fast](/guides/intermittent-fasting-and-hunger) explains which sensations are ordinary.",
+            "Extra caution also applies if you are pregnant or breastfeeding, under 18, underweight, have a history of eating disorders, or have a condition affected by meal timing. For everyone else, start with a modest window, keep the first meal balanced, and treat persistent dizziness, headaches or irritability as a signal to shorten the fast rather than a test to endure; common issues are listed in [intermittent fasting side effects](/guides/intermittent-fasting-side-effects), and [hunger during a fast](/guides/how-to-handle-hunger) explains which sensations are ordinary.",
           ],
         },
       ],
@@ -2879,7 +2624,7 @@ export const GUIDES: GuideArticle[] = [
           heading: "Reflux, Coffee and an Empty Stomach",
           body: [
             "Black coffee during the fast is fine for many people, but on an empty stomach it can raise stomach acid and relax the valve that keeps acid down, which is why some fasters get heartburn by mid-morning. Very long windows and large late meals close to bedtime make reflux more likely too.",
-            "If coffee burns, have it with or after your first small food, switch to a milder brew or tea, or move your window earlier so the last meal finishes two to three hours before sleep. The [intermittent fasting and coffee guide](/guides/intermittent-fasting-and-coffee) and the [intermittent fasting and sleep guide](/guides/intermittent-fasting-and-sleep) cover both adjustments. Persistent reflux, trouble swallowing or unexplained weight loss needs a doctor, not a schedule tweak.",
+            "If coffee burns, have it with or after your first small food, switch to a milder brew or tea, or move your window earlier so the last meal finishes two to three hours before sleep. The [intermittent fasting and coffee guide](/guides/intermittent-fasting-and-coffee) and the [intermittent fasting and sleep guide](/guides/fasting-and-sleep) cover both adjustments. Persistent reflux, trouble swallowing or unexplained weight loss needs a doctor, not a schedule tweak.",
           ],
         },
         {
@@ -3042,7 +2787,7 @@ export const GUIDES: GuideArticle[] = [
           heading: "Resistance Training Tells Muscle to Stay",
           body: [
             "Muscle is kept by use. Resistance training two or three times a week, even with bodyweight exercises, dumbbells or bands at home, signals your body that the muscle is needed, so weight loss comes preferentially from fat instead.",
-            "You do not need to train fasted to get this benefit. Training near the end of the fast or inside the eating window both work, so pick the time you can repeat. The [intermittent fasting and exercise guide](/guides/intermittent-fasting-and-exercise) covers timing, and the [intermittent fasting for beginners guide](/guides/intermittent-fasting-for-beginners) sets out a gentle first two weeks if you are new to both.",
+            "You do not need to train fasted to get this benefit. Training near the end of the fast or inside the eating window both work, so pick the time you can repeat. The [intermittent fasting and exercise guide](/guides/exercise-while-fasting) covers timing, and the [intermittent fasting for beginners guide](/guides/intermittent-fasting-for-beginners) sets out a gentle first two weeks if you are new to both.",
           ],
         },
         {
@@ -3127,7 +2872,7 @@ export const GUIDES: GuideArticle[] = [
           heading: "Cause Two: Sleep and Window Timing",
           body: [
             "Poor sleep makes fasting feel much harder, and fasting too close to bedtime can make sleep worse for some people. Going to bed very hungry, or eating a huge meal right before bed, both disturb sleep quality, and one bad night is enough to make the next fasting day feel like a struggle.",
-            "Finishing your eating window two to three hours before bed suits many people, and keeping wake and sleep times consistent helps hunger arrive at predictable times. The [intermittent fasting and sleep guide](/guides/intermittent-fasting-and-sleep) covers timing in detail, and the [how to choose a fasting window guide](/guides/how-to-choose-a-fasting-window) helps you match the window to your work and family routine instead of fighting it.",
+            "Finishing your eating window two to three hours before bed suits many people, and keeping wake and sleep times consistent helps hunger arrive at predictable times. The [intermittent fasting and sleep guide](/guides/fasting-and-sleep) covers timing in detail, and the [how to choose a fasting window guide](/guides/how-to-choose-a-fasting-window) helps you match the window to your work and family routine instead of fighting it.",
           ],
         },
         {
@@ -3220,7 +2965,7 @@ export const GUIDES: GuideArticle[] = [
         {
           heading: "Fix Three: Movement, Coffee and Routine",
           body: [
-            "Movement is a genuine bowel stimulant. A walk after your main meal, and regular exercise across the week, will do more for regularity than any supplement. The [intermittent fasting and exercise guide](/guides/intermittent-fasting-and-exercise) covers how to time training around your window.",
+            "Movement is a genuine bowel stimulant. A walk after your main meal, and regular exercise across the week, will do more for regularity than any supplement. The [intermittent fasting and exercise guide](/guides/exercise-while-fasting) covers how to time training around your window.",
             "Coffee also stimulates the bowel for many people, which is one reason a morning coffee helps some fasters stay regular. Keep it earlier in the day so it does not damage sleep, as the [intermittent fasting and coffee guide](/guides/intermittent-fasting-and-coffee) explains. Finally, keep your eating window at roughly the same times each day: a predictable rhythm trains a predictable bowel habit, while constantly shifting windows keeps digestion unsettled.",
           ],
         },
