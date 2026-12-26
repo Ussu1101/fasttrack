@@ -3013,4 +3013,77 @@ export const GUIDES: GuideArticle[] = [
         "This guide is general information, not medical advice. Take medical advice before fasting if you are underweight, pregnant or breastfeeding, under 18, have diabetes, kidney disease, a bowel condition or a history of eating disorders, or take medication that must be taken with food. Seek advice promptly for severe pain, blood in the stool, vomiting or constipation that persists beyond two to three weeks.",
     },
   },
+  {
+    slug: "how-to-plan-your-first-meal-time",
+    title: "How to Plan Your First Meal Time Around Your Fasting Window",
+    shortDescription:
+      "Plan when your first meal happens, not just what it is: anchor the meal to your window end, work, training and family time so the schedule survives real days.",
+    category: "Best Practices",
+    readTime: "7 min read",
+    publishedAt: "2026-12-26",
+    updatedAt: "2026-12-26",
+    author: "Muhammad Usama",
+    content: {
+      leadParagraph:
+        "Most fasting advice focuses on what to eat when the window opens. This guide is about the other half of the decision: when that first meal should actually happen. The clock time of your first meal decides whether your schedule fits work, training, family meals and sleep, or fights all four. Planning it deliberately, instead of letting hunger or habit choose, is what makes a fasting window sustainable.",
+      sections: [
+        {
+          heading: "Start From the Window End, Then Work Backwards",
+          body: [
+            "Your first meal time is simply your fasting window end, so the real decision is where the window sits in your day. If you fast 16:8 and want to eat with family at 7 pm, counting backwards puts your first meal at 11 am and your last bite the night before at 7 pm. Working backwards from the meal you refuse to move is far more reliable than picking a start time and hoping the rest fits.",
+            "Use the calculator on this site to test the arithmetic before you commit: enter your last meal time and fasting length, and check where the first meal lands on a workday, not just on a quiet day. A schedule that only works on weekends is not a schedule.",
+          ],
+          keyTakeaway: "Anchor the window to the meal you will not move, then count backwards.",
+        },
+        {
+          heading: "Match the First Meal to Your Hardest Hours",
+          body: [
+            "People rarely quit fasting because of the easy hours. They quit in the hardest stretch: the late-morning meeting block, the commute, the hour before dinner. Place your first meal so it relieves that stretch instead of arriving after it. If your difficult hours are mid-morning, an earlier first meal with a later window end may suit you better than skipping breakfast entirely.",
+            "The companion notes on [breaking a fast gently and why the first meal matters](https://small-space-fasting-notes.gitbook.io/small-space-fasting-notes-docs/breaking-a-fast-gently-the-first-meal-matters) cover the eating side of that moment; the timing side is about making sure the moment arrives when you actually need it.",
+          ],
+        },
+        {
+          heading: "Training Days and Rest Days Can Differ",
+          body: [
+            "If you train, decide whether the first meal comes before or after the session, and keep that decision consistent for a few weeks before judging it. Many people prefer to eat within a couple of hours after training; others train comfortably at the end of a fast and eat straight after. Either can work. What usually fails is improvising daily, because then neither hunger nor performance can be read clearly.",
+            "On rest days, the same first-meal time keeps your body clock steady. Shifting the window by hours between days is a common reason people feel hungry at odd times and blame the fast itself.",
+          ],
+        },
+        {
+          heading: "Build a Buffer for Real Life",
+          body: [
+            "Plan the first meal with a buffer, not to the minute. If your window ends at noon but your lunch break is unpredictable, a first meal planned for 12:30 with food already prepared survives a late meeting; a plan that requires eating at exactly 12:00 does not. Preparing the first meal the night before, or knowing the two or three options you will rotate, removes the decision from the hungriest moment of the day.",
+            "Social meals deserve the same treatment. If dinner with others runs late once a week, shift that day's first meal later rather than shortening the fast silently every day. A planned exception keeps the pattern intact; a daily drift dissolves it.",
+          ],
+          keyTakeaway: "A buffer and a prepared first meal protect the schedule better than willpower.",
+        },
+        {
+          heading: "Review the Time After Two Weeks",
+          body: [
+            "Give any first-meal time two honest weeks, then review three things: hunger in the hardest hours, energy after the meal, and how often the plan survived real days. If two of the three are poor, move the window by one hour and review again. Small, deliberate moves beat restarting with a completely different protocol.",
+            "What you eat at that meal is covered in our guides on [how to break a fast](/guides/how-to-break-a-fast) and [what to eat first after fasting](/guides/what-to-eat-first-after-fasting). Timing and content are separate decisions, and getting the timing right makes the content decision much easier to keep.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          question: "Should my first meal be at the same time every day?",
+          answer:
+            "Within about an hour, yes. A steady first-meal time trains hunger to arrive when food does, which makes the fasting hours noticeably easier after the first week or two.",
+        },
+        {
+          question: "What if my work schedule changes every week?",
+          answer:
+            "Anchor the first meal to waking time instead of clock time, for example five hours after waking, and keep the fasting length constant. The pattern stays stable even when the clock shifts.",
+        },
+        {
+          question: "Can I move my first meal earlier on training days only?",
+          answer:
+            "Yes, if the shift is planned and consistent on training days. Keep the total fasting length similar by moving the window end as well, rather than quietly eating longer every day.",
+        },
+      ],
+      clinicalNotice:
+        "This guide is general information about scheduling, not medical advice. Take medical advice before fasting if you are underweight, pregnant or breastfeeding, under 18, have diabetes, or take medication that must be taken with food.",
+    },
+  },
 ];
