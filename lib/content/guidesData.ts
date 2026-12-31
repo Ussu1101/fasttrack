@@ -705,7 +705,7 @@ export const GUIDES: GuideArticle[] = [
           heading: "How the 16:8 Fasting Window Works",
           body: [
             "During the 16-hour fast, digestive processes conclude and the body gradually shifts from utilizing immediate dietary glucose toward mobilizing stored liver glycogen and free fatty acids.",
-            "Because 7 to 9 hours of the fast occur during sleep, you are only awake in a fasted state for roughly 7 to 8 hours, making 16:8 sustainable for everyday routines. For a plain-language refresher on the window itself, see these notes on [planning meals around a busy fasting window](https://small-space-fasting-notes.gitbook.io/small-space-fasting-notes-docs/planning-meals-around-a-busy-fasting-window).",
+            "Because 7 to 9 hours of the fast occur during sleep, you are only awake in a fasted state for roughly 7 to 8 hours, making 16:8 sustainable for everyday routines. If you like seeing the timing math in code, our small open [fasting-window calculator helper](https://bitbucket.org/usssamaa/fasting-window-calculator) shows how start times and fasting hours are added across midnight.",
           ],
         },
       ],
